@@ -1,3 +1,12 @@
+# Server Pro 2.5.1
+
+Release date: 2021-01-14
+
+Image ID: `e9a932e0effd`
+
+### Bugfixes
+- Fixed log rotation
+
 # Server Pro 2.5.0
 
 Release date: 2020-11-20
