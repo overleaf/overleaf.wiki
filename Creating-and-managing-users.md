@@ -22,3 +22,5 @@ $ docker exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:delete
 ## Creating normal users
 
 Once you are logged in as an admin user, you can visit `/admin/register` on your Overleaf instance and create a new users. If you have an email backend configured in your settings file, the new users will be sent an email with a URL to set their password. If not, you will have to distribute the password reset URLs manually. These are shown when you create a user.
+
+**WARNING**: there's a known bug in versions `2.5.1` and older that affects user creation with email addresses containing uppercase letters. After introducing the email address and clicking `Register`, the new user will appear listed with the email address correctly transformed to all-lowercase. However, password setting will fail with a `token has expired` message. Registering the user a second time with an all-lowercase email address will send a correct invite.
