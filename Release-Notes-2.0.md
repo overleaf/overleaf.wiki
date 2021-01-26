@@ -1,3 +1,13 @@
+# Server Pro 2.5.2
+
+Release date: 2021-01-26
+
+Image ID: `8afec2bb0ace`
+
+### Bugfixes
+
+- Fixed account activation with uppercase emails (https://github.com/overleaf/overleaf/issues/819)
+
 # Server Pro 2.5.1
 
 Release date: 2021-01-14
