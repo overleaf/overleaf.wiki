@@ -13,7 +13,7 @@ Full message reads roughly (after removing quite a lot of noise):
 
 Check the value of the `SYNCTEX_BIN_HOST_PATH` environment variable --- please see [this documentation](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles#mapping-the-location-of-synctex-in-the-host).
 
-## Recovering deleted projects
+## Recovering deleted docs
 
 Docs are logically deleted and will be in the `deletedDocs` array in the `project` document.
 
