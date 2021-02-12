@@ -137,8 +137,8 @@ SHARELATEX_SAML_LAST_NAME_FIELD=l_name
 
 As of Server Pro 2.5.0:
 
-- The value of the `SHARELATEX_SAML_CERT` environment variables must be passed in single-line format (without the begin and end lines from the PEM format; see below for more information).
-- The value of the `SHARELATEX_SAML_PRIVATE_CERT` environment variables can be passed in single-line format or PEM format (multi-line).
+- The value of the `SHARELATEX_SAML_CERT` environment variable must be passed in single-line format (without the begin and end lines from the PEM format; see below for more information).
+- The value of the `SHARELATEX_SAML_PRIVATE_CERT` environment variable can be passed in single-line format or PEM format (multi-line).
 - The value of the `SHARELATEX_SAML_DECRYPTION_PVK` environment variable must be passed in PEM format (multi-line). (But single-line may be [supported soon](https://github.com/node-saml/passport-saml/issues/524).)
 
 ## In `docker-compose` (YAML) Files
