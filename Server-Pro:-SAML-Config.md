@@ -39,7 +39,7 @@ Internally, the [passport-saml](https://github.com/bergie/passport-saml) module 
     * The Issuer name
 
 - `SHARELATEX_SAML_CERT`
-    * (optional) Identity Provider's public signing certificate, used to validate incoming SAML messages, in single-line or PEM format.
+    * (optional) Identity Provider's public signing certificate, used to validate incoming SAML messages, in single-line format.
         - Example: `MIICizCCAfQCCQCY8tKaMc0BMjANBgkqh...W==`
         - See [more information about passing keys and certificates](#passing-keys-and-certificates).
         - See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures) for more information.
@@ -135,9 +135,11 @@ SHARELATEX_SAML_LAST_NAME_FIELD=l_name
 
 # Passing Keys and Certificates
 
-The values of the `SHARELATEX_SAML_CERT` and `SHARELATEX_SAML_PRIVATE_CERT` environment variables can be either PEM formatted (multi-line) or single-line (as of Server Pro 2.5.0).
+As of Server Pro 2.5.0:
 
-The value of the `SHARELATEX_SAML_DECRYPTION_PVK` environment variable must be PEM formatted (multi-line). (But single-line may be [supported soon](https://github.com/node-saml/passport-saml/issues/524).)
+- The value of the `SHARELATEX_SAML_CERT` environment variables must be passed in single-line format (without the begin and end lines from the PEM format; see below for more information).
+- The value of the `SHARELATEX_SAML_PRIVATE_CERT` environment variables can be passed in single-line format or PEM format (multi-line).
+- The value of the `SHARELATEX_SAML_DECRYPTION_PVK` environment variable must be passed in PEM format (multi-line). (But single-line may be [supported soon](https://github.com/node-saml/passport-saml/issues/524).)
 
 ## In `docker-compose` (YAML) Files
 
