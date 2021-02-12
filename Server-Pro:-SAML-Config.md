@@ -39,17 +39,22 @@ Internally, the [passport-saml](https://github.com/bergie/passport-saml) module 
     * The Issuer name
 
 - `SHARELATEX_SAML_CERT`
-    * (optional) Identity Provider certificate, used to validate incoming SAML messages.
-	  Example: `MIICizCCAfQCCQCY8tKaMc0BMjANBgkqh ... W==`
-	  See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures)
+    * (optional) Identity Provider's public signing certificate, used to validate incoming SAML messages, in single-line or PEM format.
+        - Example: `MIICizCCAfQCCQCY8tKaMc0BMjANBgkqh...W==`
+        - See [more information about passing keys and certificates](#passing-keys-and-certificates).
+        - See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures) for more information.
 
 - `SHARELATEX_SAML_PRIVATE_CERT`
-    * (optional) Path to a private key in pem format, used to sign auth requests sent by passport-saml
-	  Example: `/some/path/cert.pm`
-	  See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures)
+    * (optional) Private key used to sign auth requests sent by passport-saml, in single-line or PEM format.
+        - Example: `MIIEowIBAAKCAQEAxmJWY0eJcuV2uBtLn...YRk`
+        - Note: This would be better called `PRIVATE_KEY`, but `PRIVATE_CERT` is the current name.
+        - See [more information about passing keys and certificates](#passing-keys-and-certificates).
+        - See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures) for more information.
 
 - `SHARELATEX_SAML_DECRYPTION_PVK`
-    * Optional private key that will be used to attempt to decrypt any encrypted assertions that are received
+    * (optional) Private key that will be used to attempt to decrypt any encrypted assertions that are received, in PEM (multi-line) format.
+        - See [more information about passing keys and certificates](#passing-keys-and-certificates) for how to pass the key in PEM format.
+        - See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures) for more information.
 
 - `SHARELATEX_SAML_SIGNATURE_ALGORITHM`
     * Optionally set the signature algorithm for signing requests,
@@ -128,7 +133,54 @@ SHARELATEX_SAML_FIRST_NAME_FIELD=f_name
 SHARELATEX_SAML_LAST_NAME_FIELD=l_name
 ```
 
+# Passing Keys and Certificates
 
+The values of the `SHARELATEX_SAML_CERT` and `SHARELATEX_SAML_PRIVATE_CERT` environment variables can be either PEM formatted (multi-line) or single-line (as of Server Pro 2.5.0).
+
+The value of the `SHARELATEX_SAML_DECRYPTION_PVK` environment variable must be PEM formatted (multi-line). (But single-line may be [supported soon](https://github.com/node-saml/passport-saml/issues/524).)
+
+## In `docker-compose` (YAML) Files
+
+To pass a key or certificate in single-line format, you can just specify it as a string (don't include the begin or end lines, any internal whitespace, or any newline escapes, e.g. `\n`):
+
+```yaml
+  SHARELATEX_SAML_PRIVATE_CERT: MIIEowIBAAKCAQEAxmJWY0eJcuV2uBtLnQ4004fuknbODo5xIyRhkYNkls5n9OrBq4Lok6cjv7G2Q8mxAdlIUmzhTSyuNkrMMKZrPaMsAkNKE/aNpeWuSLXqcMs8T/8gYCDcEmC5KYEJakNtKb3ZX2FKwT4yHHpsNomLDzJD5DyJKbRpNBm2no7ggIy7TQRJ2H00mogQIQu8/fUANXVeGPshvLJU8MXEy/eiXkHJIT3DDA4VSr/C/tfP0tGJSNTM874urc4zej+4INuTuMPtesZS47J0AsPxQuxengS4M76cVt5cH+Iqd1nKe5UqiSKvLCXacPYg/T/Kdx0tBnwHIjKo/cbzZ+r+XynsCwIDAQABAoIBAFPWWwu5v6x+rJ1Ba8MDre93Eqty6cHdEJL5XQJRtMDGmcg3LYF94SwFBmaMg6pCIjvVx2qN+OjUaQsosQIeUlPKEV8jcLrfBx2E4xJ3Tow8V1C3UMdPG7Hojler4H633/oz8RkN1Lm1vxep5PFnTw0tAOQDcTPeulb6RuLbHqU0FEnf/jVOMhtPLcMAwJ3fkAJQ+ljFW2VKCQ83d+ci1p+NHY/dbGLSR4lK58mVghcRMO3zhe5scrbECHJMfT6fCb2TXdjaueFUGC6+fqUXvDj8HRfUilzTegNq8ZhwgMSw1HeX/PuiczSKc3aHYSsohMBugTErnkW+qF4ZkE+kxgECgYEA/sm7umcyFuZME+RWYL8Gsp8agH1OGEgsmIiMi1z6RTlTmdR8fN18ItzXyW+363VZln/1b5wCaPdLIxgASxybLAaxnKAXfmL7QvyVAaMwxj7N0ogvMQoNx2VuSGZSam2+LFVIMWHq1C+3fvVnCDLm6oHvIMK/zvEsPBBtz+L6rlECgYEAx1PrKogaGHCi1XgsrNv9aFaayRvmhzZbmiigF0iWKAd3KKww94BdyyGSVfMfyL23LAbMQDCrDNGpYAnpNZo/cL+OcGPYzlPsWDBrJub1HOA/H3WQlP4oEcfdbmJZhIkEwTGFHaCHynEu4ekiCrWz9+XVNCquTyqnmaVDEzAfEZsCgYA8jQbfUt0Vkh+sboyUq3FVC/jJZn4jyStICNOV3z/fKbOTkGsRZbW1t1RVHAbSn23uFXTn1GTCO1sQ+QhA0YiTGvgk5+sNb0qVbd+fpv/VbWGO0iyc8+24YIOoEyEtB+21LYNdsQ6U5M4wDvQwf6BfRQfmekIJVUmU8LaYPDIlMQKBgDSRiT/aTSeM7STnYMDl89sEnCXV2eJnD5mEhVQerJs5/M8ZOoDLtfDQlctdJ1DF1/0gfdWgADyNPuI5OuwMFhciLequKoufzoEjo97KonJPIdamJs9kiCTIVTm7bmhpyns5GCZMJAPb/cVOus+gRCpozuXHK9ltIm5/C0WQN2FpAoGBAOss6RN2krieqbn1mG8e2v5mMUd0CJkiJu2y5MnF3dYHXSQ3/ePAh/YgJOthpgYgBh+mV0DLqJhx/1DLS/xiqcoHDlndQDmYbtvvY7RlMo00+nGzkRVOfrqyhC+1KsYHGPbSQixNQXtvFbAAVMSo+RRBkVGINYGDFnlQUpkppYRk
+```
+
+To pass a key or certificate in multi-line format, use the YAML "block literal style with chomping indicator", `|-`:
+
+```yaml
+  SHARELATEX_SAML_PRIVATE_CERT: |-
+    -----BEGIN RSA PRIVATE KEY-----
+    MIIEowIBAAKCAQEAxmJWY0eJcuV2uBtLnQ4004fuknbODo5xIyRhkYNkls5n9OrB
+    q4Lok6cjv7G2Q8mxAdlIUmzhTSyuNkrMMKZrPaMsAkNKE/aNpeWuSLXqcMs8T/8g
+    YCDcEmC5KYEJakNtKb3ZX2FKwT4yHHpsNomLDzJD5DyJKbRpNBm2no7ggIy7TQRJ
+    2H00mogQIQu8/fUANXVeGPshvLJU8MXEy/eiXkHJIT3DDA4VSr/C/tfP0tGJSNTM
+    874urc4zej+4INuTuMPtesZS47J0AsPxQuxengS4M76cVt5cH+Iqd1nKe5UqiSKv
+    LCXacPYg/T/Kdx0tBnwHIjKo/cbzZ+r+XynsCwIDAQABAoIBAFPWWwu5v6x+rJ1B
+    a8MDre93Eqty6cHdEJL5XQJRtMDGmcg3LYF94SwFBmaMg6pCIjvVx2qN+OjUaQso
+    sQIeUlPKEV8jcLrfBx2E4xJ3Tow8V1C3UMdPG7Hojler4H633/oz8RkN1Lm1vxep
+    5PFnTw0tAOQDcTPeulb6RuLbHqU0FEnf/jVOMhtPLcMAwJ3fkAJQ+ljFW2VKCQ83
+    d+ci1p+NHY/dbGLSR4lK58mVghcRMO3zhe5scrbECHJMfT6fCb2TXdjaueFUGC6+
+    fqUXvDj8HRfUilzTegNq8ZhwgMSw1HeX/PuiczSKc3aHYSsohMBugTErnkW+qF4Z
+    kE+kxgECgYEA/sm7umcyFuZME+RWYL8Gsp8agH1OGEgsmIiMi1z6RTlTmdR8fN18
+    ItzXyW+363VZln/1b5wCaPdLIxgASxybLAaxnKAXfmL7QvyVAaMwxj7N0ogvMQoN
+    x2VuSGZSam2+LFVIMWHq1C+3fvVnCDLm6oHvIMK/zvEsPBBtz+L6rlECgYEAx1Pr
+    KogaGHCi1XgsrNv9aFaayRvmhzZbmiigF0iWKAd3KKww94BdyyGSVfMfyL23LAbM
+    QDCrDNGpYAnpNZo/cL+OcGPYzlPsWDBrJub1HOA/H3WQlP4oEcfdbmJZhIkEwTGF
+    HaCHynEu4ekiCrWz9+XVNCquTyqnmaVDEzAfEZsCgYA8jQbfUt0Vkh+sboyUq3FV
+    C/jJZn4jyStICNOV3z/fKbOTkGsRZbW1t1RVHAbSn23uFXTn1GTCO1sQ+QhA0YiT
+    Gvgk5+sNb0qVbd+fpv/VbWGO0iyc8+24YIOoEyEtB+21LYNdsQ6U5M4wDvQwf6Bf
+    RQfmekIJVUmU8LaYPDIlMQKBgDSRiT/aTSeM7STnYMDl89sEnCXV2eJnD5mEhVQe
+    rJs5/M8ZOoDLtfDQlctdJ1DF1/0gfdWgADyNPuI5OuwMFhciLequKoufzoEjo97K
+    onJPIdamJs9kiCTIVTm7bmhpyns5GCZMJAPb/cVOus+gRCpozuXHK9ltIm5/C0WQ
+    N2FpAoGBAOss6RN2krieqbn1mG8e2v5mMUd0CJkiJu2y5MnF3dYHXSQ3/ePAh/Yg
+    JOthpgYgBh+mV0DLqJhx/1DLS/xiqcoHDlndQDmYbtvvY7RlMo00+nGzkRVOfrqy
+    hC+1KsYHGPbSQixNQXtvFbAAVMSo+RRBkVGINYGDFnlQUpkppYRk
+    -----END RSA PRIVATE KEY-----
+```
+
+(The above private key is an example key from the [`xml-encryption`](https://github.com/auth0/node-xml-encryption/blob/435b1d0f01b1f218c51f07b01fb90df4a4e108de/test/test-auth0.key) library's test suite. **Do not use this key.**)
 
 # Metadata for the Identity Provider
 
