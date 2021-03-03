@@ -25,3 +25,38 @@ The path where your files are stored is specified in your settings file. This mi
 
 ## Redis
 Redis stores user sessions and pending document updates before they are flushed to Mongodb. To backup redis you can copy the RDB file to a secure location.
+
+
+# Migrating data between servers
+
+At best you do not have any valuable data in the new instance yet. We do not have a process for merging the data of instances.
+
+Assuming the new instance has not data yet, here are some steps you could follow.
+On a high level we produce a tar-ball of the mongo, redis and sharelatex volumes, copy it over to the new server and inflate it there again.
+
+With the default docker-compose file that would be:
+```
+# gracefully shutdown the old instance
+old-server$ docker stop sharelatex
+old-server$ docker stop mongo redis
+# create the tar-ball
+old-server$ tar --create --file backup.tar ~/sharelatex_data ~/mongo_data ~/redis_data
+
+# copy the backup.tar file from the old-server to the new-server using any method that fits
+
+# gracefully shutdown new instance
+old-server$ docker stop sharelatex
+old-server$ docker stop mongo redis
+
+# move new data, you can delete it too
+new-server$ mkdir backup-new
+new-server$ mv ~/sharelatex_data ~/mongo_data ~/redis_data backup-new/
+
+# populate data dirs again
+new-server$ tar --extract --file backup.tar
+
+# start containers
+new-server$ docker start mongo redis
+new-server$ docker start sharelatex
+```
+Depending on your docker-compose config, you may need to adjust the paths of the mongo/redis/sharelatex volume.
