@@ -30,10 +30,13 @@ Internally, the [passport-saml](https://github.com/bergie/passport-saml) module 
 
 - `SHARELATEX_SAML_ENTRYPOINT`
     * Entrypoint url for the SAML Identity Service
-	
+
+      Example: `https://idp.example.com/simplesaml/saml2/idp/SSOService.php`
+
 - `SHARELATEX_SAML_CALLBACK_URL`
     * Callback URL for Overleaf service. Should be the full URL of the `/saml/callback` path.
-      Example: `http://sharelatex.example.com/saml/callback`
+
+      Example: `https://sharelatex.example.com/saml/callback`
 
 - `SHARELATEX_SAML_ISSUER`
     * The Issuer name
@@ -123,8 +126,8 @@ Note, if `SHARELATEX_SAML_AUTHN_REQUEST_BINDING` is set to `HTTP-POST`, then `SH
 # Configuration Example
 
 ```
-SHARELATEX_SAML_ENTRYPOINT=https://your-saml-server.net/simplesaml/saml2/idp/SSOService.php
-SHARELATEX_SAML_CALLBACK_URL=http://your-sharelatex-server.net/saml/callback
+SHARELATEX_SAML_ENTRYPOINT=https://idp.example.com/simplesaml/saml2/idp/SSOService.php
+SHARELATEX_SAML_CALLBACK_URL=https://sharelatex.example.com/saml/callback
 SHARELATEX_SAML_ISSUER=sharelatex-saml
 SHARELATEX_SAML_IDENTITY_SERVICE_NAME=SAML
 SHARELATEX_SAML_EMAIL_FIELD=email
@@ -200,7 +203,7 @@ Here is an example of appropriate Service Provider metadata, note the `Assertion
     <AssertionConsumerService index="1"
                               isDefault="true"
                               Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST"
-                              Location="http://sharelatex-host/saml/callback" />
+                              Location="https://sharelatex.example.com/saml/callback" />
   </SPSSODescriptor>
 </EntityDescriptor>
 ```
