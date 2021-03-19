@@ -8,7 +8,7 @@ Available in Overleaf Server Pro is the ability to use a SAML server to manage u
 
 In Overleaf Server Pro, the SAML auth module is configured via environment variables.
 
-Internally, the [passport-saml](https://github.com/bergie/passport-saml) module is used, and these config values are passed along to `passport-saml`.
+Internally, the [passport-saml](https://github.com/node-saml/passport-saml) module is used, and these config values are passed along to `passport-saml`.
 
 
 - `SHARELATEX_SAML_IDENTITY_SERVICE_NAME`
@@ -45,18 +45,18 @@ Internally, the [passport-saml](https://github.com/bergie/passport-saml) module 
     * (optional) Identity Provider's public signing certificate, used to validate incoming SAML messages, in single-line format.
         - Example: `MIICizCCAfQCCQCY8tKaMc0BMjANBgkqh...W==`
         - See [more information about passing keys and certificates](#passing-keys-and-certificates).
-        - See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures) for more information.
+        - See [full documentation](https://github.com/node-saml/passport-saml/blob/master/README.md#security-and-signatures) for more information.
 
 - `SHARELATEX_SAML_PRIVATE_CERT`
     * (optional) Path to a file containing a PEM-formatted private key used to sign auth requests sent by passport-saml.
         - Note: This would be better called `PRIVATE_KEY_FILE`, but `PRIVATE_CERT` is the current name.
         - See [more information about passing keys and certificates](#passing-keys-and-certificates).
-        - See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures) for more information.
+        - See [full documentation](https://github.com/node-saml/passport-saml/blob/master/README.md#security-and-signatures) for more information.
 
 - `SHARELATEX_SAML_DECRYPTION_PVK`
     * (optional) Private key that will be used to attempt to decrypt any encrypted assertions that are received, in PEM (multi-line) format.
         - See [more information about passing keys and certificates](#passing-keys-and-certificates) for how to pass the key in PEM format.
-        - See [full documentation](https://github.com/bergie/passport-saml/blob/master/README.md#security-and-signatures) for more information.
+        - See [full documentation](https://github.com/node-saml/passport-saml/blob/master/README.md#security-and-signatures) for more information.
 
 - `SHARELATEX_SAML_SIGNATURE_ALGORITHM`
     * Optionally set the signature algorithm for signing requests,
@@ -107,7 +107,7 @@ Internally, the [passport-saml](https://github.com/bergie/passport-saml) module 
 - `SHARELATEX_SAML_CACHE_PROVIDER`
     * Defines the implementation for a cache provider used to store request Ids generated in SAML requests as
 	  part of `InResponseTo` validation.  Default is a built-in in-memory cache provider.
-	  See [link](https://github.com/bergie/passport-saml/blob/master/README.md)
+	  See [link](https://github.com/node-saml/passport-saml/blob/master/README.md)
 
 - `SHARELATEX_SAML_LOGOUT_URL`
     * base address to call with logout requests (default: `entryPoint`)
