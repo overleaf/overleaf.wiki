@@ -188,6 +188,8 @@ To pass a key or certificate in multi-line format, use the YAML "block literal s
 
 # Metadata for the Identity Provider
 
+Since version `2.6.0` Overleaf Server Pro includes and endpoint to retrieve Service Provider Metadata: `http://my-overleaf-instance.com/saml/meta`
+
 The Identity Provider will need to be configured to recognize the Overleaf server as a "Service Provider". Consult the documentation for your SAML server for instructions on how to do this.
 
 Here is an example of appropriate Service Provider metadata, note the `AssertionConsumerService.Location`, `EntityDescriptor.entityID` and `EntityDescriptor.ID` properties, and set as appropriate.
