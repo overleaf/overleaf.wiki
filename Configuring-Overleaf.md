@@ -23,3 +23,5 @@ configured correctly!
 
 * `SHARELATEX_ALLOW_ANONYMOUS_READ_AND_WRITE_SHARING`: If set to `'true'`, will allow anonymous users to view and edit projects shared via the new [link-sharing](https://www.sharelatex.com/blog/2017/11/27/integration-update-link-sharing.html) feature.
 * `EMAIL_CONFIRMATION_DISABLED`: When set to `'true'` the banner requesting email confirmation won't be displayed.
+
+* `ADDITIONAL_TEXT_EXTENSIONS`: an array of strings to configure additional extensions for editable files:`ADDITIONAL_TEXT_EXTENSIONS='["abc", "xyz"]'`
