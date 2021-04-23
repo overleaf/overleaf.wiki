@@ -1,3 +1,29 @@
+# Server Pro 2.6.1
+
+Release date: 2021-04-23
+
+Image ID: `dd382a10a3e5`
+
+This release includes performance and stability improvements for handling larger projects. These improvements are backed by changes to data structures in the Mongo database. The changes are implemented in a backwards compatible way for reading existing data, but new data is written in a backwards incompatible format. You may be able to upgrade without making any changes to the database at this time, but in case of a roll-back, you will not be able to read all the newly written data. A future release will migrate the old data to the new format. As with previous updates, please ensure you have a backup before upgrading.
+
+### Bugfixes
+- This release includes important security updates. It fixes some potential XSS vulnerabilities and upgrades to node 12 ahead of node 10 reaching end of life on 30 Apr 2021.
+- Fallback linearisation breaks PDF/A when not using sandboxed compiles.
+
+### New Features
+- SAML: Add `/saml/meta` endpoint to fetch [Service Provider Metadata](https://github.com/overleaf/overleaf/wiki/Server-Pro:-SAML-Config#metadata-for-the-identity-provider).
+- [New configuration parameters](https://github.com/overleaf/overleaf/wiki/Configuring-SMTP-Email) for SMTP: `SHARELATEX_EMAIL_SMTP_NAME` and `SHARELATEX_EMAIL_SMTP_LOGGER`.
+- Added [configurable AWS Region to email settings](https://github.com/overleaf/overleaf/wiki/Configuring-SMTP-Email) (`SHARELATEX_EMAIL_AWS_SES_REGION`).
+- [Allow Nginx connection limits to be changed](https://github.com/overleaf/overleaf/wiki/HTTPS-reverse-proxy-using-Nginx).
+- Administrators can now promote other users to administrator.
+- Added `ADDITIONAL_TEXT_EXTENSIONS` for customisation of [editable file types](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf).
+
+### Other
+- UI and performance improvements.
+- All services have been upgraded to Node v12 from v10.
+
+Note: `2.6.1` is the initial release on the `2.6.x` line, version `2.6.0` has not been published.
+
 # Server Pro 2.5.2
 
 Release date: 2021-01-26
