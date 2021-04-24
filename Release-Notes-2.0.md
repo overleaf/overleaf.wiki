@@ -15,7 +15,7 @@ This release includes performance and stability improvements for handling larger
 - [New configuration parameters](https://github.com/overleaf/overleaf/wiki/Configuring-SMTP-Email) for SMTP: `SHARELATEX_EMAIL_SMTP_NAME` and `SHARELATEX_EMAIL_SMTP_LOGGER`.
 - Added [configurable AWS Region to email settings](https://github.com/overleaf/overleaf/wiki/Configuring-SMTP-Email) (`SHARELATEX_EMAIL_AWS_SES_REGION`).
 - [Allow Nginx connection limits to be changed](https://github.com/overleaf/overleaf/wiki/HTTPS-reverse-proxy-using-Nginx).
-- Administrators can now promote other users to administrator.
+- Administrators can now promote other users to administrator again.
 - Added `ADDITIONAL_TEXT_EXTENSIONS` for customisation of [editable file types](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf).
 
 ### Other
