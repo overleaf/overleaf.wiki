@@ -1,3 +1,15 @@
+# Server Pro 2.6.2
+
+Release date: 2021-05-20
+
+Image ID: `1f1f4f1c4f02`
+
+### Bugfixes
+- Fixed `references` service crashing with `.bib` files larger than 6mb.
+- Fixed incorrect emailing attempt during user registration, which displayed an error message.
+- Fixed LDAP registration when `firstName` and `lastName` contain a list of variations with non-ascii characters.
+
+
 # Server Pro 2.6.1
 
 Release date: 2021-04-23
