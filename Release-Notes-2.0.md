@@ -6,7 +6,7 @@ Image ID: `1f1f4f1c4f02`
 
 ### Bugfixes
 - Fixed `references` service crashing with `.bib` files larger than 6mb.
-- Fixed incorrect emailing attempt during user registration, which displayed an error message.
+- Fixed incorrect emailing attempt during user registration, which displayed an error message in the logs.
 - Fixed LDAP registration when `firstName` and `lastName` contain a list of variations with non-ascii characters.
 
 
