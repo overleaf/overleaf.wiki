@@ -5,7 +5,11 @@ Once the Overleaf instance is running, visit the `/launchpad` page to set up you
 
 Alternatively, run the following command against your docker container to create your first user and make them an admin:
 
-```
+```bash
+# Overleaf Toolkit users:
+$ bin/docker-compose exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:create-admin --email=joe@example.com"
+
+# legacy docker-compose.yml users:
 $ docker exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:create-admin --email=joe@example.com"
 
 ```
@@ -15,7 +19,11 @@ This will create a user with the given email address if they don't already exist
 ## Deleting Users
 User can be deleted via the following command, projects will also be deleted so be careful with this.
 
-```
+```bash
+# Overleaf Toolkit users:
+$ bin/docker-compose exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:delete --email=joe@example.com"
+
+# legacy docker-compose.yml users:
 $ docker exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:delete --email=joe@example.com"
 
 ```
