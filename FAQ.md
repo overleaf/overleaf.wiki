@@ -10,8 +10,13 @@ Overleaf Server Pro's admin panel has the option to delete users, it can also be
 `db.users.remove({email:"delete_this_user@gmail.com"})`
 
 If you are running MongoDB under docker, you can get a mongo shell with:
-```
-docker-compose exec mongo bash
+
+```bash
+# Overleaf Toolkit users
+$ bin/mongo
+
+# Legacy docker-compose.yml users
+$ docker-compose exec mongo bash
 mongo
 > use sharelatex
 ```
@@ -20,29 +25,19 @@ mongo
 
 Create a mongo shell and check the number of entries in the `users` collection:
 
-```
-docker-compose exec mongo bash
-mongo
-> use sharelatex
+``` bash
 > db.users.count()
+16
 ```
 
 ## Giving admin rights to an existing user.
 
 Update the `isAdmin` field in the `users` collection:
 
-```
-db.users.updateOne({email:"<EMAIL_ADDRESS>"},{"$set": {isAdmin: true}})
-```
-
-```
-docker-compose exec mongo bash
-mongo
-> use sharelatex
+```bash
 > db.users.updateOne({email:"user@example.com"},{"$set": {isAdmin: true}})
 { "acknowledged" : true, "matchedCount" : 1, "modifiedCount" : 1 }
 ```
-
 
 ## Maximum size of projects in Overleaf
 Please see our [learn wiki](https://www.overleaf.com/learn/how-to/Uploading_a_project#Limitations_on_Uploads) for information on project size and upload limits.
