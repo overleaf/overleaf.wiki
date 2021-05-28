@@ -16,4 +16,4 @@ docker-compose --version
 docker ps
 ```
 
-Once you have Docker and `docker-compose` successfully installed, have a look at the [[Quick Start Guide]] to download the `docker-compose.yml` and start Overleaf.
+The [Overleaf Toolkit](https://github.com/overleaf/toolkit) includes a handy [`bin/doctor`](https://github.com/overleaf/toolkit/blob/master/doc/the-doctor.md) script that produces a report pointing to any unfulfilled dependency.
