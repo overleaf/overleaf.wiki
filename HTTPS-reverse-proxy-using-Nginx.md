@@ -1,5 +1,8 @@
 To run a Overleaf Docker image on HTTPS a reverse proxy will need to be added in front. We Recommend [Nginx](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/). [HAproxy](http://www.haproxy.org/) 1.5+ would also work. Apache seems to struggle with websockets so we don't recommend it.
 
+## TLS Proxy for Overleaf Toolkit environment
+
+For [Overleaf Toolkit](https://github.com/overleaf/toolkit) users, instructions to configure a TLS proxy based on NGINX can be found in the [Toolkit Documentation](https://github.com/overleaf/toolkit/blob/master/doc/tls-proxy.md).
 
 ## Example Nginx SSL config
 
