@@ -1,16 +1,15 @@
 ## Setup & Managing Overleaf
-- [Quickstart Guide](https://github.com/sharelatex/sharelatex/wiki/Quick-Start-Guide)
-- [Upgrading Containers](https://github.com/sharelatex/sharelatex/wiki/Upgrading-Containers)
+- [Quickstart Guide (Overleaf Toolkit)](https://github.com/overleaf/toolkit/blob/master/doc/quick-start-guide.md)
+- [Hardware Requirements](https://github.com/sharelatex/sharelatex/wiki/Hardware-Requirements)
+- [Database & Dependencies](https://github.com/sharelatex/sharelatex/wiki/Dependencies)
 - [Creating and managing users](https://github.com/sharelatex/sharelatex/wiki/Creating-and-managing-users)
 - [Configuring Email](https://github.com/sharelatex/sharelatex/wiki/Configuring-SMTP-Email)
 - [SSL & Nginx reverse proxy](https://github.com/sharelatex/sharelatex/wiki/HTTPS-reverse-proxy-using-Nginx)
-- [Database & Dependencies](https://github.com/sharelatex/sharelatex/wiki/Dependencies)
 - [Backing up data](https://github.com/sharelatex/sharelatex/wiki/Backup-of-Data)
 - [Configuring Headers, Footers & Logo](https://github.com/sharelatex/sharelatex/wiki/Configuring-Headers,-Footers-&-Logo)
 - [Password Restrictions](https://github.com/sharelatex/sharelatex/wiki/Password-restrictions)
 - [i18n Languages](https://github.com/sharelatex/sharelatex/wiki/i18n-Languages)
 - [Logging](https://github.com/sharelatex/sharelatex/wiki/Log-files)
-- [Hardware Requirements](https://github.com/sharelatex/sharelatex/wiki/Hardware-Requirements)
 - [Common Config Options](https://github.com/sharelatex/sharelatex/wiki/Configuring-Overleaf)
 - [F.A.Q](https://github.com/sharelatex/sharelatex/wiki/FAQ)
 - [Troubleshooting](https://github.com/overleaf/overleaf/wiki/Troubleshooting)
@@ -23,3 +22,7 @@
 - [SAML](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-SAML-Config)
 - [Templates System](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-Setting-up-templates)
 - [Learn Pages](https://github.com/overleaf/overleaf/wiki/Server-Pro:-Adding--learn-pages)
+
+## Legacy
+- [Quickstart Guide](https://github.com/sharelatex/sharelatex/wiki/Quick-Start-Guide)
+- [Upgrading Containers](https://github.com/sharelatex/sharelatex/wiki/Upgrading-Containers)
