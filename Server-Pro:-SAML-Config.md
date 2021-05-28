@@ -1,14 +1,19 @@
-# Overleaf SAML
-
 Available in Overleaf Server Pro is the ability to use a SAML server to manage users.
 
+## Overleaf Toolkit Users
+
+The [Overleaf Toolkit](https://github.com/overleaf/toolkit) contains a specific [section for SAML configuration](https://github.com/overleaf/toolkit/blob/master/doc/saml.md). 
+
+The information in this page is valid for both Overleaf Toolkit Users and legacy `docker-compose.yml` users.
 
 
-# Configuration
+## Configuration
 
 In Overleaf Server Pro, the SAML auth module is configured via environment variables.
 
 Internally, the [passport-saml](https://github.com/node-saml/passport-saml) module is used, and these config values are passed along to `passport-saml`.
+
+### Environment Variables
 
 
 - `SHARELATEX_SAML_IDENTITY_SERVICE_NAME`
@@ -118,14 +123,25 @@ Internally, the [passport-saml](https://github.com/node-saml/passport-saml) modu
 - `SHARELATEX_SAML_ADDITIONAL_LOGOUT_PARAMS`
     * JSON dictionary of additional query params to add to 'logout' requests
 
-# Using Http Post
+## Using Http Post
 
 Note, if `SHARELATEX_SAML_AUTHN_REQUEST_BINDING` is set to `HTTP-POST`, then `SHARELATEX_SAML_SKIP_REQUEST_COMPRESSION` must also be set to `true`.
 
 
-# Configuration Example
+## Configuration Example
 
 ```
+# passed as docker parameters
+--env SHARELATEX_SAML_ENTRYPOINT='https://idp.example.com/simplesaml/saml2/idp/SSOService.php'
+--env SHARELATEX_SAML_CALLBACK_URL='https://sharelatex.example.com/saml/callback'
+--env SHARELATEX_SAML_ISSUER='sharelatex-saml'
+--env SHARELATEX_SAML_IDENTITY_SERVICE_NAME='SAML'
+--env SHARELATEX_SAML_EMAIL_FIELD='email'
+--env SHARELATEX_SAML_FIRST_NAME_FIELD='f_name'
+--env SHARELATEX_SAML_LAST_NAME_FIELD='l_name'
+
+# as a docker env file, or in Overleaf Toolkit's "variables.env" file
+
 SHARELATEX_SAML_ENTRYPOINT=https://idp.example.com/simplesaml/saml2/idp/SSOService.php
 SHARELATEX_SAML_CALLBACK_URL=https://sharelatex.example.com/saml/callback
 SHARELATEX_SAML_ISSUER=sharelatex-saml
@@ -133,9 +149,20 @@ SHARELATEX_SAML_IDENTITY_SERVICE_NAME=SAML
 SHARELATEX_SAML_EMAIL_FIELD=email
 SHARELATEX_SAML_FIRST_NAME_FIELD=f_name
 SHARELATEX_SAML_LAST_NAME_FIELD=l_name
+
+## as part of the "environment" section in a "docker-compose.yml" file
+
+environment:
+     SHARELATEX_SAML_ENTRYPOINT: 'https://idp.example.com/simplesaml/saml2/idp/SSOService.php'
+     SHARELATEX_SAML_CALLBACK_URL: 'https://sharelatex.example.com/saml/callback'
+     SHARELATEX_SAML_ISSUER: 'sharelatex-saml'
+     SHARELATEX_SAML_IDENTITY_SERVICE_NAME: 'SAML'
+     SHARELATEX_SAML_EMAIL_FIELD: 'email'
+     SHARELATEX_SAML_FIRST_NAME_FIELD: 'f_name'
+     SHARELATEX_SAML_LAST_NAME_FIELD: 'l_name'
 ```
 
-# Passing Keys and Certificates
+## Passing Keys and Certificates
 
 As of Server Pro 2.5.0:
 
@@ -143,7 +170,7 @@ As of Server Pro 2.5.0:
 - The value of the `SHARELATEX_SAML_PRIVATE_CERT` environment variable should be a full path to a file which contains the private key in PEM format.
 - The value of the `SHARELATEX_SAML_DECRYPTION_PVK` environment variable must be passed in PEM format (multi-line). (But single-line may be [supported soon](https://github.com/node-saml/passport-saml/issues/524).)
 
-## In `docker-compose` (YAML) Files
+### In `docker-compose` (YAML) Files
 
 To pass a key or certificate in single-line format, you can just specify it as a string (don't include the begin or end lines, any internal whitespace, or any newline escapes, e.g. `\n`):
 
@@ -186,7 +213,7 @@ To pass a key or certificate in multi-line format, use the YAML "block literal s
 
 (The above private key is an example key from the [`xml-encryption`](https://github.com/auth0/node-xml-encryption/blob/435b1d0f01b1f218c51f07b01fb90df4a4e108de/test/test-auth0.key) library's test suite. **Do not use this key.**)
 
-# Metadata for the Identity Provider
+## Metadata for the Identity Provider
 
 Since version `2.6.0` Overleaf Server Pro includes and endpoint to retrieve Service Provider Metadata: `http://my-overleaf-instance.com/saml/meta`
 
