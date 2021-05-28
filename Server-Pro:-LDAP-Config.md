@@ -119,7 +119,7 @@ At Overleaf, we test the LDAP integration against a [test openldap server](https
 --env SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN='true'
 
 
-# as a docker env file
+# as a docker env file, or in Overleaf Toolkit's "variables.env" file
 
 SHARELATEX_LDAP_URL=ldap://ourldapserver:389
 SHARELATEX_LDAP_SEARCH_BASE=ou=people,dc=planetexpress,dc=com
@@ -130,6 +130,19 @@ SHARELATEX_LDAP_EMAIL_ATT=mail
 SHARELATEX_LDAP_NAME_ATT=cn
 SHARELATEX_LDAP_LAST_NAME_ATT=sn
 SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN=true
+
+## as part of the "environment" section in a "docker-compose.yml" file
+
+environment:
+    SHARELATEX_LDAP_URL: 'ldap://ldap:389'
+    SHARELATEX_LDAP_SEARCH_BASE: 'ou=people,dc=planetexpress,dc=com'
+    SHARELATEX_LDAP_SEARCH_FILTER: '(uid={{username}})'
+    SHARELATEX_LDAP_BIND_DN: 'cn=admin,dc=planetexpress,dc=com'
+    SHARELATEX_LDAP_BIND_CREDENTIALS: 'GoodNewsEveryone'
+    SHARELATEX_LDAP_EMAIL_ATT: 'mail'
+    SHARELATEX_LDAP_NAME_ATT: 'cn'
+    SHARELATEX_LDAP_LAST_NAME_ATT: 'sn'
+    SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN: 'true'
 ```
 
 
