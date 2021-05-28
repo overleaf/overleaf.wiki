@@ -1,16 +1,18 @@
-Overleaf LDAP
-==============
 Available in Overleaf Server Pro is the ability to use a LDAP server to manage users. It is also possible to use with Active Directory systems.
 
 Note, versions of Overleaf Server Pro prior to v0.5.1 used a different LDAP configuration format, see [Server Pro: LDAP Config (legacy)](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-LDAP-Config-(legacy)) for more details.
 
+## Overleaf Toolkit Users
 
-Config
----
+The [Overleaf Toolkit](https://github.com/overleaf/toolkit) contains a specific [section for LDAP configuration](https://github.com/overleaf/toolkit/blob/master/doc/ldap.md). 
+
+The information in this page is valid for both Overleaf Toolkit Users and legacy `docker-compose.yml` users.
+
+## Configuration
 
 Internally, Overleaf LDAP uses the [passport-ldapauth](https://github.com/vesse/passport-ldapauth) library. Most of these configuration options are passed through to the `server` config object which is used to configure `passport-ldapauth`. If you are having issues configuring LDAP, it is worth reading the README for `passport-ldapauth` to get a feel for the configuration it expects.
 
-#### Environment Variables
+### Environment Variables
 
 - `SHARELATEX_LDAP_URL` =
     Url of the LDAP server,
@@ -100,14 +102,12 @@ Internally, Overleaf LDAP uses the [passport-ldapauth](https://github.com/vesse/
 
 
 
-LDAP Config Example
-----------------
+## LDAP Config Example
 
 At Overleaf, we test the LDAP integration against a [test openldap server](https://github.com/rroemhild/docker-test-openldap). The following is an example of a working configuration:
 
 ```
 # passed as docker parameters
-
 --env SHARELATEX_LDAP_URL='ldap://ourldapserver:389'
 --env SHARELATEX_LDAP_SEARCH_BASE='ou=people,dc=planetexpress,dc=com'
 --env SHARELATEX_LDAP_SEARCH_FILTER='(uid={{username}})'
@@ -118,9 +118,7 @@ At Overleaf, we test the LDAP integration against a [test openldap server](https
 --env SHARELATEX_LDAP_LAST_NAME_ATT='sn'
 --env SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN='true'
 
-
 # as a docker env file, or in Overleaf Toolkit's "variables.env" file
-
 SHARELATEX_LDAP_URL=ldap://ourldapserver:389
 SHARELATEX_LDAP_SEARCH_BASE=ou=people,dc=planetexpress,dc=com
 SHARELATEX_LDAP_SEARCH_FILTER=(uid={{username}})
@@ -132,7 +130,6 @@ SHARELATEX_LDAP_LAST_NAME_ATT=sn
 SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN=true
 
 ## as part of the "environment" section in a "docker-compose.yml" file
-
 environment:
     SHARELATEX_LDAP_URL: 'ldap://ldap:389'
     SHARELATEX_LDAP_SEARCH_BASE: 'ou=people,dc=planetexpress,dc=com'
@@ -146,7 +143,7 @@ environment:
 ```
 
 
-### Testing, Config & Debugging
+## Testing, Config & Debugging
 
 After bootstrapping Server Pro for the first time, an existing LDAP user must be given admin permissions visiting `/launchpad` page (or [via CLI](https://github.com/overleaf/overleaf/wiki/Creating-and-managing-users#creating-the-first-admin-user), but in this case ignoring password confirmation). 
 
