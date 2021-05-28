@@ -15,7 +15,7 @@
 - [F.A.Q](https://github.com/sharelatex/sharelatex/wiki/FAQ)
 - [Troubleshooting](https://github.com/overleaf/overleaf/wiki/Troubleshooting)
 
-## Server Pro:
+## Server Pro
 - [Getting Server Pro](https://github.com/sharelatex/sharelatex/wiki/Getting-Server-Pro)
 - [Setup and Update](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-setup)
 - [Sandboxed Compiles](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-sandboxed-compiles)
