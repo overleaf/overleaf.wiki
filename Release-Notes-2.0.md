@@ -1,3 +1,19 @@
+# Server Pro 2.7.0
+
+Release date: 2021-07-12
+
+Image ID: `e8efe0e39698`
+
+### Bugfixes
+- Fixed comment attribution in projects with anonymous comments 
+- Fixed collaborators redirected out of a project when the owner edited the collaborators
+- Fixed redis connections in the host machine when no password authentication is defined [#895](https://github.com/overleaf/overleaf/pull/895)
+- Fixed `host` headers in i18n installs [#896](https://github.com/overleaf/overleaf/pull/896)
+
+### Other changes
+- Many small improvements and bugfixes
+
+
 # Server Pro 2.6.2
 
 Release date: 2021-05-20
