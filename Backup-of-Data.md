@@ -10,9 +10,11 @@ We advise setting up a maintenance window during which users are unable to edit 
 
 The admin interface `https://sharelatex.example.com/admin` (`Close Editor` tab) provides buttons for closing the editor and disconnecting users. Closing the editor stops users from opening new editor sessions, but keeps existing sessions open. Disconnecting users is happening with a 10 seconds grace period before the page reloads.
 
-You will need to close the editor first, then disconnect all users before starting the backup process.
+You will need to close the editor first, then disconnect all users.
 
-Once you are done with the backup you will need to restart the sharelatex container to restore editing capability.
+Stop the `sharelatex` container and starting the backup process.
+
+Once you are done with the backup you will need to restart the `sharelatex` container to restore editing capability.
 
 ## Overleaf Toolkit Users
 
@@ -44,26 +46,28 @@ On a high level we produce a tar-ball of the mongo, redis and sharelatex volumes
 
 With the default docker-compose file that would be:
 ```
-# gracefully shutdown the old instance
+# Gracefully shutdown the old instance
+# (Press the buttons in the admin panel as notes above.)
 old-server$ docker stop sharelatex
 old-server$ docker stop mongo redis
-# create the tar-ball
+
+# Create the tar-ball
 old-server$ tar --create --file backup.tar ~/sharelatex_data ~/mongo_data ~/redis_data
 
-# copy the backup.tar file from the old-server to the new-server using any method that fits
+# Copy the backup.tar file from the old-server to the new-server using any method that fits
 
-# gracefully shutdown new instance
-old-server$ docker stop sharelatex
-old-server$ docker stop mongo redis
+# Gracefully shutdown new instance (if started yet)
+new-server$ docker stop sharelatex
+new-server$ docker stop mongo redis
 
-# move new data, you can delete it too
+# Move new data, you can delete it too
 new-server$ mkdir backup-new
 new-server$ mv ~/sharelatex_data ~/mongo_data ~/redis_data backup-new/
 
-# populate data dirs again
+# Populate data dirs again
 new-server$ tar --extract --file backup.tar
 
-# start containers
+# Start containers
 new-server$ docker start mongo redis
 new-server$ docker start sharelatex
 ```
