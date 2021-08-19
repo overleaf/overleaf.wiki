@@ -16,14 +16,6 @@ Stop the `sharelatex` container and starting the backup process.
 
 Once you are done with the backup you will need to restart the `sharelatex` container to restore editing capability.
 
-## Overleaf Toolkit Users
-
-For [Overleaf Toolkit](https://github.com/overleaf/toolkit/blob/master/doc/persistent-data.md) users, the Toolkit documentation [contains instructions to facilitate the backup process](https://github.com/overleaf/toolkit/blob/master/doc/persistent-data.md), including:
-
-- The commands to shutdown and restart your Overleaf instance
-- The procedure to backup and restore your data files.
-
-
 ## Backup Tips
 Backups need to be on a separate server to the one Overleaf running on, ideally in a different location entirely. Running multiple instances of mongodb is also not a backup as it will not prevent against corruption.
 
