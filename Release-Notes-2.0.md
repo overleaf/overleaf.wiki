@@ -2,7 +2,7 @@
 
 Release date: 2021-07-12
 
-Image ID: `e8efe0e39698`
+Image ID: `e8efe0e39698` (Community Edition Image ID: `9ca6a3256fb6`)
 
 ### Bugfixes
 - Fixed comment attribution in projects with anonymous comments 
@@ -18,7 +18,7 @@ Image ID: `e8efe0e39698`
 
 Release date: 2021-05-20
 
-Image ID: `1f1f4f1c4f02`
+Image ID: `1f1f4f1c4f02` (Community Edition Image ID: `2d8a8b6d1930`)
 
 ### Bugfixes
 - Fixed `references` service crashing with `.bib` files larger than 6mb.
@@ -30,7 +30,7 @@ Image ID: `1f1f4f1c4f02`
 
 Release date: 2021-04-23
 
-Image ID: `dd382a10a3e5`
+Image ID: `dd382a10a3e5` (Community Edition Image ID: `cfd4ec616219`)
 
 This release includes performance and stability improvements for handling larger projects. These improvements are backed by changes to data structures in the Mongo database. The changes are implemented in a backwards compatible way for reading existing data, but new data is written in a backwards incompatible format. You may be able to upgrade without making any changes to the database at this time, but in case of a roll-back, you will not be able to read all the newly written data. A future release will migrate the old data to the new format. As with previous updates, please ensure you have a backup before upgrading.
 
@@ -56,7 +56,7 @@ Note: `2.6.1` is the initial release on the `2.6.x` line, version `2.6.0` has no
 
 Release date: 2021-01-26
 
-Image ID: `8afec2bb0ace`
+Image ID: `8afec2bb0ace` (Community Edition Image ID: `62b08784fc5d`)
 
 ### Bugfixes
 
@@ -66,7 +66,7 @@ Image ID: `8afec2bb0ace`
 
 Release date: 2021-01-14
 
-Image ID: `e9a932e0effd`
+Image ID: `e9a932e0effd` (Community Edition Image ID: `5d6493ce30fe`)
 
 ### Bugfixes
 - Fixed log rotation
@@ -75,7 +75,7 @@ Image ID: `e9a932e0effd`
 
 Release date: 2020-11-20
 
-Image ID: `7ae2382c68b3`
+Image ID: `7ae2382c68b3` (Community Edition Image ID: `6e6f3526af69`)
 
 ### New Features
 - [File Outline](https://www.overleaf.com/blog/new-feature-file-outline-is-now-available-on-overleaf).
@@ -94,7 +94,7 @@ Image ID: `7ae2382c68b3`
 
 Release date: 2020-10-5
 
-Image ID: `83c76915b65a`
+Image ID: `83c76915b65a` (Community Edition Image ID: `814858a6bb38`)
 
 ### Bugfixes
 - Fixed anonymous read/write sharing
@@ -104,7 +104,7 @@ Image ID: `83c76915b65a`
 
 Release date: 2020-08-26
 
-Image ID: `6cf8c22f2903`
+Image ID: `6cf8c22f2903` (Community Edition Image ID: `4be5fcb14878`)
 
 No changes from 2.4.0. This release is just to keep the version numbering consistent between Server Pro and Community Edition.
 
@@ -112,7 +112,7 @@ No changes from 2.4.0. This release is just to keep the version numbering consis
 
 Release date: 2020-08-20
 
-Image ID: `6cf8c22f2903`
+Image ID: `6cf8c22f2903` (Community Edition Image ID: `2ff144360052`)
 
 ### New Features
 - Audit log for users' account settings updates
@@ -127,7 +127,7 @@ Image ID: `6cf8c22f2903`
 
 Release date: 2020-06-30
 
-Image ID: `6fc8c7709df6`
+Image ID: `6fc8c7709df6` (Community Edition Image ID: `050f166647d2`)
 
 ### Bugfixes
 - Fixed [sync between editor and pdf with synctex when not using sandboxed compiles](https://github.com/overleaf/overleaf/issues/756).
@@ -136,7 +136,7 @@ Image ID: `6fc8c7709df6`
 
 Release date: 2020-06-11
 
-Image ID: `feb1b349654b`
+Image ID: `feb1b349654b` (Community Edition Image ID: `843316001077`)
 
 ### New Features
 - [TexLive version selector](https://www.overleaf.com/blog/new-feature-select-your-tex-live-compiler-version)
@@ -154,8 +154,6 @@ Image ID: `feb1b349654b`
 - Improvements to dashboard tag management
 - Many small improvements and bugfixes
 
-
-
 # Server Pro 2.2.1
 
 Release date: 2020-03-10
@@ -170,7 +168,7 @@ Image ID: `11dce4970997`
 
 Release date: 2020-02-10
 
-Image ID: `4b4d9f8d4fad`
+Image ID: `4b4d9f8d4fad` (Community Edition Image ID: `0867310d1151`)
 
 ### Bugfixes
 
@@ -187,7 +185,7 @@ Image ID: `4b4d9f8d4fad`
 
 Release date: 2020-01-21
 
-Image ID: `23f9a28eeef2`
+Image ID: `23f9a28eeef2` (Community Edition Image ID: `e01ae3fd29ac`)
 
 ### Bugfixes
 - Fixed unable to share projects via email address.
@@ -196,7 +194,7 @@ Image ID: `23f9a28eeef2`
 
 Release date: 2020-01-14
 
-Image ID: `61a994c2584f`
+Image ID: `61a994c2584f` (Community Edition Image ID: `503763f211f2`)
 
 ### New Features
 - Email confirmation banner can be disabled with the new environment variable `EMAIL_CONFIRMATION_DISABLED: 'true'`
@@ -226,7 +224,7 @@ Image ID: `d29f5373eca9`
 
 Release date: 2019-11-26
 
-Image ID: `9907ccc100e5`
+Image ID: `9907ccc100e5` (Community Edition Image ID: `de647e8b462c`)
 
 ### Bugfixes
 - Fixed link sharing for anonymous users when `SHARELATEX_ALLOW_PUBLIC_ACCESS: 'true'` and `SHARELATEX_ALLOW_ANONYMOUS_READ_AND_WRITE_SHARING: 'true'`.
@@ -244,7 +242,7 @@ Image ID: `9907ccc100e5`
 
 Release date: 2019-10-18
 
-Image ID: `cb014e03204a`
+Image ID: `cb014e03204a` (Community Edition Image ID: `708b20c0a403`)
 
 ### Bugfixes
 - Fixed ["Delete Forever" button has no effect](https://github.com/overleaf/overleaf/issues/644).
@@ -257,7 +255,7 @@ Image ID: `cb014e03204a`
 
 Release date: 2019-10-09
 
-Image ID: `8fdd3419f5a5`
+Image ID: `8fdd3419f5a5` (Community Edition Image ID: `2cdbdc229d4f`)
 
 A lot has changed in the last few years, with ShareLaTeX [joining forces with Overleaf](https://www.overleaf.com/blog/518-exciting-news-sharelatex-is-joining-overleaf) to create one incredible authoring platform. Now that the merge is complete it's time to release a new version of ~ShareLaTeX~ Overleaf Community Edition and Server Pro!
 
