@@ -1,3 +1,17 @@
+# Server Pro 2.7.1
+
+Release date: TBD
+
+Image ID: `823f6cb592f4` (Community Edition Image ID: `4f7d059759d2`)
+
+### Bugfixes
+
+- This release includes a security update preventing editor sessions from being disconnected.
+
+### New Features
+
+- An image placeholder is displayed when a template preview is not generated (due to having `ENABLE_CONVERSIONS` environment variable set to `false`).
+
 # Server Pro 2.7.0
 
 Release date: 2021-07-12
