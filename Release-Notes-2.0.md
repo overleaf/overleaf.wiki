@@ -1,6 +1,6 @@
 # Server Pro 2.7.1
 
-Release date: TBD
+Release date: 2021-09-16
 
 Image ID: `823f6cb592f4` (Community Edition Image ID: `4f7d059759d2`)
 
