@@ -1,6 +1,6 @@
 # Server Pro 3.0.1
 
-Release date: TBD
+Release date: 2021-10-05
 
 Image ID: `5e87b3c5ad41` (Community Edition Image ID: `9155d8a13aaa`)
 
