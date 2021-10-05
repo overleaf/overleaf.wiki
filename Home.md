@@ -12,6 +12,7 @@ The [legacy instructions](https://github.com/overleaf/overleaf/wiki/Quick-Start-
 Sign up to the [mailing list](https://mailchi.mp/overleaf.com/community-edition-and-server-pro) to get updates on Overleaf Releases and development
 
 ### Release Notes
+* [Release Notes - 3.x.x](https://github.com/overleaf/overleaf/wiki/Release-Notes-3.x.x)
 * [Release Notes - 2.x.x](https://github.com/overleaf/overleaf/wiki/Release-Notes-2.0)
 * [[Release Notes - 1.0.0]]
 * [[Release Notes - 0.6.0]]
