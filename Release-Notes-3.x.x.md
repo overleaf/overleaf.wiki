@@ -13,3 +13,10 @@ We've recently updated the way we tag our docker images. In addition to `3.0.1`,
 `latest` tag won't be immediately updated to this new major version. If you're using a `docker-compose.yml` please update your `image` tag to `3`, `3.0` or `3.0.1`. [Toolkit](https://github.com/overleaf/toolkit) users can continue using the [`bin/upgrade`](https://github.com/overleaf/toolkit/blob/master/doc/upgrading.md) script as usual.
 
 **Important**: before upgrading to this new major version you need to upgrade to version `2.7.1` first.
+
+# Troubleshooting
+
+If upgrading from `2.7.1` to `3.0.1` fails with messages containing `MongoError: Error during migrate "20190912145029_create_tags_indexes": E11000 duplicate key error collection: sharelatex.tags index: user_id_1_name_1 dup key: {<…>}` this means that one of your users has multiple tags/folders with the same name.
+
+To recover, revert to your `2.7.1` backups and ask the user to make their tag/folder names unique. (The user id and specific tag name will be reported in the error message, so you can contact the affected user and mention the specific tag name that is problematic.) Then attempt the upgrade again.
+
