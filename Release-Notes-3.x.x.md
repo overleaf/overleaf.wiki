@@ -20,3 +20,19 @@ If upgrading from `2.7.1` to `3.0.1` fails with messages containing `MongoError:
 
 To recover, revert to your `2.7.1` backups and ask the user to make their tag/folder names unique. (The user id and specific tag name will be reported in the error message, so you can contact the affected user and mention the specific tag name that is problematic.) Then attempt the upgrade again.
 
+You can also attempt to detect multiple tags in advance, before you upgrade, with the following aggregate:
+
+```
+docker exec -it mongo mongo
+use sharelatex
+
+db.tags.aggregate([
+  {$group: {
+    _id: {name: "$name", user_id: "$user_id"},
+    count: {$sum: 1}
+  }},
+  {$match: {count: {$gt: 1}}},
+  {$sort: {count: -1}}
+])
+```
+If it returns no results, there are no duplicate tags, and the migration should succeed.
