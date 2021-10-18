@@ -47,7 +47,7 @@ Internally, the [passport-saml](https://github.com/node-saml/passport-saml) modu
     * The Issuer name
 
 - `SHARELATEX_SAML_CERT`
-    * (optional) Identity Provider's public signing certificate, used to validate incoming SAML messages, in single-line format.
+    * (required since `2.7.0`) Identity Provider's public signing certificate, used to validate incoming SAML messages, in single-line format.
         - Example: `MIICizCCAfQCCQCY8tKaMc0BMjANBgkqh...W==`
         - See [more information about passing keys and certificates](#passing-keys-and-certificates).
         - See [full documentation](https://github.com/node-saml/passport-saml/blob/master/README.md#security-and-signatures) for more information.
@@ -164,7 +164,11 @@ environment:
 
 ## Passing Keys and Certificates
 
-As of Server Pro 2.5.0:
+As of Server Pro `2.7.0`:
+
+- The value of the `SHARELATEX_SAML_CERT` environment variable cannot be empty.
+
+As of Server Pro `2.5.0`:
 
 - The value of the `SHARELATEX_SAML_CERT` environment variable must be passed in single-line format (without the begin and end lines from the PEM format; see below for more information).
 - The value of the `SHARELATEX_SAML_PRIVATE_CERT` environment variable should be a full path to a file which contains the private key in PEM format.
