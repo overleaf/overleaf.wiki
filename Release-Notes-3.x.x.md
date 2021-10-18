@@ -16,6 +16,8 @@ We've recently updated the way we tag our docker images. In addition to `3.0.1`,
 
 # Troubleshooting
 
+### Duplicate Keys
+
 If upgrading from `2.7.1` to `3.0.1` fails with messages containing `MongoError: Error during migrate "20190912145029_create_tags_indexes": E11000 duplicate key error collection: sharelatex.tags index: user_id_1_name_1 dup key: {<…>}` this means that one of your users has multiple tags/folders with the same name.
 
 To recover, revert to your `2.7.1` backups and ask the user to make their tag/folder names unique. (The user id and specific tag name will be reported in the error message, so you can contact the affected user and mention the specific tag name that is problematic.) Then attempt the upgrade again.
@@ -36,3 +38,10 @@ db.tags.aggregate([
 ])
 ```
 If it returns no results, there are no duplicate tags, and the migration should succeed.
+
+
+### SAML initialisation error
+
+You might see a `cert is required` error when upgrading from Server Pro `2.6.2` or earlier if `SHARELATEX_SAML_CERT` [is not provided](https://github.com/overleaf/overleaf/wiki/Server-Pro:-SAML-Config#passing-keys-and-certificates).
+
+If you come across the issue, please add the `SHARELATEX_SAML_CERT` value, and update your instance to `2.7.1` before attempting to upgrade to `3.x.x`.
