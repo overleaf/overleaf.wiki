@@ -25,6 +25,7 @@ Image ID: `e8efe0e39698` (Community Edition Image ID: `9ca6a3256fb6`)
 - Fixed `host` headers in i18n installs [#896](https://github.com/overleaf/overleaf/pull/896)
 
 ### Other changes
+- `SHARELATEX_SAML_CERT` [is now required](https://github.com/overleaf/overleaf/wiki/Server-Pro:-SAML-Config#passing-keys-and-certificates) for SAML setup.
 - Many small improvements and bugfixes
 
 
