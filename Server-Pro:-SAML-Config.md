@@ -13,6 +13,8 @@ In Overleaf Server Pro, the SAML auth module is configured via environment varia
 
 Internally, the [passport-saml](https://github.com/node-saml/passport-saml) module is used, and these config values are passed along to `passport-saml`.
 
+The environment variable `EXTERNAL_AUTH=saml` is required to enable the SAML authentication module.
+
 ### Environment Variables
 
 
