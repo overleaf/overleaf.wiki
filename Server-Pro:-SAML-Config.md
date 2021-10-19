@@ -166,7 +166,7 @@ environment:
 
 As of Server Pro `2.7.0`:
 
-- The value of the `SHARELATEX_SAML_CERT` environment variable cannot be empty.
+- The value of the `SHARELATEX_SAML_CERT` environment variable cannot be empty if SAML is enabled (with `EXTERNAL_AUTH=saml`, or `SHARELATEX_SAML_ENTRYPOINT` is set).
 
 As of Server Pro `2.5.0`:
 
