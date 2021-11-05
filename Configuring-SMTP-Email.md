@@ -26,6 +26,8 @@ Email can be configured via environmental variables passed to the docker contain
 * `SHARELATEX_EMAIL_SMTP_PASS`: Password for SMTP User
 * `SHARELATEX_EMAIL_SMTP_TLS_REJECT_UNAUTH`: Rejected unauthorized tls connections
 * `SHARELATEX_EMAIL_SMTP_IGNORE_TLS`: turns off STARTTLS support if true
+* `SHARELATEX_EMAIL_SMTP_NAME`: optional hostname of the client, used for identifying to the server, defaults to hostname of the machine.
+* `SHARELATEX_EMAIL_SMTP_LOGGER`: when set to `true` prints logging messages to `web.log`.
 
 #### Customisation
 
