@@ -5,7 +5,7 @@
 - [Creating and managing users](https://github.com/sharelatex/sharelatex/wiki/Creating-and-managing-users)
 - [Configuring Email](https://github.com/sharelatex/sharelatex/wiki/Configuring-SMTP-Email)
 - [SSL & Nginx reverse proxy](https://github.com/sharelatex/sharelatex/wiki/HTTPS-reverse-proxy-using-Nginx)
-- [Backing up data](https://github.com/sharelatex/sharelatex/wiki/Backup-of-Data)
+- [Data and Backups](https://github.com/sharelatex/sharelatex/wiki/Backup-of-Data)
 - [Configuring Headers, Footers & Logo](https://github.com/sharelatex/sharelatex/wiki/Configuring-Headers,-Footers-&-Logo)
 - [Password Restrictions](https://github.com/sharelatex/sharelatex/wiki/Password-restrictions)
 - [i18n Languages](https://github.com/sharelatex/sharelatex/wiki/i18n-Languages)
