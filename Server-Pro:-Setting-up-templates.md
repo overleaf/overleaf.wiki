@@ -2,7 +2,10 @@
 
 A single Overleaf user is responsible for publishing the curated list of templates that are visible on `/templates`. To set this, use the ENV var `SHARELATEX_TEMPLATES_USER_ID`, for instance:
 
-`--env SHARELATEX_TEMPLATES_USER_ID=56a8865231faeb5f07d69959`
+```bash
+# toolkit/variables.env
+SHARELATEX_TEMPLATES_USER_ID=56a8865231faeb5f07d69959
+```
 
 To obtain the user id of the user you wish to publish public templates, log in as the admin user you created when you set up Server Pro, and then go to `Admin` > `Manage Users`:
 
