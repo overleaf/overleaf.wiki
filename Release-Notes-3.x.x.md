@@ -1,3 +1,20 @@
+# Server Pro 3.1.0
+
+Release date: 2022-05-17
+
+Image ID: `699e7c990b0f` (Community Edition Image ID: `9c9fe33828a0`)
+
+This release requires updating Mongo version to `4.2`. Upgrade instructions are [available here](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version). Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Backup-of-Data) before upgrading.
+
+### New Features
+
+- [Symbol Palette](https://www.overleaf.com/learn/how-to/Using_the_Symbol_Palette_in_Overleaf#:~:text=To%20open%20the%20Symbol%20Palette,the%20handle%20up%20and%20down.)
+
+### Other changes
+
+- TexLive 2021 is available for instances running [Sandboxed Compiles](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles). Check the [documentation](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles#changing-the-texlive-image) for instructions to upgrade.  
+- Many small improvements and bugfixes.
+
 # Server Pro 3.0.1
 
 Release date: 2021-10-05
