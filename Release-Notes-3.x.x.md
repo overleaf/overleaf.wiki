@@ -4,7 +4,7 @@ Release date: 2022-05-17
 
 Image ID: `699e7c990b0f` (Community Edition Image ID: `9c9fe33828a0`)
 
-This release requires updating Mongo version to `4.2`. Upgrade instructions are [available here](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version). Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Backup-of-Data) before upgrading.
+This release requires updating Mongo version to `4.2`. Upgrade instructions are [available here](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version). Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) before upgrading.
 
 ### New Features
 
@@ -21,7 +21,7 @@ Release date: 2021-10-05
 
 Image ID: `5e87b3c5ad41` (Community Edition Image ID: `9155d8a13aaa`)
 
-This major release includes migrations that update the database in a backwards incompatible format. **Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Backup-of-Data) before upgrading**, in case of roll-back you will not be able to read data in the new format.
+This major release includes migrations that update the database in a backwards incompatible format. **Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) before upgrading**, in case of roll-back you will not be able to read data in the new format.
 
 This update brings general performance and stability improvements to the application, along with many small improvements and bugfixes. 
 
