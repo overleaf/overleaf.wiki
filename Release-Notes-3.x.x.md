@@ -12,7 +12,8 @@ This release requires updating Mongo version to `4.2`. Upgrade instructions are 
 
 ### Other changes
 
-- TexLive 2021 is available for instances running [Sandboxed Compiles](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles). Check the [documentation](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles#changing-the-texlive-image) for instructions to upgrade.  
+- TexLive 2021 is available for instances running [Sandboxed Compiles](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles). Check the [documentation](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles#changing-the-texlive-image) for instructions to upgrade. 
+- The path of the application inside the container has changed from `/var/lib/sharelatex` to `/overleaf`; if you have bind mounts that use the old path, they will need to be updated.
 - Many small improvements and bugfixes.
 
 # Server Pro 3.0.1
