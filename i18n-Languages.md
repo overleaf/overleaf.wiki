@@ -12,12 +12,14 @@ The language can be set via `SHARELATEX_SITE_LANGUAGE` with one of the following
 * `sv` - Swedish
 * `it` - Italian
 * `tr` - Turkish
-* `cn` - Chinese (simplified)
+* `zh-CN` - Chinese (simplified)
 * `no` - Norwegian
 * `da` - Danish
 * `ru` - Russian
 * `ko` - Korean
 * `ja` - Japanese
+* `pl` - Polish
+* `fi` - Finnish
 
 Some of these are more complete than others, we always endeavour to have all supported languages fully translated, if you would like to help with our translations please get in touch!
 
