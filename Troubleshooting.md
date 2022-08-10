@@ -68,3 +68,5 @@ services:
       - /scratch/output/:/var/lib/sharelatex/data/output
       - /scratch/tmp/:/var/lib/sharelatex/data/tmp
 ```
+
+There is no need to migrate any existing files from the NFS to their new home after the update. The LaTeX compiler can recreate all the files with a full compilation run again.
