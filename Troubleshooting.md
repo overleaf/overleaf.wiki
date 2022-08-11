@@ -47,7 +47,10 @@ This will have created a bunch of docs in the root of the project that look like
 
 Mounting a NFS filesystem in an Overleaf container is technically possible, but it's not recommended and can result in different types of performance errors.
 
-I particular we advise against using NFS backed filesystems for ephemeral data, like the directories use for compilation data. We recommend using a local scratch disk, preferably a local SSD for the following directories:
+One common error that compiles see is:
+> EBUSY: resource busy or locked, unlink '/var/lib/sharelatex/data/compiles/62f3d57bef7cf9005c364e75-62f3d57bef7cf9005c364e7a/.nfs573663533034825247625441'
+
+In particular we advise against using NFS backed filesystems for ephemeral data, like the directories use for compilation data. We recommend using a local scratch disk, preferably a local SSD for the following directories:
 
 - `/var/lib/sharelatex/data/tmp`: ephemeral data such as uploads and processing zip file data, `Settings.path.dumpFolder` and `Settings.path.uploadFolder` are sub-directories of this folder
 - `/var/lib/sharelatex/data/cache`: cache for binary files of projects that are being compiled (`Settings.path.clsiCacheDir`)
