@@ -7,7 +7,7 @@ Alternatively, run the following command against your docker container to create
 
 ```bash
 # Overleaf Toolkit users:
-$ bin/docker-compose exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:create-admin --email=joe@example.com"
+$ bin/docker-compose exec sharelatex /bin/bash -c "grunt user:create-admin --email=joe@example.com"
 
 # legacy docker-compose.yml users:
 $ docker exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:create-admin --email=joe@example.com"
@@ -21,7 +21,7 @@ User can be deleted via the following command, projects will also be deleted so 
 
 ```bash
 # Overleaf Toolkit users:
-$ bin/docker-compose exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:delete --email=joe@example.com"
+$ bin/docker-compose exec sharelatex /bin/bash -c "grunt user:delete --email=joe@example.com"
 
 # legacy docker-compose.yml users:
 $ docker exec sharelatex /bin/bash -c "cd /var/www/sharelatex; grunt user:delete --email=joe@example.com"
