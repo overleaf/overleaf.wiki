@@ -1,3 +1,13 @@
+# Server Pro 3.1.1
+
+Release date: 2022-08-10
+
+Image ID: `eb5802bfd8a4` (Community Edition Image ID: `401c5a25016d`)
+
+### Bugfixes
+
+- Fixes history diff navigation (https://github.com/overleaf/overleaf/issues/1035)
+
 # Server Pro 3.1.0
 
 Release date: 2022-05-17
