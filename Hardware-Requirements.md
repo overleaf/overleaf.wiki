@@ -12,6 +12,8 @@ As a rule of thumb, to provide a high and consistent level of service, 1 cpu cor
 
 This should only be taken as a guide, as factors such as the size of typical documents (larger documents use up more compile resources), how often users compile, and what tolerance there is for longer compile times during heavy usage, all affect the level of provisioning required.
 
+If you are considering using NFS filesystem please have a look at [this section in the Troubleshooting page](https://github.com/overleaf/overleaf/wiki/Troubleshooting#running-overleaf-with-a-nfs-filesystem).
+
 **Example:** if you are running an Overleaf Server Pro installation for 300 total users, and regularly expect 30-60 of those users to be compiling documents at the same time, 8GB and 7 Cores (5 cores + 5GB + base of 2 cores & 3GB) should provide sufficient resources for your users to have a consistently high level of service.
  
 ## Large deployments
