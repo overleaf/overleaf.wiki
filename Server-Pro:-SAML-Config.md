@@ -39,6 +39,7 @@ The environment variable `EXTERNAL_AUTH=saml` is required to enable the SAML aut
     * Entrypoint url for the SAML Identity Service
 
       Example: `https://idp.example.com/simplesaml/saml2/idp/SSOService.php`
+
       Azure Example: `https://login.microsoftonline.com/8b26b46a-6dd3-45c7-a104-f883f4db1f6b/saml2 `
 
 - `SHARELATEX_SAML_CALLBACK_URL`
