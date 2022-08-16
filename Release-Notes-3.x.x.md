@@ -1,3 +1,23 @@
+# Server Pro 3.2.0
+
+Release date: 2022-08-16
+
+Image ID: `4db483917643` (Community Edition Image ID: `1bce84a47f1f`)
+
+This new release of Server Pro includes several new features. It also requires updating Mongo version to `4.4`. Upgrade instructions are [available here](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version). Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Backup-of-Data) before upgrading.
+
+
+### New Features
+
+- User Activity and License Usage information (with a count of active users) is now displayed in the Admin Panel.
+- [PDF Preview Detach](https://www.overleaf.com/blog/new-feature-ready-set-detach).
+- User Dictionary entries can now be deleted from the Editor Settings panel.
+- TexLive 2022 is available for instances running [Sandboxed Compiles](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles). Check the [documentation](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles#changing-the-texlive-image) for instructions to upgrade. TexLive 2022 is also the default version for instances not running Sandboxed Compiles.
+
+### Bugfixes
+
+- Fixed [history diff navigation](https://github.com/overleaf/overleaf/issues/1035). 
+
 # Server Pro 3.1.1
 
 Release date: 2022-08-10
