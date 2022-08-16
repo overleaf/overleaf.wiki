@@ -154,9 +154,11 @@ Before updating to a newer version of TexLive we strongly recommend [backing up 
 ### Available TexLive Images
 
 These are all the TexLive images that can be added to `TEX_LIVE_DOCKER_IMAGE` and `ALL_TEX_LIVE_DOCKER_IMAGES`:
-- `quay.io/sharelatex/texlive-full:2020.1`
-- `quay.io/sharelatex/texlive-full:2019.1`
-- `quay.io/sharelatex/texlive-full:2018.1`
+- `quay.io/sharelatex/texlive-full:2022.1`
+- `quay.io/sharelatex/texlive-full:2021.1`
+- `quay.io/sharelatex/texlive-full:2020.1` (legacy)
+- `quay.io/sharelatex/texlive-full:2019.1` (legacy)
+- `quay.io/sharelatex/texlive-full:2018.1` (legacy) 
 - `quay.io/sharelatex/texlive-full:2017.1` (legacy)
 - `quay.io/sharelatex/texlive-full:2016.1` (legacy)
 - `quay.io/sharelatex/texlive-full:2015.1` (legacy)
