@@ -1,9 +1,12 @@
-Overleaf Server Pro comes with the option to run compiles in a secured sandbox environment for enterprise security. It does this by running every project in its own secured docker environment. 
+Overleaf Server Pro comes with the option to run compiles in a secured sandbox environment for enterprise security. It does this by running every project in its own secured docker environment.
+
+## Toolkit
+
+For [toolkit](https://github.com/overleaf/toolkit) based setups, please refer to the dedicated documentation page on Sandboxed Compiles [in the toolkit](https://github.com/overleaf/toolkit/blob/master/doc/sandboxed-compiles.md).
+
+## Low level docker setup
 
 > ⚠️ **Warning**: previous versions of Server Pro supported a docker-in-Docker setup for Sandboxed Compiles. This is no longer supported starting at v2.0. Original instructions to setup docker-in-docker [are available here](https://github.com/overleaf/overleaf/wiki/Docker-on-Docker-compiles)
-
-
-## Setup
 
 Running Docker inside Docker can be hard to set up, and in many cases simply can't be made to work well. For those situations, we use instead Sandboxed Compiles with "Sibling Containers" instead of the a docker-in-docker setup. (From version 0.5.11 onwards)
 
@@ -88,7 +91,7 @@ Let's say that the volume mount definition is `/data/sharelatex_data:/var/lib/sh
 --env SYNCTEX_BIN_HOST_PATH='/data/sharelatex_data/bin/synctex'
 ```
 
-### An example docker-compose file
+## docker-compose
 
 In this example, note the following:
 
