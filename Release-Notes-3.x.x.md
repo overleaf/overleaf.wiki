@@ -1,3 +1,13 @@
+# Server Pro 3.2.1
+
+Release date: 2022-08-26
+
+Image ID: `3817bd0d07a4` (Community Edition Image ID: `31cc6bc2bfa7`)
+
+### Bugfixes
+
+- Fixes source editor not being displayed (https://github.com/overleaf/overleaf/issues/1043)
+
 # Server Pro 3.2.0
 
 Release date: 2022-08-16
