@@ -1,4 +1,4 @@
-# Server Pro 3.2.1
+# Server Pro 3.2.2
 
 Release date: 2022-09-19
 
