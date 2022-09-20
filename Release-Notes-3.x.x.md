@@ -1,5 +1,15 @@
 # Server Pro 3.2.1
 
+Release date: 2022-09-19
+
+Image ID: `20e80bd600fb` (Community Edition Image ID: `8552c59519a7`)
+
+### Bugfixes
+
+- Fixes TexLive package setup (non-sandboxed compiles) (https://github.com/overleaf/overleaf/issues/1044)
+
+# Server Pro 3.2.1
+
 Release date: 2022-08-26
 
 Image ID: `3817bd0d07a4` (Community Edition Image ID: `31cc6bc2bfa7`)
