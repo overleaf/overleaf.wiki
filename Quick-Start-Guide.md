@@ -40,7 +40,11 @@ To save bandwidth, the Overleaf image only comes with a minimal install of [TeXL
 $ docker exec sharelatex tlmgr install scheme-full
 ```
 
+
+
 Alternatively you can install packages manually as you need by replacing `scheme-full` with the package name.
+
+**Important**: From `3.3.0` release onwards running `tlmgr path add` is required again after every use of `tlmgr install`, in order to correctly symlink all the binaries into the system path.
 
 Note that these changes made inside the `sharelatex` container with `docker exec` are ephemeral --- they will be lost if Compose recreates the container. To make them persistent, you can use `docker commit`:
 ```
