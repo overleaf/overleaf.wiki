@@ -1,3 +1,22 @@
+# Server Pro 3.3.0
+
+Release date: 2022-10-13
+
+Image ID: `56f044d08198` (Community Edition Image ID: `4c4bad165ea6`)
+
+This new release of Server Pro includes a MongoDB migration affecting several collections. **Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Backup-of-Data) before upgrading**.
+
+For CE users, and Server Pro users that don't run [Sandboxed Compiles](https://github.com/overleaf/overleaf/wiki/Server-Pro:-sandboxed-compiles) there is a change in how Latex packages are installed, now requiring to run `tlmgr path add` again after every use of `tlmgr install` in order to correctly symlink all the binaries into the system path.
+
+### New Features
+
+- [Stop on First Error compilation mode](https://www.overleaf.com/blog/new-feature-stop-on-first-error-compilation-mode)
+- User/Project audit logs can now store more than 200 entries.
+
+### Other changes
+
+- HTML content in Template descriptions is now sanitized using [`sanitize-html` default options](https://github.com/apostrophecms/sanitize-html#default-options).  This might affect your existing templates.
+
 # Server Pro 3.2.2
 
 Release date: 2022-09-19
