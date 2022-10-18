@@ -1,3 +1,11 @@
+# Server Pro 3.3.1
+
+Release date: 2022-10-18
+
+Image Id: `9194fb1de6b3` (no Community Edition image)
+
+This release includes a security update addressing potential vulnerabilities with SAML auth provider integration.
+
 # Server Pro 3.3.0
 
 Release date: 2022-10-13
