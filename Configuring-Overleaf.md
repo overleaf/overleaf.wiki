@@ -1,3 +1,5 @@
+## General
+
 * `SHARELATEX_SITE_URL`: Where your instance of Overleaf is publically available.
 This is used in public links, and when connecting over websockets, so must be
 configured correctly!
@@ -25,3 +27,13 @@ configured correctly!
 * `EMAIL_CONFIRMATION_DISABLED`: When set to `'true'` the banner requesting email confirmation won't be displayed.
 
 * `ADDITIONAL_TEXT_EXTENSIONS`: an array of strings to configure additional extensions for editable files:`ADDITIONAL_TEXT_EXTENSIONS='["abc", "xyz"]'`
+
+## SSO (Server Pro Only)
+
+### SAML
+
+Please see [Server Pro: SAML Config](https://github.com/overleaf/overleaf/wiki/Server-Pro:-SAML-Config) for details.
+
+### LDAP
+
+Please see [Server Pro: LDAP Config](https://github.com/overleaf/overleaf/wiki/Server-Pro:-LDAP-Config) for details.
