@@ -6,6 +6,8 @@ Overleaf Community Edition and Overleaf Server Pro store their data in 3 separat
 * Redis: used as high-performant cache for in-flight data, it mainly stores data from project edition and collaboration.
 * Filesystem: stores project files (such as images) and it's also used as a temporary disk cache during project compilations.
 
+See [section "Folders in detail" for details](#Folders-in-detail) on the folder layout on disk.
+
 ## Performing a backup
 
 There are 3 things which need to be backed up
@@ -74,3 +76,42 @@ new-server$ docker start mongo redis
 new-server$ docker start sharelatex
 ```
 Depending on your docker-compose config, you may need to adjust the paths of the mongo/redis/sharelatex volume.
+
+
+## Folders in detail
+
+1. `~/mongo_data` (b)
+   - mongodb datadir
+2. `~/redis_data` (b)
+   - redis db datadir
+3. `~/sharelatex_data`
+   1. bin
+        1. synctex (d)
+         - unused in latest release, previously a custom synctex binary was used
+           (synctex is used for source mapping between .tex files and the pdf) 
+   2. data
+      1. cache (e)
+         - binary file cache for compiles
+      2. compiles (e)
+         - latex compilation happens here
+      3. db.sqlite (d)
+         - unused in latest release, previously stored clsi cache details
+           (either moved to simple in-memory maps or we scan the disk)
+      4. db.sqlite-wal (d)
+         - unused in latest release, see db.sqlite
+      5. output (e)
+         - latex compilation output storage for serving to client
+      6. template_files (b)
+         - image previews of template system (Server Pro only)
+      7. user_files (b)
+         - binary files of projects
+   3. tmp
+      1. dumpFolder (e)
+         - temporary files from handling zip files
+      2. uploads (e)
+         - buffering of file uploads (binary file/new-project-from-zip upload)
+
+The folders have additional hints:
+- (b) include in backups, best when the instance is stopped to ensure consistency
+- (d) can be deleted
+- (e) ephemeral files, can be deleted when the instance is stopped
