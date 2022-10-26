@@ -8,6 +8,7 @@ _Note: This document described the compile process with sandboxed compiles as av
 - `editor`, the client application running in the browser
 - `clsi`, the micro service used for compiling PDFs
 - `document-updater`, the micro service used for processing document updates
+- `filestore`, the micro service handling binary files
 - `real-time`, the micro service used for handling web sockets
 - `web`, the (not so) micro service used for handling API requests
 
@@ -52,7 +53,10 @@ _Note: This document described the compile process with sandboxed compiles as av
   - this is a full sync, so we can ignore what was previously written
 - clsi: cleanup compile dir
 - clsi: write all docs into compile dir
-- clsi: download all binary files into compile dir, uses a per local cache
+- clsi: write all binary files into compile dir
+  - clsi copies the files from a per project local cache
+  - on cache miss:
+    - clsi->filestore: download files
 - clsi: write the "project state"
 - clsi: ensure docker container exists with desired config
   - build container options, includes texlive version
