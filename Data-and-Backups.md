@@ -86,7 +86,7 @@ Depending on your docker-compose config, you may need to adjust the paths of the
    - redis db datadir
 3. `~/sharelatex_data`
    1. bin
-        1. synctex (d)
+      1. synctex (d)
          - unused in latest release, previously a custom synctex binary was used
            (synctex is used for source mapping between .tex files and the pdf) 
    2. data
