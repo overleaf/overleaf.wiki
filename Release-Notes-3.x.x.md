@@ -162,7 +162,7 @@ You can remove individual duplicate entries with the command
 db.contacts.deleteOne({ "user_id" : ObjectId("...") })
 ```
 
-When the duplicate contacts have been removed, the migration should succeed.  
+where the ObjectId value should be taken from the list of duplicates.  When the duplicate contacts have been removed, the migration should succeed.  
 
 ### SAML initialisation error
 
