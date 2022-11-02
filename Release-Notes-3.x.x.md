@@ -113,6 +113,10 @@ We've recently updated the way we tag our docker images. In addition to `3.0.1`,
 
 ### Duplicate Keys
 
+A migration may occasionally fail due to unexpected duplicate entries in a mongo collection.
+
+#### Duplicate keys in tags collection
+
 If upgrading from `2.7.1` to `3.0.1` fails with messages containing `MongoError: Error during migrate "20190912145029_create_tags_indexes": E11000 duplicate key error collection: sharelatex.tags index: user_id_1_name_1 dup key: {<…>}` this means that one of your users has multiple tags/folders with the same name.
 
 To recover, revert to your `2.7.1` backups and ask the user to make their tag/folder names unique. (The user id and specific tag name will be reported in the error message, so you can contact the affected user and mention the specific tag name that is problematic.) Then attempt the upgrade again.
@@ -134,6 +138,31 @@ db.tags.aggregate([
 ```
 If it returns no results, there are no duplicate tags, and the migration should succeed.
 
+#### Duplicate keys in contacts collection
+
+If you see the error `MongoError: Error during migrate "20190912145001_create_contacts_indexes": E11000 duplicate key error collection: sharelatex.contacts index: user_id_1 dup key{<…>}` this indicates a similar problem in the `contacts` collection.  You can check how many entries are affected with the following command:
+
+```
+docker exec -it mongo mongo
+use sharelatex
+
+db.contacts.aggregate([
+  {$group: {
+    _id: {user_id: "$user_id"},
+    count: {$sum: 1}
+  }},
+  {$match: {count: {$gt: 1}}},
+  {$sort: {count: -1}}
+])
+```
+The contacts collection is a cache of names which appear as completions in the "Share Project" modal, it is not critical data.
+You can remove individual duplicate entries with the command
+
+```
+db.contacts.deleteOne({ "user_id" : ObjectId("...") })
+```
+
+When the duplicate contacts have been removed, the migration should succeed.  
 
 ### SAML initialisation error
 
