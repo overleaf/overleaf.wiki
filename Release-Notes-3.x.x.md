@@ -1,3 +1,16 @@
+# Server Pro 3.3.2
+
+Release date: 2022-11-15
+
+Image ID: `c03e78f10d6d` (Community Edition Image ID: `eab840a50369`)
+
+This release includes a fix for a server error that can stop the project dashboard from opening:
+> TypeError: (project.archived || []).some is not a function
+
+The fix sports a new migration for converting the `archived` and `trashed` state of projects from a per-project setting to a per-user setting.
+
+**Note**: As always, please take a [backup of your database](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) before upgrading to this release. 
+
 # Server Pro 3.3.1
 
 Release date: 2022-10-18
