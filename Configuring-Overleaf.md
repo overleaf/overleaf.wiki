@@ -28,6 +28,8 @@ configured correctly!
 
 * `ADDITIONAL_TEXT_EXTENSIONS`: an array of strings to configure additional extensions for editable files:`ADDITIONAL_TEXT_EXTENSIONS='["abc", "xyz"]'`
 
+* `SHARELATEX_STATUS_PAGE_URL`: Custom status page URL (since 3.4.0)
+
 ## SSO (Server Pro Only)
 
 ### SAML
