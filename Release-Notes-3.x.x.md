@@ -1,3 +1,24 @@
+# Server Pro 3.4
+
+Release date: 2023-01-11
+
+Image ID: `07f5275feec5` (Community Edition Image ID: `009c80a8d63e`)
+
+This release includes database migrations. Please [backup your database](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) before upgrading.
+
+### New Features
+
+- New environment variable `SHARELATEX_STATUS_PAGE_URL` can be set to a custom status page URL. This URL is displayed when the site is closed for maintenance and on 500 errors.
+
+### Bugfixes
+- Fix parsing of `authnContext` in `passport-saml` options (Server Pro).
+- Fix disconnect users option in site admin panel (Server Pro).
+
+### Other changes
+
+- Drop limit for `output.pdf` requests. This should mitigate errors compiling a project several times in a short time.
+- Memory management improvements during file upload process. These changes reduce pressure on the disk from fewer IO operations.
+
 # Server Pro 3.3.2
 
 Release date: 2022-11-15
