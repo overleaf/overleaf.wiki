@@ -105,11 +105,15 @@ Depending on your docker-compose config, you may need to adjust the paths of the
          - image previews of template system (Server Pro only)
       7. user_files (b)
          - binary files of projects
+      7. history (b)
+         - full project history files
    3. tmp
       1. dumpFolder (e)
          - temporary files from handling zip files
       2. uploads (e)
          - buffering of file uploads (binary file/new-project-from-zip upload)
+      2. projectHistories (e)
+         - temporary files for full project history migrations
 
 The folders have additional hints:
 - (b) include in backups, best when the instance is stopped to ensure consistency
