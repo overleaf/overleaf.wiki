@@ -13,6 +13,7 @@
 - [Common Config Options](https://github.com/sharelatex/sharelatex/wiki/Configuring-Overleaf)
 - [F.A.Q](https://github.com/sharelatex/sharelatex/wiki/FAQ)
 - [Troubleshooting](https://github.com/overleaf/overleaf/wiki/Troubleshooting)
+- [Full Project History Migration](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration)
 
 ## Server Pro
 - [Getting Server Pro](https://github.com/sharelatex/sharelatex/wiki/Getting-Server-Pro)
