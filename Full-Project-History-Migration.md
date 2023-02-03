@@ -73,7 +73,7 @@ You can reopen access to your users (see next step).  If there are failures, ple
 
 We will add troubleshooting advice here. Please note that while we normally offer support only to Server Pro customers, given the nature of this migration, we will also do our best to support CE customers who experience problems specific to the full project history migration.
 
-If the full project history migration script fails (i.e. exits with an error or prints a non-zero number of failed projects), please send the following details to our support team by email (email link with subject and/or template):
+If the full project history migration script fails (i.e. exits with an error or prints a non-zero number of failed projects), please send the following details to our support team by email [support+historymigration@overleaf.com](mailto:support+historymigration@overleaf.com?subject=Full%20project%20history%20migration%20problem), detailing:
 
 - Subject: Full project history migration problem
 - Instance Type: CE or Server Pro (delete as appropriate)
