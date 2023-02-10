@@ -30,6 +30,9 @@ configured correctly!
 
 * `SHARELATEX_STATUS_PAGE_URL`: Custom status page URL (since 3.4.0)
 
+* `SHARELATEX_FPH_INITIALIZE_NEW_PROJECTS`: set to `'false'` to prevent new projects from being initialised with Full Project History (since 3.5.0)
+* `SHARELATEX_FPH_DISPLAY_NEW_PROJECTS` set to `'false'` to prevent new projects from displaying Full Project History instead of the legacy history (since 3.5.0)
+
 ## SSO (Server Pro Only)
 
 ### SAML
