@@ -1,4 +1,4 @@
-# Server Pro 3.4
+# Server Pro 3.4.0
 
 Release date: 2023-01-11
 
