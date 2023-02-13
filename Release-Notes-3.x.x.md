@@ -1,6 +1,6 @@
 # Server Pro 3.5.0
 
-Release date: 2023-02-10
+Release date: 2023-02-13
 
 Image ID: `f6963b4eaad9` (Community Edition Image ID: `678db4634722`)
 
