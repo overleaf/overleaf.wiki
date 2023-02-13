@@ -1,26 +1,26 @@
-<!-- # Server Pro 3.5.0 -->
+# Server Pro 3.5.0
 
-<!-- Release date: 2023-02-10 -->
+Release date: 2023-02-10
 
-<!-- Image ID: `dffa5a110e76` (Community Edition Image ID: `5df4cbd5e487`) -->
+Image ID: `dffa5a110e76` (Community Edition Image ID: `5df4cbd5e487`)
 
-<!-- This release includes the [Full Project History feature](https://www.overleaf.com/learn/latex/Using_the_History_feature) that is already available in our SaaS offering, [overleaf.com](http://overleaf.com/) and brings several improvements for users: -->
+This release includes the [Full Project History feature](https://www.overleaf.com/learn/latex/Using_the_History_feature) that is already available in our SaaS offering, [overleaf.com](http://overleaf.com/) and brings several improvements for users:
 
-<!--- Tracks changes in binary files, which is unsupported in the legacy system. -->
-<!--- There is support for labelled versions. -->
-<!--- The system is in general more robust, there is less chance of data loss. -->
+Tracks changes in binary files, which is unsupported in the legacy system.
+There is support for labelled versions.
+The system is in general more robust, there is less chance of data loss.
 
-<!-- After upgrading your instance all new projects will be using Full Project History by default (unless opting-out, see environment variables in [Configuring Overleaf](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf)). Existing projects will continue using the legacy History system, until they’re migrated. -->
+After upgrading your instance all new projects will be using Full Project History by default (unless opting-out, see environment variables in [Configuring Overleaf](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf)). Existing projects will continue using the legacy History system, until they’re migrated.
 
-<!-- [Full Project History migration instructions](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration). -->
+[Full Project History migration instructions](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration).
 
-<!-- ### Bugfixes -->
+### Bugfixes
 
-<!-- - Remove empty "Advanced" tab in admin panel. -->
+- Remove empty "Advanced" tab in admin panel.
 
-<!-- ### Other changes -->
+### Other changes
 
-<!-- - Added cleanup scripts to flush redis data on container shutdown. This might increase the time it takes to stop the instance to up to 1 minute. If you're not using the Overleaf Toolkit, you need to [specify the timeouts in your container configuration](https://github.com/overleaf/overleaf/pull/1090/files). -->
+- Added cleanup scripts to flush redis data on container shutdown. This might increase the time it takes to stop the instance to up to 1 minute. If you're not using the Overleaf Toolkit, you need to [specify the timeouts in your container configuration](https://github.com/overleaf/overleaf/pull/1090/files).
 
 # Server Pro 3.4.0
 
