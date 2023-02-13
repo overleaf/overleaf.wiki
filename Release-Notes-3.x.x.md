@@ -2,7 +2,7 @@
 
 Release date: 2023-02-10
 
-Image ID: `dffa5a110e76` (Community Edition Image ID: `5df4cbd5e487`)
+Image ID: `f6963b4eaad9` (Community Edition Image ID: `678db4634722`)
 
 This release includes the [Full Project History feature](https://www.overleaf.com/learn/latex/Using_the_History_feature) that is already available in our SaaS offering, [overleaf.com](http://overleaf.com/) and brings several improvements for users:
 
