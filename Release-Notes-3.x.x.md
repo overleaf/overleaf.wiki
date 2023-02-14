@@ -21,6 +21,7 @@ After upgrading your instance all new projects will be using Full Project Histor
 ### Other changes
 
 - Added cleanup scripts to flush redis data on container shutdown. This might increase the time it takes to stop the instance to up to 1 minute. If you're not using the Overleaf Toolkit, you need to [specify the timeouts in your container configuration](https://github.com/overleaf/overleaf/pull/1090/files).
+- German translation coverage significantly improved ([d5d3fcd](https://github.com/overleaf/overleaf/commit/d5d3fcda472249d5c5bf6b74f0548f4f4700ee80)) 
 
 # Server Pro 3.4.0
 
