@@ -20,9 +20,11 @@ In order to produce a consistent backup it is mandatory to stop users from produ
 
 We advise setting up a maintenance window during which users are unable to edit their projects.
 
-The admin interface `https://sharelatex.example.com/admin` (`Close Editor` tab) provides buttons for closing the editor and disconnecting users. Closing the editor stops users from opening new editor sessions, but keeps existing sessions open. Disconnecting users is happening with a 10 seconds grace period before the page reloads.
+For Server Pro `3.4.0` and earlier:
+- The admin interface `https://sharelatex.example.com/admin` (`Close Editor` tab) provides buttons for closing the editor and disconnecting users. Closing the editor stops users from opening new editor sessions, but keeps existing sessions open. Disconnecting users is happening with a 10 seconds grace period before the page reloads.
+- You will need to close the editor first, then disconnect all users.
 
-You will need to close the editor first, then disconnect all users.
+Starting with Server Pro `3.5.0` the shutdown down process automates the closing of the site and user disconnections.
 
 Stop the `sharelatex` container and starting the backup process.
 
