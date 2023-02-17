@@ -26,7 +26,7 @@ For Server Pro `3.4.0` and earlier:
 
 Starting with Server Pro `3.5.0` the shutdown down process automates the closing of the site and user disconnections.
 
-Stop the `sharelatex` container and starting the backup process.
+Stop the `sharelatex` container and start the backup process.
 
 Once you are done with the backup you will need to restart the `sharelatex` container to restore editing capability.
 
