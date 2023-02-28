@@ -1,3 +1,11 @@
+# Server Pro 3.5.1
+
+Release date: 2023-02-28
+
+Image ID: `6a64c0f67077` (Community Edition Image ID: `bfa72dc4430f`)
+
+This release includes a fix for a German translation in the editor.
+
 # Server Pro 3.5.0
 
 Release date: 2023-02-13
