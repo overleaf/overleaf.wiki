@@ -5,6 +5,8 @@ This guide will walk you through the migration from on-disk storage to an
 
 This document refers to sections of the introduction document on the [S3 Setup](https://github.com/overleaf/overleaf/wiki/S3).
 
+> We'd love to hear from you how many files you migrated over, their overall volume and how long the migration took. [Please drop us a message at `support@overleaf.com`](mailto:support@overleaf.com) .
+
 ## Requirements
 
 - A S3 compatible object storage to talk to, see "[S3 Setup](https://github.com/overleaf/overleaf/wiki/S3)" for options
@@ -27,7 +29,8 @@ In case you do not have sufficient disk space available on the current server,
  try attaching another disk to the server.
 
 > NOTE: The history directories already have the correct layout. You can
->  upload directly from the bind-mounted source folder.
+> upload directly from the bind-mounted source folder, which does not
+> require any additional disk space.
 
 ## Migration steps
 
