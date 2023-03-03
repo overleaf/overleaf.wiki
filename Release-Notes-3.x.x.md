@@ -22,6 +22,8 @@ After upgrading your instance all new projects will be using Full Project Histor
 
 [Full Project History migration instructions](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration).
 
+This release also ships with official support for S3 compatible object storage. This could either be a self-hosted solution, like min.io or ceph.io, or AWS S3. The S3 based storage backend can optionally replaces the local fs/NFS storage backend. You can find a wiki page on [setting up S3 in Server Pro](https://github.com/overleaf/overleaf/wiki/S3) and another wiki page describes the [migration process](https://github.com/overleaf/overleaf/wiki/S3-Migration) for moving existing data into S3. With S3-compatible object storage support we prepared Server Pro for horizontal scaling, look out for news here soon!
+
 ### Bugfixes
 
 - Remove empty "Advanced" tab in admin panel.
