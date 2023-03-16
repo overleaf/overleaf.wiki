@@ -1,3 +1,11 @@
+# Server Pro 3.5.3
+
+Release date: 2023-03-07
+
+Image ID: `8c7444b2e929` (Community Edition Image ID: `60bef8c323a5`)
+
+This release includes a performance improvement to the [Full Project History migration script](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration).
+
 # Server Pro 3.5.2
 
 Release date: 2023-03-07
