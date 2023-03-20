@@ -1,3 +1,11 @@
+# Server Pro 3.5.4
+
+Release date: 2023-03-20
+
+Image ID: `44d12da219d7` (Community Edition Image ID: `563d00cfad2a`)
+
+This release disables the primary email check feature in Server Pro / Community Edition.
+
 # Server Pro 3.5.3
 
 Release date: 2023-03-07
