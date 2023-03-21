@@ -1,3 +1,11 @@
+# Server Pro 3.5.5
+
+Release date: 2023-03-21
+
+Image ID: `35bda2a2a778` (Community Edition Image ID: `9db95d7e350c`)
+
+This release fixes the shutdown sequence in Server Pro / Community Edition.
+
 # Server Pro 3.5.4
 
 Release date: 2023-03-20
