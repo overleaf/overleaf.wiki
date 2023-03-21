@@ -1,8 +1,8 @@
 The `3.5.x` release of Overleaf Community Edition includes the [Full Project History feature](https://www.overleaf.com/learn/latex/Using_the_History_feature) that is already available in our SaaS offering, [overleaf.com](http://overleaf.com/)
 
-After upgrading your instance to Overleaf CE `3.5.2`, all new projects will be using Full Project History by default. Existing projects will continue using the legacy History system, until they’re migrated.
+After upgrading your instance to Overleaf CE `3.5.5`, all new projects will be using Full Project History by default. Existing projects will continue using the legacy History system, until they’re migrated.
 
-**Note:** If you upgrade to `3.5.2` and decide to downgrade to an earlier version, then you should restore from a full system backup. The history of projects created in `3.5.2` is not compatible with earlier versions of Overleaf CE. 
+**Note:** If you upgrade to `3.5.5` and decide to downgrade to an earlier version, then you should restore from a full system backup. The history of projects created in `3.5.5` is not compatible with earlier versions of Overleaf CE. 
 
 The new Full Project History brings several improvements for users:
 - It tracks changes in binary files, which is unsupported in the legacy system.
@@ -14,8 +14,8 @@ Check [Full Project History documentation](https://www.overleaf.com/learn/latex/
 ## Migrating existing projects
 
 1. **Create a full [backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) of your instance with a consistent snapshot of the mongo, redis and sharelatex directories.**
-2. Update the version of `sharelatex/sharelatex` image to `3.5.2` 
-    - [toolkit](https://github.com/overleaf/toolkit) users: update `./config/version` to `3.5.2`.
+2. Update the version of `sharelatex/sharelatex` image to `3.5.5` 
+    - [toolkit](https://github.com/overleaf/toolkit) users: update `./config/version` to `3.5.5`.
 3. Start the instance. 
     - Ideally, you’d want to prevent users from accessing your instance while the migration takes place, to avoid data loss in case you need to restore your backup. In the toolkit add `SITE_OPEN=false` to `config/variables.env` and restart the container with `./bin/stop` && `./bin/up`.
 4. Wait until all the Overleaf CE services are up and running (see command below)
