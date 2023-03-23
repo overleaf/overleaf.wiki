@@ -69,6 +69,16 @@ You can reopen access to your users (see next step).  If there are failures, ple
 
 6. Reopen the site. In the toolkit, edit  `config/variables.env` to set `SITE_OPEN=true` and restart the site with  `./bin/stop` && `./bin/up`.
 
+### Online migration
+
+It is possible to run the migration scripts while the application is still running. There are a few considerations to take into account:
+
+- The migration process is CPU intensive, you should monitor resource usage while the script is running. 
+- With a high `--concurrency` value, the event loop in some services (`track-changes` in particular) might experience some blocking, which would lead to a degraded UX experience. We recommend starting with the default `--concurrency=1` value. 
+- You can stop the script at any time. Starting it again will resume the migration when you left it. This is useful in case you prefer to run the migration in less busy hours (e.g. at night).
+
+Our recommendation is to close the site and run the migration offline in a maintenance window when your project count is less than 1000 projects (`db.projects.count()`). If the number of projects is large you can run the script and monitor its progress, then decide whether to continue running it online or offline based on your particular case. 
+
 ## Troubleshooting
 
 We will add troubleshooting advice here. Please note that while we normally offer support only to Server Pro customers, given the nature of this migration, we will also do our best to support CE customers who experience problems specific to the full project history migration.
