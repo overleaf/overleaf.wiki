@@ -53,31 +53,57 @@ On a high level we produce a tar-ball of the mongo, redis and sharelatex volumes
 With the default docker-compose file that would be:
 ```
 # Gracefully shutdown the old instance
-# (Press the buttons in the admin panel as notes above.)
+# (See https://github.com/overleaf/overleaf/wiki/Data-and-Backups#performing-a-backup)
 old-server$ docker stop sharelatex
 old-server$ docker stop mongo redis
 
 # Create the tar-ball
-old-server$ tar --create --file backup.tar ~/sharelatex_data ~/mongo_data ~/redis_data
+old-server$ tar --create --file backup-old-server.tar ~/sharelatex_data ~/mongo_data ~/redis_data
 
-# Copy the backup.tar file from the old-server to the new-server using any method that fits
+# Copy the backup-old-server.tar file from the old-server to the new-server using any method that fits
 
 # Gracefully shutdown new instance (if started yet)
 new-server$ docker stop sharelatex
 new-server$ docker stop mongo redis
 
 # Move new data, you can delete it too
-new-server$ mkdir backup-new
-new-server$ mv ~/sharelatex_data ~/mongo_data ~/redis_data backup-new/
+new-server$ mkdir backup-new-server
+new-server$ mv ~/sharelatex_data ~/mongo_data ~/redis_data backup-new-server/
 
 # Populate data dirs again
-new-server$ tar --extract --file backup.tar
+new-server$ tar --extract --file backup-old-server.tar
 
 # Start containers
 new-server$ docker start mongo redis
 new-server$ docker start sharelatex
 ```
 Depending on your docker-compose config, you may need to adjust the paths of the mongo/redis/sharelatex volume.
+
+
+With a toolkit setup that would be:
+```
+# Gracefully shutdown the old instance
+# (See https://github.com/overleaf/overleaf/wiki/Data-and-Backups#performing-a-backup)
+old-server$ bin/stop
+
+# Create the tar-ball
+old-server$ tar --create --file backup-old-server.tar config/ data/
+
+# Copy the backup-old-server.tar file from the old-server to the new-server using any method that fits
+
+# Gracefully shutdown new instance (if started yet)
+new-server$ bin/stop
+
+# Move new data, you can delete it too
+new-server$ mkdir backup-new-server
+new-server$ mv config/ data/ backup-new-server/
+
+# Populate config/data dir again
+new-server$ tar --extract --file backup-old-server.tar
+
+# Start containers
+new-server$ bin/up
+```
 
 
 ## Folders in detail
