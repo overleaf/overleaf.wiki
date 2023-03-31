@@ -15,9 +15,9 @@ Check [Full Project History documentation](https://www.overleaf.com/learn/latex/
 
 1. **Create a full [backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) of your instance with a consistent snapshot of the mongo, redis and sharelatex directories.**
 2. Update the version of `sharelatex/sharelatex` image to `3.5.5` 
-    - [toolkit](https://github.com/overleaf/toolkit) users: update `./config/version` to `3.5.5`.
-3. Start the instance. 
-    - Ideally, you’d want to prevent users from accessing your instance while the migration takes place, to avoid data loss in case you need to restore your backup. In the toolkit add `SITE_OPEN=false` to `config/variables.env` and restart the container with `./bin/stop` && `./bin/up`.
+    - [toolkit](https://github.com/overleaf/toolkit) users: Use the `$ bin/upgrade` script for upgrading to the latest version.
+3. Start the instance.
+    - Ideally, you’d want to prevent users from accessing your instance while the migration takes place, to avoid data loss in case you need to restore your backup. In the toolkit add `SITE_OPEN=false` to `config/variables.env` and restart the container with `$ bin/stop && bin/up`.
 4. Wait until all the Overleaf CE services are up and running (see command below)
 
 ```bash
@@ -67,7 +67,7 @@ Done.
 You can reopen access to your users (see next step).  If there are failures, please see the troubleshooting section below. You can still reopen the site if the problems are not immediately fixed, and the unmigrated projects will remain on the legacy history system.
 
 
-6. Reopen the site. In the toolkit, edit  `config/variables.env` to set `SITE_OPEN=true` and restart the site with  `./bin/stop` && `./bin/up`.
+6. Reopen the site. In the toolkit, edit  `config/variables.env` to set `SITE_OPEN=true` and restart the site with  `$ bin/stop && bin/up`.
 
 ### Online migration
 
@@ -89,8 +89,22 @@ Subject: Full project history migration problem
 
 - Instance Type: CE or Server Pro (delete as appropriate)
 - Installation Type: Overleaf toolkit or `docker-compose.yml` or other (delete as appropriate)
-- Script output (which should be located in the container under `/overleaf/services/web`)
-- `bin/doctor` output (if using toolkit)
+- Version: 3.5.x (toolkit: `$ cat config/version`)
+- Migration script output (which should be located in the container under `/overleaf/services/web`)
+- Migrated Projects: (as per migration script output)
+- Total Projects: (as per migration script output)
+- Remaining Projects: (as per migration script output)
+- Duration of the migration:
+- `bin/doctor` output (when using toolkit)
+- Toolkit version: `$ git rev-parse HEAD` (when using toolkit)
+
+Consider attaching the log files for the `history-v1`, `project-history` and `track-changes` services to the email. You can find these at `/var/log/sharelatex` inside the `sharelatex` container and export them like this:
+```bash
+$ docker cp sharelatex:/var/log/sharelatex/history-v1.log history-v1.log
+$ docker cp sharelatex:/var/log/sharelatex/project-history.log project-history.log
+$ docker cp sharelatex:/var/log/sharelatex/track-changes.log track-changes.log
+```
+Please redact any sensitive information from the log files before attaching them.
 
 ### Finding broken file trees
 
