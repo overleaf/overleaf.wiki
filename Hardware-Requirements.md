@@ -8,7 +8,7 @@ A minimum base requirement of 2 cores and 3GB memory is required for basic opera
 
 ## Scaling
 
-As a rule of thumb, to provide a high and consistent level of service, 1 cpu core and 1gb of memory should be added to the minimal install for every 5-10 concurrent users. 
+As a rule of thumb, to provide a high and consistent level of service, 1 CPU core and 1GB of memory should be added to the minimal install for every 5-10 concurrent users. 
 
 This should only be taken as a guide, as factors such as the size of typical documents (larger documents use up more compile resources), how often users compile, and what tolerance there is for longer compile times during heavy usage, all affect the level of provisioning required.
 
@@ -24,6 +24,23 @@ Many of our customers look to deploy Overleaf Server Pro organization wide, or a
 
 _Request for examples:_ If you have installed Overleaf at your organization and would like to share details of your set up to help us add to this section, please [let us know](https://www.overleaf.com/contact).
 
+### Nginx specific configuration for large deployments
+
+By default, Server Pro limits the number of connections to 768. This includes persistent Websocket connections, top-level HTML navigation and ajax requests. Once the limit is hit, the editor might not be able to connect, the editor page might not load entirely and compile requests can fail. Nginx will return status 500 responses and log `worker_connections are not enough while connecting to upstream` into `/var/log/nginx/error.log` inside the `sharelatex` container.
+
+The [`worker_connections`](https://nginx.org/en/docs/ngx_core_module.html#worker_connections) setting limits the number of concurrent connections nginx will accept per worker. The number of workers is controlled by the [`worker_processes`](https://nginx.org/en/docs/ngx_core_module.html#worker_processes) setting and is set to 4 by default in our nginx configuration.
+
+Nginx doesn't do much work compared to other parts of the system, so these limits act as a safety preventing too many connections from overwhelming the system. It's preferable to drop some excess connections early rather than slowing down every connection.
+
+Server Pro exposes environment variables for adjusting these nginx settings:
+- `NGINX_WORKER_PROCESSES` for [`worker_processes`](https://nginx.org/en/docs/ngx_core_module.html#worker_processes) (default `4`)
+- `NGINX_WORKER_CONNECTIONS` for [`worker_connections`](https://nginx.org/en/docs/ngx_core_module.html#worker_connections) (default `768`)
+- `NGINX_KEEPALIVE_TIMEOUT` for [`keepalive_timeout`](https://nginx.org/en/docs/http/ngx_http_core_module.html#keepalive_timeout) (default `65`)
+
+   Note: When running another proxy in front of the `sharelatex` container (e.g. for TLS termination), the `NGINX_KEEPALIVE_TIMEOUT` in Server Pro needs to be larger than the previous proxy. E.g. with another nginx process on the docker host "nginx-host", here are two examples:
+   - default value `NGINX_KEEPALIVE_TIMEOUT`, use [`keepalive_timeout 60s`](https://nginx.org/en/docs/http/ngx_http_upstream_module.html#keepalive_timeout) (default value in upstream) in "nginx-host"
+   - custom value `NGINX_KEEPALIVE_TIMEOUT=100s`, use [`keepalive_timeout 90s`](https://nginx.org/en/docs/http/ngx_http_upstream_module.html#keepalive_timeout) (custom value in upstream) in "nginx-host"
+
 ## CPU speed
 
-LaTeX is a single threaded program, meaning it can only utilize one cpu core at a time. The CPU is also the main limitation when compiling a document. Therefore the faster the single core performance of your CPU the faster you will be able to compile a document. More cores will only help if you are trying to compile more documents than you have free cpu cores.
+LaTeX is a single threaded program, meaning it can only utilize one CPU core at a time. The CPU is also the main limitation when compiling a document. Therefore the faster the single core performance of your CPU the faster you will be able to compile a document. More cores will only help if you are trying to compile more documents than you have free CPU cores.
