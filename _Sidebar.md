@@ -3,6 +3,7 @@
 - [Hardware Requirements](https://github.com/sharelatex/sharelatex/wiki/Hardware-Requirements)
 - [Database & Dependencies](https://github.com/sharelatex/sharelatex/wiki/Dependencies)
 - [Creating and managing users](https://github.com/sharelatex/sharelatex/wiki/Creating-and-managing-users)
+- [General configuration](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf)
 - [Configuring Email](https://github.com/sharelatex/sharelatex/wiki/Configuring-SMTP-Email)
 - [SSL & Nginx reverse proxy](https://github.com/sharelatex/sharelatex/wiki/HTTPS-reverse-proxy-using-Nginx)
 - [Data and Backups](https://github.com/overleaf/overleaf/wiki/Data-and-Backups)
