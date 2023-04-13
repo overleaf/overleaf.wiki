@@ -51,6 +51,6 @@ Overleaf can support multiple languages per container. This is done via differen
           },
           "es": {
             "lngCode": "es",
-            "url": "http:\/\/es.mysite.com",
+            "url": "http:\/\/es.mysite.com"
           }
         }'
