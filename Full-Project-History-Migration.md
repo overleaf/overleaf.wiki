@@ -79,6 +79,16 @@ It is possible to run the migration scripts while the application is still runni
 
 Our recommendation is to close the site and run the migration offline in a maintenance window when your project count is less than 1000 projects (`db.projects.count()`). If the number of projects is large you can run the script and monitor its progress, then decide whether to continue running it online or offline based on your particular case. 
 
+### Clean up legacy history data
+
+A script to cleanup legacy history data was added in Server Pro `3.5.6`.
+
+```bash
+bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; node scripts/history/clean_sl_history_data.js"
+```
+
+The script can be run after all the projects have been migrated. It can also be used to free some space while performing an online migration.
+
 ## Troubleshooting
 
 We will add troubleshooting advice here. Please note that while we normally offer support only to Server Pro customers, given the nature of this migration, we will also do our best to support CE customers who experience problems specific to the full project history migration.
