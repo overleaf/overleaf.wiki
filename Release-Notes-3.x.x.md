@@ -1,3 +1,11 @@
+# Server Pro 3.5.6
+
+Release date: 2023-05-04
+
+Image ID: `0dee80908e57` (Community Edition Image ID: `89c35e1b6ec8`)
+
+Added `clean_sl_history_data` script to [cleanup legacy history data](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration#clean-up-legacy-history-data).
+
 # Server Pro 3.5.5
 
 Release date: 2023-03-21
