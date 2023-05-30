@@ -1,0 +1,39 @@
+# Server Pro 4.0.1
+
+Release date: 2023-05-30
+
+Image ID: `3014d696b579` (Community Edition Image ID: `26c75dfb6485`, Git Image ID: `9bfd98050a43`)
+
+**Important**: Before upgrading to this new major version you will need to first upgrade your Overleaf Server Pro instance to version [3.5.6](https://github.com/overleaf/overleaf/wiki/Release-Notes-3.x.x#server-pro-356) and migrate your projects to the new Full Project History system. Server Pro 4.0.0 will fail to start unless all the projects have been migrated.
+
+Read [Full Project History migration instructions](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration).
+
+This major release includes database migrations. Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) before upgrading.
+
+MongoDB now needs to run as a Replica Set. If you're using the Overleaf Toolkit you just need to pull the Toolkit's latest version. If you're using `docker-compose`, add the following command to the `mongo` container:
+
+```
+mongo:
+    command: "--replSet overleaf"
+```
+
+We’ve also updated the version of Redis to `6.2`. This change requires no action other than updating the image version. If you’re using the Overleaf Toolkit, add the environment variable `REDIS_IMAGE=redis:6.2` to config/overleaf.rc (or update the version, if it was already defined). If you’re using a custom `docker-compose.yml`, change the `redis` container image to `redis:6.2`.
+
+### New Features (Server Pro only)
+
+- [Overleaf Git integration:](https://www.overleaf.com/learn/how-to/Using_Git_and_GitHub#The_Overleaf_Git-Bridge). See the documentation for [instructions](https://github.com/overleaf/overleaf/wiki/Git-Integration) to set up the git-bridge in your Server Pro install. 
+- [Enhanced Rich Text functionality](https://www.overleaf.com/blog/the-updated-rich-text-editor-simplifies-team-collaboration) – Rich-text commenting and tracked changes.
+- Support documentation for [horizontal scaling](https://github.com/overleaf/overleaf/wiki/Horizontal-Scaling), which allows for increased computing resources for large deployments
+
+### New Features for Overleaf Community Edition and Server Pro
+
+- A new [Source editor](https://www.overleaf.com/blog/were-retiring-our-legacy-source-editor) in addition to the Legacy editor will be available to users. (The Legacy editor will eventually be retired. If users have any feedback or issues, [please fill out this form](https://forms.gle/cf8UNM4kdorpYTmK9).) The new Source editor provides better accessibility, and better support for non-latin text.
+
+- Deleted projects and users can be automatically cleaned up after 90 days. This is an opt-in feature that can be enabled by setting the `ENABLE_CRON_RESOURCE_DELETION` environment variable. See the [configuration documentation](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf). 
+
+
+### Other changes
+
+- TeXLive 2023 is now the default version for instances not running Sandboxed Compiles.
+- The limit on a project’s editable content size (the sum of sizes of all editable files) has been increased from 5MB to 7MB.
+- General performance and stability improvements to the application, along with many small improvements and bug fixes.
