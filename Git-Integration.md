@@ -43,7 +43,7 @@ When authenticating a git client, users need a Personal Access Token (note that 
 
 We recommend you monitor your host resources after enabling the git-bridge. The load increase will depend on the number of users accessing the feature and the type of projects hosted in your instance (larger projects will generally be more resource intensive). 
 
-### Swapping projects to S3
+### Swapping projects to S3
 
 The Git integration stores a complete git repository on disk for each project that gets cloned by a user. If you have limited disk space, you can activate a swap job that will move repositories that are less used to AWS S3. If a swapped repository is needed again, it gets moved back to the disk. The following environment variables control the swap job:
 
