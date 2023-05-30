@@ -1,8 +1,8 @@
-Overleaf currently support the following versions of dependencies:
+Overleaf currently supports the following versions of dependencies:
 
 - **Docker 19.03**
 - **MongoDB 4.4**
-- **Redis 5**
+- **Redis 6**
 
 `docker-compose` is generally installed with Docker.
 
