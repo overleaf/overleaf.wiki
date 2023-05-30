@@ -12,12 +12,7 @@ Read [Full Project History migration instructions](https://github.com/overleaf/o
 
 This major release includes database migrations. Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) before upgrading.
 
-MongoDB now needs to run as a Replica Set. If you're using the Overleaf Toolkit you just need to pull the Toolkit's latest version. If you're using `docker-compose`, add the following command to the `mongo` container:
-
-```
-mongo:
-    command: "--replSet overleaf"
-```
+MongoDB now needs to run as a Replica Set. If you use an external Mongo database, you might already be running a replica set. If you use the Overleaf Toolkit you just need to pull the Toolkit's latest version. If you don't use the Toolkit, please see the instructions at the end of these release notes.
 
 We’ve also updated the version of Redis to `6.2`. This change requires no action other than updating the image version. If you’re using the Overleaf Toolkit, add the environment variable `REDIS_IMAGE=redis:6.2` to config/overleaf.rc (or update the version, if it was already defined). If you’re using a custom `docker-compose.yml`, change the `redis` container image to `redis:6.2`.
 
@@ -39,3 +34,20 @@ We’ve also updated the version of Redis to `6.2`. This change requires no acti
 - TeXLive 2023 is now the default version for instances not running Sandboxed Compiles.
 - The limit on a project’s editable content size (the sum of sizes of all editable files) has been increased from 5MB to 7MB.
 - General performance and stability improvements to the application, along with many small improvements and bug fixes.
+
+### Manually setting up MongoDB as a replica set
+
+The following instructions are not necessary if you use the Overleaf Toolkit or if you use an external Mongo database already configured as a replica set.
+
+If you run MongoDB with `docker-compose`, add the following command to the `mongo` container configuration:
+
+```
+mongo:
+    command: "--replSet overleaf"
+```
+
+Restart the mongo container then start a mongo shell with `docker-compose exec -it mongo mongo`. In that shell, run the following command to initiate the replica set:
+
+```
+rs.initiate({ _id: "overleaf", members: [ { _id: 0, host: "mongo:27017" } ] })
+```
