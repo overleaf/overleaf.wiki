@@ -2,7 +2,9 @@
 
 Release date: 2023-05-30
 
-Image ID: `3014d696b579` (Community Edition Image ID: `26c75dfb6485`, Git Image ID: `9bfd98050a43`)
+- Server Pro Image ID: `3014d696b579` 
+- Community Edition Image ID: `26c75dfb6485`
+- Git Bridge Image ID: `9bfd98050a43`
 
 **Important**: Before upgrading to this new major version you will need to first upgrade your Overleaf Server Pro instance to version [3.5.6](https://github.com/overleaf/overleaf/wiki/Release-Notes-3.x.x#server-pro-356) and migrate your projects to the new Full Project History system. Server Pro 4.0.0 will fail to start unless all the projects have been migrated.
 
