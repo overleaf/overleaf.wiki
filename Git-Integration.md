@@ -47,12 +47,12 @@ We recommend you monitor your host resources after enabling the git-bridge. The 
 
 The Git integration stores a complete git repository on disk for each project that gets cloned by a user. If you have limited disk space, you can activate a swap job that will move repositories that are less used to AWS S3. If a swapped repository is needed again, it gets moved back to the disk. The following environment variables control the swap job:
 
-`GIT_BRIDGE_SWAPSTORE_TYPE`: set this to “s3” to activate the swap job
-`GIT_BRIDGE_SWAPSTORE_AWS_ACCESS_KEY`: your AWS access key
-`GIT_BRIDGE_SWAPSTORE_AWS_SECRET`: your AWS secret
-`GIT_BRIDGE_SWAPSTORE_S3_BUCKET_NAME`: this bucket will contain the zipped git repositories
-`GIT_BRIDGE_SWAPSTORE_AWS_REGION`: the bucket’s region
-`GIT_BRIDGE_SWAPJOB_MIN_PROJECTS`: how many projects to keep on disk, at a minimum. (default: 50)
-`GIT_BRIDGE_SWAPJOB_LOW_GIB`: low watermark for swapping. The swap job will move projects until disk usage is below this value. (default: 128 GB)
-`GIT_BRIDGE_SWAPJOB_HIGH_GIB`: high watermark for swapping. The swap job will start swapping when disk usage reaches this value. (default: 256 GB)
-`GIT_BRIDGE_SWAPJOB_INTERVAL_MILLIS`: amount of time between checking disk usage and running the swap job. (default: 3600000 ms = 1 hour)
+- `GIT_BRIDGE_SWAPSTORE_TYPE`: set this to “s3” to activate the swap job
+- `GIT_BRIDGE_SWAPSTORE_AWS_ACCESS_KEY`: your AWS access key
+- `GIT_BRIDGE_SWAPSTORE_AWS_SECRET`: your AWS secret
+- `GIT_BRIDGE_SWAPSTORE_S3_BUCKET_NAME`: this bucket will contain the zipped git repositories
+- `GIT_BRIDGE_SWAPSTORE_AWS_REGION`: the bucket’s region
+- `GIT_BRIDGE_SWAPJOB_MIN_PROJECTS`: how many projects to keep on disk, at a minimum. (default: 50)
+- `GIT_BRIDGE_SWAPJOB_LOW_GIB`: low watermark for swapping. The swap job will move projects until disk usage is below this value. (default: 128 GB)
+- `GIT_BRIDGE_SWAPJOB_HIGH_GIB`: high watermark for swapping. The swap job will start swapping when disk usage reaches this value. (default: 256 GB)
+- `GIT_BRIDGE_SWAPJOB_INTERVAL_MILLIS`: amount of time between checking disk usage and running the swap job. (default: 3600000 ms = 1 hour)
