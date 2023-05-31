@@ -42,10 +42,12 @@ The data storage in Server Pro can be split into four data stores:
   The new project history system (Server Pro 3.5 onwards) stores the history
   outside mongo as well.
 
-  For single instances we support either a local file system (which could be backed by a local SSD, NFS or EBS) or a
+  For small single instances we support either a local file system (which could be backed by a local SSD, NFS or EBS) or a
    [S3 compatible data storage system](https://github.com/overleaf/overleaf/wiki/S3).
 
   For horizontal scaling, we only support S3 compatible data storage systems.
+
+  NFS/Amazon EFS/Amazon EBS are not supported for horizontal scaling. Please see the [wiki page on scaling storage in Server Pro](https://github.com/overleaf/overleaf/wiki/Hardware-Requirements#storage) for more details.
 
 - **Ephemeral files**
 
