@@ -18,7 +18,7 @@ We’ve also updated the version of Redis to `6.2`. This change requires no acti
 
 ### New Features (Server Pro only)
 
-- [Overleaf Git integration:](https://www.overleaf.com/learn/how-to/Using_Git_and_GitHub#The_Overleaf_Git-Bridge). See the documentation for [instructions](https://github.com/overleaf/overleaf/wiki/Git-Integration) to set up the git-bridge in your Server Pro install. 
+- [Overleaf Git integration](https://www.overleaf.com/learn/how-to/Using_Git_and_GitHub#The_Overleaf_Git-Bridge) – See the documentation for [instructions](https://github.com/overleaf/overleaf/wiki/Git-Integration) to set up the git-bridge in your Server Pro install. 
 - [Enhanced Rich Text functionality](https://www.overleaf.com/blog/the-updated-rich-text-editor-simplifies-team-collaboration) – Rich-text commenting and tracked changes.
 - Support documentation for [horizontal scaling](https://github.com/overleaf/overleaf/wiki/Horizontal-Scaling), which allows for increased computing resources for large deployments
 
