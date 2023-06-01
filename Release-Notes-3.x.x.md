@@ -1,3 +1,11 @@
+# Server Pro 3.5.7
+
+Release date: 2023-06-01
+
+Image ID: `65cc2f2e2af6` (Community Edition Image ID: `cc998380cad7`)
+
+Fixes a bug in the [History Migration Scripts](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration) when using `--force-clean` that prevented migration reattempts in certain situations.
+
 # Server Pro 3.5.6
 
 Release date: 2023-05-04
