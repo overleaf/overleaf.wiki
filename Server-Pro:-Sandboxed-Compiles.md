@@ -174,7 +174,7 @@ It's possible to extend an existing TexLive image using a new Dockerfile and con
 
 Here we offer some guidelines to install new packages or fonts, but the configuration of a custom image is not covered by our support terms. 
 
-
+The TeXLive images receive infrequent updates. We suggest rebuilding custom images when upgrading Server Pro.
 
 ### Installing and updating new packages
 
@@ -185,6 +185,20 @@ FROM quay.io/sharelatex/texlive-full:2022.1
 
 RUN tlmgr update --force ebproof
 ```
+
+### Using tlmgr in an older TeXLive image
+
+By default `tlmgr` downloads resources from the latest TeXLive release. When patching an older TeXLive image, the downloads need to be switched to the respective archive. See the list in https://www.tug.org/historic/ for mirrors of archives.
+
+```dockerfile
+FROM quay.io/sharelatex/texlive-full:2022.1
+
+RUN tlmgr option repository <MIRROR>/systems/texlive/<YEAR>/tlnet-final
+# e.g. RUN tlmgr option repository ftp://tug.org/historic/systems/texlive/2022/tlnet-final
+
+RUN tlmgr update --force ebproof
+```
+
 
 ### Installing new fonts
 
