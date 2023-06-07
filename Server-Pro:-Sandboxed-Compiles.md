@@ -166,3 +166,54 @@ These are all the TexLive images that can be added to `TEX_LIVE_DOCKER_IMAGE` an
 - `quay.io/sharelatex/texlive-full:2016.1` (legacy)
 - `quay.io/sharelatex/texlive-full:2015.1` (legacy)
 - `quay.io/sharelatex/texlive-full:2014.2` (legacy)
+
+
+## Extending TexLive
+
+It's possible to extend an existing TexLive image using a new Dockerfile and configure the application to use the new image. 
+
+Here we offer some guidelines to install new packages or fonts, but the configuration of a custom image is not covered by our support terms. 
+
+
+
+### Installing and updating new packages
+
+You can use `tlmgr` commands such as `tlmgr install` and `tlmgr update` to manage TexLive packages as in the following example:
+
+```dockerfile
+FROM quay.io/sharelatex/texlive-full:2022.1
+
+RUN tlmgr update --force ebproof
+```
+
+### Installing new fonts
+
+There are different procedures to install new fonts in a TexLive distribution, and installing a custom font might require several steps. Checking the [instructions to install TeX fonts](https://tug.org/fonts/fontinstall.html) in the official TexLive documentation is probably a good starting point.
+
+The following `Dockerfile` shows an example of installing a TrueType font over an existing TexLive 2022 image:
+
+```dockerfile
+FROM quay.io/sharelatex/texlive-full:2022.1
+
+COPY ./myfonts/*.ttf /usr/share/fonts/truetype/myfont/
+
+# rebuild font information cache
+RUN fc-cache
+```
+
+### Configuring Server Pro to use the new images
+
+Use the name `quay.io/sharelatex/texlive-full` and a custom tag to build the new image, as in:
+
+```
+docker build -t quay.io/sharelatex/texlive-full:2023.1-custom
+```
+
+We can now configure Server Pro to use the new `2023.1-custom` image updating the `TEX_LIVE_DOCKER_IMAGE` and `ALL_TEX_LIVE_DOCKER_IMAGES` environment variables:
+
+```
+TEX_LIVE_DOCKER_IMAGE: "quay.io/sharelatex/texlive-full:2023.1-custom"
+ALL_TEX_LIVE_DOCKER_IMAGES: "quay.io/sharelatex/texlive-full:2022.1,quay.io/sharelatex/texlive-full:2023.1-custom"
+```
+
+In the example above new projects are set by default to use the new `2023.1-custom` image, while `2023.1` is still available for when it's needed.
