@@ -1,3 +1,12 @@
+# Server Pro 4.0.2
+
+Release date: 2023-06-08
+
+Image ID: `aa27991a39a7` (no Community Edition image)
+
+Fixes a bug navigating through the documentation pages when `SHARELATEX_PROXY_LEARN=true`.
+
+
 # Server Pro 4.0.1
 
 Release date: 2023-05-30
