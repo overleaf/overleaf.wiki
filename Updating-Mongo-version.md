@@ -23,6 +23,12 @@ Opening the `mongo` shell should immediately print the current version.
 MongoDB shell version v4.4.1
 ```
 
+Toolkit users:
+```
+➤ bin/docker-compose exec mongo mongo -version
+MongoDB shell version v4.4.1
+```
+
 ## Update Process
 
 Updating the version of Mongo during an upgrade of your Overleaf CE/SP instance looks as follows:
@@ -39,18 +45,23 @@ Our recommendation is to always upgrade Overleaf CE/SP **to the latest version a
 | 2.0.x           | 3.4           | 
 | 2.1.x  to 2.4.x | 3.6           | 
 | >=2.5.0         | 4.0           | 
+| >=3.1.0         | 4.2           | 
+| >=3.2.0         | 4.4           | 
 
 ### Upgrading Mongo
 
 Mongo requires **step-by-step upgrades**. That means you can't go straight from, let's say `3.2` to `3.6`. You need first to update `3.2` to `3.4`, and then `3.4` to `3.6` (Mongo uses even numbers for their stable versions).
 
-**Update instructions**
+**Update instructions when running mongo outside docker**
 
 - [From `3.2` to `3.4`](https://docs.mongodb.com/manual/release-notes/3.4-upgrade-standalone)
 - [From `3.4` to `3.6`](https://docs.mongodb.com/manual/release-notes/3.6-upgrade-standalone)
 - [From `3.6` to `4.0`](https://docs.mongodb.com/manual/release-notes/4.0-upgrade-standalone)
 - [From `4.0` to `4.2`](https://docs.mongodb.com/manual/release-notes/4.2-upgrade-standalone)
 - [From `4.2` to `4.4`](https://docs.mongodb.com/manual/release-notes/4.4-upgrade-standalone)
+
+**Docker users**
+- Update the version of the `mongo` image (docker-compose setup: edit `services -> mongo -> image`; Toolkit setup: update `MONGO_IMAGE`, e.g. `MONGO_IMAGE=mongo:4.4`)
 
 In most cases the update just requires setting up a compatibility setting before actually updating the version. Let's see an example.
 
@@ -60,6 +71,12 @@ Let's start by making sure we're running Mongo `3.4`:
 
 ```
 ➤ docker-compose exec mongo mongo -version
+MongoDB shell version v3.4.24
+```
+
+Toolkit users:
+```
+➤ bin/docker-compose exec mongo mongo -version
 MongoDB shell version v3.4.24
 ```
 
@@ -78,6 +95,18 @@ For interactive help, type "help".
 bye
 ```
 
-We'll then stop the Overleaf CE/SP and Mongo instances (`docker-compose down`), update [`docker-compose.yml`](https://github.com/overleaf/overleaf/blob/master/docker-compose.yml) to use `image: mongo:3.6`, and then restart mongo (`docker-compose up mongo`) to verify the update went smoothly.
+Toolkit users:
+```
+➤ bin/docker-compose exec mongo mongo
+MongoDB shell version v3.4.24
+...
+> db.adminCommand( { setFeatureCompatibilityVersion: "3.4" } )
+{ "ok" : 1 }
+> exit
+bye
+```
+
+
+We'll then stop the Overleaf CE/SP and Mongo instances (`docker-compose down`; toolkit: `bin/stop`), update [`docker-compose.yml`](https://github.com/overleaf/overleaf/blob/master/docker-compose.yml) to use `image: mongo:3.6` (toolkit: set `MONGO_IMAGE=3.6`), and then restart mongo (`docker-compose up`; tookit: `bin/up`) to verify the update went smoothly.
 
 Finally, we'll update Overleaf CE/SP image version to our target version and restart all the services (`docker-compose up`).
