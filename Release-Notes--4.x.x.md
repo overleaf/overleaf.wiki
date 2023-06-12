@@ -2,7 +2,9 @@
 
 Release date: 2023-06-08
 
-Image ID: `aa27991a39a7` (no Community Edition image)
+- Server Pro Image ID: `aa27991a39a7`
+- Community Edition Image ID: `26c75dfb6485`
+- Git Bridge Image ID: `9bfd98050a43`
 
 Fixes a bug navigating through the documentation pages when `SHARELATEX_PROXY_LEARN=true`.
 
