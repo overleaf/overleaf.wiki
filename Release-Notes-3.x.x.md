@@ -1,3 +1,11 @@
+# Server Pro 3.5.8
+
+Release date: 2023-06-29
+
+Image ID: `03c294380d2c` (Community Edition Image ID: `39d691cb806e`)
+
+Fixes a bug preventing anonymous users from adding changes to the Project History when Full Project History is enabled.
+
 # Server Pro 3.5.7
 
 Release date: 2023-06-01
