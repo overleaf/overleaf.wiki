@@ -1,3 +1,13 @@
+# Server Pro 4.0.3
+
+Release date: 2023-06-29
+
+- Server Pro Image ID: `963eb95c3c86`
+- Community Edition Image ID: `380e3cb72a42`
+- Git Bridge Image ID: `9bfd98050a43`
+
+Fixes a bug preventing anonymous users from adding changes to the Project History.
+
 # Server Pro 4.0.2
 
 Release date: 2023-06-08
