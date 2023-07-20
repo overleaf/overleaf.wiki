@@ -1,3 +1,19 @@
+# Server Pro 4.0.5
+
+Release date:  2023-07-20
+
+- Server Pro Image ID: `bd37a572f01a`
+- Community Edition Image ID: `883bb853c896`
+- Git Bridge Image ID: `9bfd98050a43`
+
+### Bugfixes
+
+- Fixes numbers replaced by underscores when downloading projects (https://github.com/overleaf/overleaf/issues/1133).
+
+### Other changes
+
+- Security updates.
+
 # Server Pro 4.0.4
 
 Release date: 2023-07-14
