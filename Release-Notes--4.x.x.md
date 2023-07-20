@@ -8,7 +8,7 @@ Release date:  2023-07-20
 
 ### Bugfixes
 
-- Fixes numbers replaced by underscores when downloading projects (https://github.com/overleaf/overleaf/issues/1133).
+- Fixes numbers replaced by underscores when downloading projects ([overleaf/overleaf/issues/1133](https://github.com/overleaf/overleaf/issues/1133)).
 
 ### Other changes
 
