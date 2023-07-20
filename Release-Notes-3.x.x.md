@@ -1,3 +1,11 @@
+# Server Pro 3.5.10
+
+Release date: 2023-07-20
+
+Image ID: `f83dc1e03fcf` (Community Edition Image ID: `373b0b94b156`)
+
+This release includes security updates.
+
 # Server Pro 3.5.9
 
 Release date: 2023-07-14
