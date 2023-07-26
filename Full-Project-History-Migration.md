@@ -15,7 +15,7 @@ Check [Full Project History documentation](https://www.overleaf.com/learn/latex/
 
 1. **Create a full [backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) of your instance with a consistent snapshot of the mongo, redis and sharelatex directories.**
 2. Update the version of `sharelatex/sharelatex` image to `3.5.10` 
-    - [toolkit](https://github.com/overleaf/toolkit) users: Use the `$ bin/upgrade` script for upgrading to the latest version.
+    - [toolkit](https://github.com/overleaf/toolkit) users: Use the `$ bin/upgrade` script for upgrading the toolkit to the latest version and edit `config/version` to `3.5.10`.
 3. Start the instance.
     - Ideally, you’d want to prevent users from accessing your instance while the migration takes place, to avoid data loss in case you need to restore your backup. In the toolkit add `SITE_OPEN=false` to `config/variables.env` and restart the container with `$ bin/stop && bin/up`.
 4. Wait until all the Overleaf CE services are up and running (see command below)
