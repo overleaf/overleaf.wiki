@@ -52,7 +52,7 @@ One common error that compiles see is:
 
 In particular we advise against using NFS backed filesystems for ephemeral data, like the directories use for compilation data. We recommend using a local scratch disk, preferably a local SSD for the following directories:
 
-- `/var/lib/sharelatex/data/tmp`: ephemeral data such as uploads and processing zip file data, `Settings.path.dumpFolder` and `Settings.path.uploadFolder` are sub-directories of this folder
+- `/var/lib/sharelatex/tmp`: ephemeral data such as uploads and processing zip file data, `Settings.path.dumpFolder` and `Settings.path.uploadFolder` are sub-directories of this folder
 - `/var/lib/sharelatex/data/cache`: cache for binary files of projects that are being compiled (`Settings.path.clsiCacheDir`)
 - `/var/lib/sharelatex/data/compiles`: ephemeral compile dir data (`Settings.path.compilesDir`)
 - `/var/lib/sharelatex/data/output`: ephemeral compile artifacts for download by the browser (`Settings.path.outputDir`)
@@ -69,7 +69,7 @@ services:
       - /scratch/cache/:/var/lib/sharelatex/data/cache
       - /scratch/compiles/:/var/lib/sharelatex/data/compiles
       - /scratch/output/:/var/lib/sharelatex/data/output
-      - /scratch/tmp/:/var/lib/sharelatex/data/tmp
+      - /scratch/tmp/:/var/lib/sharelatex/tmp
 ```
 
 There is no need to migrate any existing files from the NFS to their new home after the update. The LaTeX compiler can recreate all the files with a full compilation run again.
