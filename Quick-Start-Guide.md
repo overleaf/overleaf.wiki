@@ -34,6 +34,11 @@ The directory you mount at `/var/lib/sharelatex` is where Overleaf will store da
 
 ### LaTeX environment
 
+> **Server Pro customers: We strongly recommend using [Sandbox Compiles](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-sandboxed-compiles) instead of running a custom TeXLive full installation.**
+>
+> Sandboxed compiles run in the same TeXLive-full environment that is used for LaTeX compiles on Overleaf.com.
+
+
 To save bandwidth, the Overleaf image only comes with a minimal install of [TeXLive](https://www.tug.org/texlive/). To upgrade to a complete TeXLive installation, run the installation script in the Overleaf container with the following command:
 
 ```bash
@@ -50,17 +55,29 @@ Note that these changes made inside the `sharelatex` container with `docker exec
 ```
 docker commit sharelatex sharelatex/sharelatex:with-texlive-full
 ```
-Then edit your `docker-compose.yml` to use that image:
-```yml
-# ...
-services:
-    sharelatex:
-        image: sharelatex/sharelatex:with-texlive-full
-# ...
-```
-Note that you will need to remove this committed container and repeat these steps when you [upgrade](https://github.com/overleaf/overleaf/wiki/Upgrading-Containers).
 
-Server Pro users have the option of using [Sandbox Compiles](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-sandboxed-compiles), which will automatically pull down a full TexLive image. 
+- docker-compose.yml setups
+
+
+  Then edit your `docker-compose.yml` to use that image:
+  ```yml
+  # ...
+  services:
+      sharelatex:
+          image: sharelatex/sharelatex:with-texlive-full
+  # ...
+  ```
+
+- Toolkit setups
+
+  Add `-with-texlive-full` to the end of your version in `config/version` and run "bin/up -d" again.
+
+  ```
+  $ cat config/version
+  4.0.5-with-texlive-full
+  ```
+
+Note that you will need to remove this committed container and repeat these steps when you [upgrade](https://github.com/overleaf/overleaf/wiki/Upgrading-Containers).
 
 ### Creating and Managing users
 
