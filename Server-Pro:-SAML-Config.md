@@ -67,6 +67,12 @@ The environment variable `EXTERNAL_AUTH=saml` is required to enable the SAML aut
         - See [more information about passing keys and certificates](#passing-keys-and-certificates) for how to pass the certificate.
         - See [full documentation](https://github.com/node-saml/passport-saml/blob/master/README.md#security-and-signatures) for more information.
 
+- `SHARELATEX_SAML_SIGNING_CERT `
+    * (optional) Public certificate matching `SHARELATEX_SAML_PRIVATE_CERT`. It's required when setting up the [metadata endpoint](#metadata-for-the-identity-provider) if the strategy is configured with a `SHARELATEX_SAML_PRIVATE_CERT`. 
+        -  An array of certificates can be provided to support certificate rotation. When supplying an array of certificates, the first entry in the array should match the current `SHARELATEX_SAML_PRIVATE_CERT`.
+        - See [more information about passing keys and certificates](#passing-keys-and-certificates) for how to pass the certificate.
+        - See [full documentation](https://github.com/node-saml/passport-saml/blob/master/README.md#security-and-signatures) for more information.
+ 
 - `SHARELATEX_SAML_DECRYPTION_PVK`
     * (optional) Private key that will be used to attempt to decrypt any encrypted assertions that are received, in PEM (multi-line) format.
         - See [more information about passing keys and certificates](#passing-keys-and-certificates) for how to pass the key in PEM format.
