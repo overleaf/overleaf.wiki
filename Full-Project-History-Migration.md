@@ -92,6 +92,8 @@ The script can be run after all the projects have been migrated. It can also be 
 The script deletes the content of `docHistory` and `docHistoryIndex` collections. Mongo doesn't release disk space after you delete documents, instead, it will reuse that space for future documents. If you want to make the disk space immediately available you can run the [`compact`](https://www.mongodb.com/docs/manual/reference/command/compact/) command, or `drop` the collections.
 > Note: The cleanup script as included in Server Pro `3.5.11` and `4.0.6` is dropping the collections as the final step.
 
+> Note: It is safe to re-run the cleanup script.
+
 ## Troubleshooting
 
 We will add troubleshooting advice here. Please note that while we normally offer support only to Server Pro customers, given the nature of this migration, we will also do our best to support CE customers who experience problems specific to the full project history migration.
