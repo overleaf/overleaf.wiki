@@ -7,6 +7,8 @@ Image ID: `dcfec83c5091` (Community Edition Image ID: `6f8a5409f146`)
 - Fixes a bug in the [History Migration Scripts](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration) when large deleted documents exist.
 - Extends the [History Migration Cleanup Script](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration#clean-up-legacy-history-data) to free up mongo storage space.
 
+  > :warning: We advise customers to re-run the script again as per the documentation.
+
 # Server Pro 3.5.10
 
 Release date: 2023-07-20
