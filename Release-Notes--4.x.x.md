@@ -4,7 +4,10 @@ Release date: 2023-08-10
 
 Image ID: `da6f6f617532` (Community Edition Image ID: `504b19c82c27`)
 
-- Bring back the [History Migration Cleanup Script](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration#clean-up-legacy-history-data) with a fix to free up mongo storage space. We advise customers to re-run the script again as per the documentation.
+- Bring back the [History Migration Cleanup Script](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration#clean-up-legacy-history-data) with a fix to free up mongo storage space.
+
+  > [!NOTE]
+  > We advise customers to re-run the script again as per the documentation.
 
 # Server Pro 4.0.5
 
