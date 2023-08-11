@@ -89,7 +89,9 @@ bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; node
 
 The script can be run after all the projects have been migrated. It can also be used to free some space while performing an online migration.
 
-The script deletes the content of `docHistory` and `docHistoryIndex` collections. Mongo doesn't release disk space after you delete documents, instead, it will reuse that space for future documents. If you want to make the disk space immediately available you can run the [`compact`](https://www.mongodb.com/docs/manual/reference/command/compact/) command, or `drop` the collections.
+> Note: In Server Pro before version 3.5.11, the script deletes the content of `docHistory` and `docHistoryIndex` collections. Mongo does not release disk space after you delete documents, instead, it will reuse that space for future documents in the same collection. Nothing will write to these collections again after the history migration, so the disk space will remain unused.
+> If you want to make the disk space available again you can upgrade to Server Pro 3.5.11 (when still using the 3.x release) or Server Pro 4.0.6 (when using the 4.x release) and re-run the cleanup script.
+
 > Note: The cleanup script as included in Server Pro `3.5.11` and `4.0.6` is dropping the collections as the final step.
 
 > Note: It is safe to re-run the cleanup script.
