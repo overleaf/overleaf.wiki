@@ -3,7 +3,7 @@
 A single Overleaf user is responsible for publishing the curated list of templates that are visible on `/templates`. To set this, use the ENV var `SHARELATEX_TEMPLATES_USER_ID`, for instance:
 
 ```bash
-# toolkit/variables.env
+# toolkit/config/variables.env
 SHARELATEX_TEMPLATES_USER_ID=56a8865231faeb5f07d69959
 ```
 
