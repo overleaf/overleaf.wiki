@@ -1,3 +1,45 @@
+# Server Pro 4.1.0
+
+Release date: 2023-08-24
+
+- Server Pro Image ID: `a6c6bfe92bd1`
+- Community Edition Image ID: `1ce6ef6ea798`
+- Git Bridge Image ID: `e5e9753fc979`
+
+## Security release
+
+**Server Pro 4.1 is a security release for the application runtime.**
+
+ The Node.js runtime has been upgraded from version 16 to 18 ahead of the upcoming [deprecation of Node.js 16 on September 11, 2023](https://nodejs.org/en/blog/announcements/nodejs16-eol).
+
+Only Server Pro 4.1 will operate with Node.js 18. All other supported versions of Server Pro require Node.js 16, which is being deprecated. **We recommend that all customers upgrade to Server Pro 4.1 at their earliest convenience.**
+
+**If an access point to your Server Pro instance is publicly accessible via the internet**, such as a login page or redirect to it, it is particularly important that you upgrade to Server Pro version 4.1 before September 11, 2023.
+
+## History migration
+**Reminder: History migration for Server Pro 3.5.X and earlier**
+
+If you are still using a Server Pro version before 4.0, we recommend starting with the upgrade process immediately. In Server Pro 4.0 we introduced a breaking change in the history system that requires [migrating all the history data into the new system](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration) in order for Server Pro to function. 
+
+The migration process can handle the majority of project histories without any manual work. However, very old projects can contain data that require additional steps to migrate. Starting the migration process now will give our support team adequate time to take a look into your migration issues and help you finish the migration ahead of the EOL date.
+
+### History cleanup
+**Cleanup of orphaned data**
+
+Server Pro versions 3.5.11, 4.0.6 and the latest 4.1 release include an updated script that fully deletes orphaned mongo data from the old history system. It is safe to run the script again. Please refer to [the documentation](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration#clean-up-legacy-history-data) on how to run the cleanup script.
+
+### Upcoming changes
+**Retirement of legacy source editor**
+
+Server Pro 4.1 will be the last release with the legacy source editor. You can read more about the new editing experience [on our blog](https://www.overleaf.com/blog/towards-the-future-a-new-source-editor).
+
+### Other changes
+**Rich Text/Visual Editor enhancements**
+
+- The Rich Text/Visual editing experience has been improved. 
+- The "Source" editor has been renamed to "Code Editor" and the "Rich Text" editor has been renamed to "Visual Editor".
+
+
 # Server Pro 4.0.6
 
 Release date: 2023-08-10
