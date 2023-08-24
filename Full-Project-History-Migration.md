@@ -81,7 +81,7 @@ Our recommendation is to close the site and run the migration offline in a maint
 
 ### Clean up legacy history data
 
-A script to cleanup legacy history data was added in Server Pro `3.5.6` and `4.0.6`.
+A script to cleanup legacy history data was added in Server Pro `3.5.6`, `4.0.6` and `4.1.0`.
 
 ```bash
 bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; node scripts/history/clean_sl_history_data.js"
@@ -92,7 +92,7 @@ The script can be run after all the projects have been migrated. It can also be 
 > Note: In Server Pro before version 3.5.11, the script deletes the content of `docHistory` and `docHistoryIndex` collections. Mongo does not release disk space after you delete documents, instead, it will reuse that space for future documents in the same collection. Nothing will write to these collections again after the history migration, so the disk space will remain unused.
 > If you want to make the disk space available again you can upgrade to Server Pro 3.5.11 (when still using the 3.x release) or Server Pro 4.0.6 (when using the 4.x release) and re-run the cleanup script.
 
-> Note: The cleanup script as included in Server Pro `3.5.11` and `4.0.6` is dropping the collections as the final step.
+> Note: The cleanup script as included in Server Pro `3.5.11`, `4.0.6` and `4.1.0` is dropping the collections as the final step.
 
 > Note: It is safe to re-run the cleanup script.
 
