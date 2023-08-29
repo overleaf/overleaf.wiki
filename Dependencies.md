@@ -1,6 +1,6 @@
 Overleaf currently supports the following versions of dependencies:
 
-- **Docker 19.03**
+- **Docker 20.10, 23.0, 24.0**
 - **MongoDB 4.4**
 - **Redis 6**
 
@@ -12,7 +12,12 @@ Once docker is installed correctly, you should be able to run these commands wit
 
 ```
 docker --version
+
+# v1
 docker-compose --version
+# v2
+docker compose version
+
 docker ps
 ```
 
