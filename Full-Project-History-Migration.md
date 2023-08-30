@@ -29,11 +29,13 @@ web sharelatex is alive (api)%
 
 ```bash
 # Overleaf Toolkit users:
-$ bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; VERBOSE_LOGGING=true node scripts/history/migrate_history.js"
+$ bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; VERBOSE_LOGGING=true node scripts/history/migrate_history.js --force-clean --fix-invalid-characters --convert-large-docs-to-file"
 
 # legacy docker-compose.yml users:
-$ docker exec sharelatex /bin/bash -c "cd /overleaf/services/web; VERBOSE_LOGGING=true node scripts/history/migrate_history.js"
+$ docker exec sharelatex /bin/bash -c "cd /overleaf/services/web; VERBOSE_LOGGING=true node scripts/history/migrate_history.js --force-clean --fix-invalid-characters --convert-large-docs-to-file"
 ```
+
+(`--force-clean` clears partially migrated project history data in the new system, this allows retrying the migration for individual projects that failed in prior attempts; `--fix-invalid-characters` replaces non printable characters that are not supported by the new history system; `--convert-large-docs-to-file` converts documents that are above the 2MB editable-size threshold to a non-editable file)
 
 The output should look like this:
 
