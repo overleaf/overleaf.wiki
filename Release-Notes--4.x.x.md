@@ -1,3 +1,15 @@
+# Server Pro 4.1.1
+
+Release date: 2023-09-05
+
+- Server Pro Image ID: `fab9def8230a`
+- Community Edition Image ID: `1ce6ef6ea798`
+- Git Bridge Image ID: `e5e9753fc979`
+
+### Bugfixes
+
+- Hide tabs on user admin info pages that are only relevant for overleaf.com
+
 # Server Pro 4.1.0
 
 Release date: 2023-08-24
