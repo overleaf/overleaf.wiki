@@ -17,7 +17,17 @@ Check [Full Project History documentation](https://www.overleaf.com/learn/latex/
 2. Update the version of `sharelatex/sharelatex` image to `3.5.11` 
     - [toolkit](https://github.com/overleaf/toolkit) users: Use the `$ bin/upgrade` script for upgrading the toolkit to the latest version and edit `config/version` to `3.5.11`.
 3. Start the instance.
-    - Ideally, you’d want to prevent users from accessing your instance while the migration takes place, to avoid data loss in case you need to restore your backup. In the toolkit add `SITE_OPEN=false` to `config/variables.env` and restart the container with `$ bin/stop && bin/up`.
+    - Ideally, you’d want to prevent users from accessing your instance while the migration takes place, to avoid data loss in case you need to restore your backup. To prevent users from being able to log in while the history migration script is running, please follow these steps:
+        - Log into your Overleaf instance with an admin account
+        - Click on the **Admin** button and choose **Manage Site**
+        - Click the **Open/Close Editor** tab
+        - Click on the **Close Editor** button
+        - Click on the **Disconnect all users** button
+    
+    Once this has been done, any users who are **already** logged in will get redirected to the maintenance page, and any new users visiting the log-in page will see the maintenance page and **won't** be able to log in. 
+
+    Note that it is possible for users to access your site during the migration, this is something that we refer to as an [online migration](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration#online-migration).
+
 4. Wait until all the Overleaf CE services are up and running (see command below)
 
 ```bash
