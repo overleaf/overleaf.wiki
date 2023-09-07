@@ -68,8 +68,12 @@ Done.
 
 You can reopen access to your users (see next step).  If there are failures, please see the troubleshooting section below. You can still reopen the site if the problems are not immediately fixed, and the unmigrated projects will remain on the legacy history system.
 
+6. Reopen the site. If you had chosen to perform an offline migration then you will need to re-open the site. If you are still logged in you will need to:
+- Click on the **Admin** button and choose **Manage Site**
+- Click the **Open/Close Editor** tab
+- Click the **Reopen Editor** button
 
-6. Reopen the site. In the toolkit, edit  `config/variables.env` to set `SITE_OPEN=true` and restart the site with  `$ bin/stop && bin/up`.
+If you have closed your browser then you will need to restart the site with ``$ bin/up``.
 
 ### Offline migration
 
