@@ -1,3 +1,11 @@
+# Server Pro 3.5.12
+
+Release date: 2023-09-25
+
+Image ID: `af3621af7b83` (Community Edition Image ID: `a461cd37241b`)
+
+- Workaround a bug in the [History Migration Scripts](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration) when multiple updates have the same version.
+
 # Server Pro 3.5.11
 
 Release date: 2023-08-10
