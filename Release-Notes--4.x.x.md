@@ -1,3 +1,13 @@
+# Server Pro 4.1.2
+
+Release date: 2023-09-27
+
+- Server Pro Image ID: `fab9def8230a`
+- Community Edition Image ID: `1ce6ef6ea798`
+- Git Bridge Image ID: `dcdacb194599`
+
+This release includes security updates for the Git Bridge.
+
 # Server Pro 4.1.1
 
 Release date: 2023-09-05
