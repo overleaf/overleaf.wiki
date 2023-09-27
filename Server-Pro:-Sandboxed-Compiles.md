@@ -70,6 +70,7 @@ Before updating to a newer version of TexLive we strongly recommend [backing up 
 ### Available TexLive Images
 
 These are all the TexLive images that can be added to `TEX_LIVE_DOCKER_IMAGE` and `ALL_TEX_LIVE_DOCKER_IMAGES`:
+- `quay.io/sharelatex/texlive-full:2023.1`
 - `quay.io/sharelatex/texlive-full:2022.1`
 - `quay.io/sharelatex/texlive-full:2021.1`
 - `quay.io/sharelatex/texlive-full:2020.1` (legacy)
@@ -94,7 +95,7 @@ The TeXLive images receive infrequent updates. We suggest rebuilding custom imag
 You can use `tlmgr` commands such as `tlmgr install` and `tlmgr update` to manage TexLive packages as in the following example:
 
 ```dockerfile
-FROM quay.io/sharelatex/texlive-full:2022.1
+FROM quay.io/sharelatex/texlive-full:2023.1
 
 RUN tlmgr update --force ebproof
 ```
@@ -140,7 +141,7 @@ We can now configure Server Pro to use the new `2023.1-custom` image updating th
 
 ```
 TEX_LIVE_DOCKER_IMAGE: "quay.io/sharelatex/texlive-full:2023.1-custom"
-ALL_TEX_LIVE_DOCKER_IMAGES: "quay.io/sharelatex/texlive-full:2022.1,quay.io/sharelatex/texlive-full:2023.1-custom"
+ALL_TEX_LIVE_DOCKER_IMAGES: "quay.io/sharelatex/texlive-full:2023.1,quay.io/sharelatex/texlive-full:2023.1-custom"
 ```
 
 In the example above new projects are set by default to use the new `2023.1-custom` image, while `2023.1` is still available for when it's needed.
