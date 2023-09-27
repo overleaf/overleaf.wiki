@@ -204,10 +204,11 @@ listen server-pro-ha-https
   - `CRYPTO_RANDOM` (for session cookie)
   - `OT_JWT_AUTH_KEY` (history auth)
 
-  All of these secrets need to be configured and shared between the instances.
+  All of these secrets need to be configured with their own unique value and shared between the instances.
 
-  When not configured, Server Pro uses a random value based on 32 random bytes
-  from `/dev/urandom` (256 random bits).
+  When not configured and user requests get routed to different Server Pro instances, their request will fail authentication checks and they either get redirect to the login page frequently or their actions in the UI will fail in unexpected ways.
+
+  When not configured, Server Pro uses a new random value for each secret based on 32 random bytes from `/dev/urandom` (256 random bits).
 
   <details>
 
