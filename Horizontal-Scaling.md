@@ -209,6 +209,14 @@ listen server-pro-ha-https
   When not configured, Server Pro uses a random value based on 32 random bytes
   from `/dev/urandom` (256 random bits).
 
+  <details>
+
+  ```
+  # https://github.com/overleaf/overleaf/blob/45ca0f796c679103efd305ddbef28073c4a5de32/server-ce/init_scripts/00_regen_sharelatex_secrets.sh#L14
+  dd if=/dev/urandom bs=1 count=32 2>/dev/null | base64 -w 0 | rev | cut -b 2- | rev | tr -d '\n+/'
+  ```
+  </details>
+
 - **Mongodb**
 
   Point `SHARELATEX_MONGO_URL` at the central mongodb instance.
