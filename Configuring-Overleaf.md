@@ -33,7 +33,7 @@ configured correctly!
 * `SHARELATEX_FPH_INITIALIZE_NEW_PROJECTS`: set to `'false'` to prevent new projects from being initialised with Full Project History (since 3.5.0)
 * `SHARELATEX_FPH_DISPLAY_NEW_PROJECTS` set to `'false'` to prevent new projects from displaying Full Project History instead of the legacy history (since 3.5.0)
 
-* `ENABLE_CRON_RESOURCE_DELETION`: enables automatic clean up of deleted projects and users after 90 days.
+* `ENABLE_CRON_RESOURCE_DELETION`: Set this environment variable to `true` to enable the automatic cleanup of deleted projects and users after 90 days.
 
 ## SSO (Server Pro Only)
 
