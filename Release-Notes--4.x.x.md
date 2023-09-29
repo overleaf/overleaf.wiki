@@ -147,7 +147,7 @@ We’ve also updated the version of Redis to `6.2`. This change requires no acti
 
 - A new [Source editor](https://www.overleaf.com/blog/were-retiring-our-legacy-source-editor) in addition to the Legacy editor will be available to users. (The Legacy editor will eventually be retired. If users have any feedback or issues, [please fill out this form](https://forms.gle/cf8UNM4kdorpYTmK9).) The new Source editor provides better accessibility, and better support for non-latin text.
 
-- Deleted projects and users can be automatically cleaned up after 90 days. This is an opt-in feature that can be enabled by setting the `ENABLE_CRON_RESOURCE_DELETION` environment variable. See the [configuration documentation](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf). 
+- Deleted projects and users can be automatically cleaned up after 90 days. This is an opt-in feature that can be enabled by setting the `ENABLE_CRON_RESOURCE_DELETION` environment variable to `true`. See the [configuration documentation](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf). 
 
 
 ### Other changes
