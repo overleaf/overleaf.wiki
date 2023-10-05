@@ -109,7 +109,7 @@ The environment variable `EXTERNAL_AUTH=saml` is required to enable the SAML aut
 	  even if they possess a valid session.
 
 - `SHARELATEX_SAML_DISABLE_REQUESTED_AUTHN_CONTEXT `
-    * if `true`, do not request a specific auth context
+    * if `true`, do not request a specific auth context. For example, you can this this to `true` to allow additional contexts such as password-less logins (`urn:oasis:names:tc:SAML:2.0:ac:classes:X509`). Support for additional contexts is dependant on your IdP.
 
 - `SHARELATEX_SAML_SKIP_REQUEST_COMPRESSION `
     * if set to `true`, the SAML request from the service provider won't be compressed.
