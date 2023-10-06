@@ -1,3 +1,13 @@
+# Server Pro 4.1.3
+
+Release date:  2023-10-06
+
+- Server Pro Image ID: `6661a336d695`
+- Community Edition Image ID: `e46e0cf12e97`
+- Git Bridge Image ID: `f499a7ef6e64`
+
+This release includes a fix for the history soft retry cronjob, which was executing the operation as a hard retry.
+
 # Server Pro 4.1.2
 
 Release date: 2023-09-27
