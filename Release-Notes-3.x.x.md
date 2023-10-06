@@ -1,3 +1,11 @@
+# Server Pro 3.5.13
+
+Release date: 2023-10-06
+
+Image ID: `4f2113a3c903` (Community Edition Image ID: `0038aa2cc383`)
+
+- Fixes history soft retry cronjob, which was executing the operation as a hard retry.
+
 # Server Pro 3.5.12
 
 Release date: 2023-09-25
