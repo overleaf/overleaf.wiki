@@ -53,7 +53,7 @@ The environment variable `EXTERNAL_AUTH=ldap` is required to enable the LDAP aut
 - `SHARELATEX_LDAP_SEARCH_FILTER` =
     LDAP search filter with which to find a user by username, e.g.
     '(uid={{username}})'. Use the literal '{{username}}' to have the
-    given username be interpolated in for the LDAP search.
+    given username be interpolated in for the LDAP search. If you are using Active Directory then the search filter '(sAMAccountName={{username}})' may be more appropriate.
 
 - `SHARELATEX_LDAP_SEARCH_SCOPE` =
     Optional, default 'sub'. Scope of the search, one of 'base',
