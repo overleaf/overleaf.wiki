@@ -1,3 +1,13 @@
+# Server Pro 4.1.4
+
+Release date:  2023-10-24
+
+- Server Pro Image ID: `ef772a5f1148`
+- Community Edition Image ID: `1bcb24c3b31a`
+- Git Bridge Image ID: `f499a7ef6e64`
+
+This release includes additional logging and a new config option for a request timeout.
+
 # Server Pro 4.1.3
 
 Release date:  2023-10-06
