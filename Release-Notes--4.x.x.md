@@ -1,3 +1,13 @@
+# Server Pro 4.1.5
+
+Release date:  2023-10-25
+
+- Server Pro Image ID: `47246d85316b`
+- Community Edition Image ID: `d909899af648`
+- Git Bridge Image ID: `f499a7ef6e64`
+
+This release includes a change for streaming compression in the history system.
+
 # Server Pro 4.1.4
 
 Release date:  2023-10-24
