@@ -6,7 +6,9 @@ Release date:  2023-10-25
 - Community Edition Image ID: `d909899af648`
 - Git Bridge Image ID: `f499a7ef6e64`
 
-This release includes a change for streaming compression in the history system.
+This release includes a bug-fix for streaming compression in the history system that could result in hanging flushes. History changes will accumulate in Redis and do not get flushed for permanent storage on disk/S3, leading to potential data-loss when Redis runs out of memory. 
+
+We advise all customers to upgrade to this release at their earliest convenience.
 
 # Server Pro 4.1.4
 
