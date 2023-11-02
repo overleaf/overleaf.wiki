@@ -1,3 +1,13 @@
+# Server Pro ≈
+
+Release date:  2023-11-02
+
+- Server Pro Image ID: `e40c0df3207f`
+- Community Edition Image ID: `50437e9a470c`
+- Git Bridge Image ID: `f499a7ef6e64`
+
+This release adds several dependency patches bringing performance improvements in different parts of the application.
+
 # Server Pro 4.1.5
 
 Release date:  2023-10-25
