@@ -15,6 +15,7 @@ configured correctly!
 
 * `SHARELATEX_NAV_TITLE`: Set the tab title of the application
 * `SHARELATEX_SESSION_SECRET`: A random string which is used to secure tokens, if load balancing this needs to be set to the same toke across boxes. If only 1 instance is being run it does not need to be set by the user.
+* `SHARELATEX_COOKIE_SESSION_LENGTH`: This environment variable allows you to override the default session cookie expiration time of 5 days. The override value provided should be specified in milliseconds. For example, to make the session last for 1 hour, set `COOKIE_SESSION_LENGTH=3600000`. (Added in Server Pro 4.2)
 * `SHARELATEX_BEHIND_PROXY`: Set to true if running behind a proxy like nginx/apache allowing it to correctly detect the forwarded IP address
 * `SHARELATEX_SECURE_COOKIE`: Set this to something non-zero to use a secure cookie.
   Only use this if your Overleaf instance is running behind a reverse proxy with SSL configured.
