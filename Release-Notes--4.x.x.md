@@ -1,3 +1,42 @@
+# Server Pro 4.2.0
+
+Release date: 2023-11-10
+
+- Server Pro Image ID: `8bdf368e59f4`
+- Community Edition Image ID: `ae1b8c082224`
+- Git Bridge Image ID: `59a17a340612`
+
+## New Features
+
+### Add and edit tables without writing code
+
+An easier way to create and edit tables is now available in Server Pro. You can also copy and paste tables and formatted text directly into Visual Editor, without losing the formatting.
+
+Check the [blog post](https://www.overleaf.com/blog/major-feature-news-add-and-edit-tables-without-writing-code) for more information.
+
+### New toolbar option: Insert figure
+
+The new Insert figure feature allows user to upload or just copy and paste an image file from your computer directly into the editor.
+
+Please refer to the [blog post](https://www.overleaf.com/blog/an-easier-way-to-insert-figures-in-overleaf) for more information.
+
+### Symbol preview in editor autocomplete
+
+Math symbols are now previewed along with the autocomplete options in the editor.
+
+## Bugfixes
+
+- XeLatex is now available in the default Tex Live install when not using Sandboxed Compiles.
+
+## Other changes
+
+As announced with the [previous Server Pro release](https://github.com/overleaf/overleaf/wiki/Release-Notes--4.x.x/_edit#upcoming-changes), the legacy source editor has been removed from the editor. You can read more about the new editing experience [on our blog](https://www.overleaf.com/blog/towards-the-future-a-new-source-editor).
+
+The new release also includes the following changes:
+
+- Session length can now be configured with `SHARELATEX_COOKIE_SESSION_LENGTH`.
+- Node runtime has been updated to v18.18.2
+
 # Server Pro 4.1.6
 
 Release date:  2023-11-02
