@@ -6,6 +6,16 @@ Release date: 2023-11-10
 - Community Edition Image ID: `ae1b8c082224`
 - Git Bridge Image ID: `59a17a340612`
 
+This release separates the web service into an internal API service and a user facing service. Most of the changes in this regard are behind the scenes. The Git integration in Server Pro talks to the Server Pro container "from the outside" and its config needs changing.
+
+- Toolkit users: please upgrade the toolkit (`bin/upgrade`) before upgrading to Server Pro 4.2.0.
+- `docker-compose` deployments: please update the contents of the `GIT_BRIDGE_API_BASE_URL` variable:
+
+```diff
+-GIT_BRIDGE_API_BASE_URL: "http://sharelatex/api/v0/"
++GIT_BRIDGE_API_BASE_URL: "http://sharelatex:3000/api/v0/"
+```
+
 ## New Features
 
 ### Add and edit tables without writing code
