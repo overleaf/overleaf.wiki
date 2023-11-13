@@ -18,6 +18,10 @@ This release separates the web service into an internal API service and a user f
 
 ## New Features
 
+### Toolbar in Code Editor
+
+A toolbar has been added to the Code Editor, which provides buttons for basic text styling, and inserting special characters, figures, code for tables, citations, and more.
+
 ### Add and edit tables without writing code
 
 An easier way to create and edit tables is now available in Server Pro. You can also copy and paste tables and formatted text directly into Visual Editor, without losing the formatting.
