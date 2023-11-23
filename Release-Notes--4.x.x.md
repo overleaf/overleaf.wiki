@@ -1,3 +1,13 @@
+# Server Pro 4.2.1
+
+Release date:  2023-11-23
+
+- Server Pro Image ID: `3a75a815d297`
+- Community Edition Image ID: `ae1b8c082224`
+- Git Bridge Image ID: `59a17a340612`
+
+This release restores public access to the `/saml/meta` endpoint.
+
 # Server Pro 4.2.0
 
 Release date: 2023-11-10
