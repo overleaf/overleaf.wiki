@@ -53,7 +53,7 @@ Server Pro uses three environment variables to determine which texlive images to
 
 - `TEX_LIVE_DOCKER_IMAGE`: name of the default image for new projects
 - `ALL_TEX_LIVE_DOCKER_IMAGES`: comma-separated list of all images in use
-- `ALL_TEX_LIVE_DOCKER_IMAGE_NAMES`: comma-separated list of user-facing friendly names for the images.
+- `ALL_TEX_LIVE_DOCKER_IMAGE_NAMES`: **Optional**: comma-separated list of user-facing friendly names for the images. If omitted, the version number will be used, for example, `texlive-full:2018.1`
 
 When the Server Pro instance starts up, it will pull all of the images listed in `ALL_TEX_LIVE_DOCKER_IMAGES`. 
 
