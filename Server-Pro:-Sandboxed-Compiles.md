@@ -49,10 +49,11 @@ services:
 
 ## Changing the TexLive Image
 
-Server Pro uses two environment variables to determine which texlive images to use for sandboxed compiles: 
+Server Pro uses three environment variables to determine which texlive images to use for sandboxed compiles: 
 
 - `TEX_LIVE_DOCKER_IMAGE`: name of the default image for new projects
 - `ALL_TEX_LIVE_DOCKER_IMAGES`: comma-separated list of all images in use
+- `ALL_TEX_LIVE_DOCKER_IMAGE_NAMES`: comma-separated list of user-facing friendly names for the images.
 
 When the Server Pro instance starts up, it will pull all of the images listed in `ALL_TEX_LIVE_DOCKER_IMAGES`. 
 
@@ -63,6 +64,7 @@ Here's an example where we default to texlive 2018 for new projects, and keep bo
 ```
     TEX_LIVE_DOCKER_IMAGE: "quay.io/sharelatex/texlive-full:2018.1"
     ALL_TEX_LIVE_DOCKER_IMAGES: "quay.io/sharelatex/texlive-full:2018.1,quay.io/sharelatex/texlive-full:2017.1"
+    ALL_TEX_LIVE_DOCKER_IMAGE_NAMES: "TeX Live 2018.1,TeX Live 2017.1"
 ```
 
 Before updating to a newer version of TexLive we strongly recommend [backing up your data](https://github.com/sharelatex/sharelatex/wiki/Backup-of-Data) and [update to the latest version of Server Pro available](https://github.com/overleaf/overleaf/wiki/Server-Pro:-setup#updating-image-versions).
