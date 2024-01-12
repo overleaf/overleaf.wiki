@@ -47,6 +47,7 @@ Our recommendation is to always upgrade Overleaf CE/SP **to the latest version a
 | >=2.5.0         | 4.0           | 
 | >=3.1.0         | 4.2           | 
 | >=3.2.0         | 4.4           | 
+| >=4.2.0         | 5.0           |
 
 ### Upgrading Mongo
 
@@ -59,9 +60,12 @@ Mongo requires **step-by-step upgrades**. That means you can't go straight from,
 - [From `3.6` to `4.0`](https://docs.mongodb.com/manual/release-notes/4.0-upgrade-standalone)
 - [From `4.0` to `4.2`](https://docs.mongodb.com/manual/release-notes/4.2-upgrade-standalone)
 - [From `4.2` to `4.4`](https://docs.mongodb.com/manual/release-notes/4.4-upgrade-standalone)
+- [From `4.4` to `5.0`](https://www.mongodb.com/docs/manual/release-notes/5.0-upgrade-replica-set/)
+
+Note that the instructions for `5.0` point to a replica set install, instead of standalone. Mongo needs to be run as a replica set since [Server Pro 4.0.1](https://github.com/overleaf/overleaf/wiki/Release-Notes--4.x.x#server-pro-401).
 
 **Docker users**
-- Update the version of the `mongo` image (docker-compose setup: edit `services -> mongo -> image`; Toolkit setup: update `MONGO_IMAGE`, e.g. `MONGO_IMAGE=mongo:4.4`)
+- Update the version of the `mongo` image (docker-compose setup: edit `services -> mongo -> image`; Toolkit setup: update `MONGO_IMAGE`, e.g. `MONGO_IMAGE=mongo:5.0`)
 
 In most cases the update just requires setting up a compatibility setting before actually updating the version. Let's see an example.
 
