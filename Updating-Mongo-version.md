@@ -47,7 +47,9 @@ Our recommendation is to always upgrade Overleaf CE/SP **to the latest version a
 | >=2.5.0         | 4.0           | 
 | >=3.1.0         | 4.2           | 
 | >=3.2.0         | 4.4           | 
-| >=4.2.0         | 5.0           |
+| >4.2.0 (*)      | 5.0           |
+
+_* Mongo 4.4 will become EOL on February 2024, users running 4.2.x can update to Mongo 5.0 in preparation for the next CE/Server pro release._
 
 ### Upgrading Mongo
 
