@@ -9,12 +9,12 @@ Similarly, the version of [`mongo` docker image](https://hub.docker.com/_/mongo)
 
 You should **only** consider updating Mongo version if you're planning to upgrade your instance of Overleaf CE/SP. 
 
-If you're running a Mongo version that is newer than the recommended for your current (or target) version (e.g, Overleaf CE/SP 2.4.0 along with Mongo 4.2) there's no need to do any change. **You should never downgrade your Mongo version**.
+If you're running a Mongo version that is newer than the recommended for your current (or target) version (e.g, Overleaf CE/SP 2.4.0 along with Mongo 4.2) there's no need to make any changes. **You should never downgrade your Mongo version**.
 
 If you experience a specific problem that you think might be related to your current version of Mongo, feel free to [raise an issue](https://github.com/overleaf/overleaf/issues) (CE users) or contact support (SP users).
 
 
-### Checking your mongo version
+### Checking your Mongo version
 
 Opening the `mongo` shell should immediately print the current version.
 
@@ -31,14 +31,14 @@ MongoDB shell version v4.4.1
 
 ## Update Process
 
-Updating the version of Mongo during an upgrade of your Overleaf CE/SP instance looks as follows:
+Updating the version of Mongo during an upgrade of your Overleaf CE/SP instance is as follows:
 
 1. Decide the version of Overleaf CE/SP you plan to upgrade to.
-1. Find the version of mongo recommended by that specific Overleaf CE/SP release.
+1. Find the version of Mongo recommended by that specific Overleaf CE/SP release.
 1. Follow the instructions to upgrade Mongo to the target version.
 1. Upgrade Overleaf CE/SP image version and restart the instance.
 
-Our recommendation is to always upgrade Overleaf CE/SP **to the latest version available**, since it's always guaranteed to be supported (Server Pro Users only). In case you decide to go to an earlier version, this table shows the recommended version of Mongo for earlier releases of Overleaf CE/SP.
+Our recommendation is to always upgrade Overleaf CE/SP **to the latest version available**, since it's always guaranteed to be supported (Server Pro Users only). In case you decide to go to an earlier version, this table shows the recommended version of Mongo for earlier releases of Overleaf CE/SP, but you should never downgrade your Mongo version.
 
 | CE/SP Version   | Mongo Version |
 | --------------- |---------------| 
@@ -49,7 +49,7 @@ Our recommendation is to always upgrade Overleaf CE/SP **to the latest version a
 | >=3.2.0         | 4.4           | 
 | >4.2.0 (*)      | 5.0           |
 
-_* Mongo 4.4 will become EOL on February 2024, users running 4.2.x can update to Mongo 5.0 in preparation for the next CE/Server pro release._
+_* Mongo 4.4 will hit End-of-life in February 2024, users running 4.2.x can safely update to Mongo 5.0 in preparation for the next CE/Server Pro release._
 
 ### Upgrading Mongo
 
