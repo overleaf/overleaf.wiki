@@ -13,6 +13,7 @@ Email can be configured via environmental variables passed to the docker contain
 ##### AWS SES
 * `SHARELATEX_EMAIL_AWS_SES_ACCESS_KEY_ID`: If using AWS SES the access key
 * `SHARELATEX_EMAIL_AWS_SES_SECRET_KEY`: If using AWS SES the secret key
+* `SHARELATEX_EMAIL_AWS_SES_REGION`: If not set, the default region is US-EAST-1
 
 ##### AWS SES with Instance Roles
 * `SHARELATEX_EMAIL_DRIVER`: When this is set to `ses`, the email system will rely on
