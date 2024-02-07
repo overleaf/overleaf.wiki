@@ -10,7 +10,7 @@ This release increases security against brute force attacks on projects with lin
 
 **If your Server Pro instance is configured with link-sharing enabled**, using `SHARELATEX_ALLOW_PUBLIC_ACCESS=true`, it is particularly important that you upgrade to Server Pro version 4.2.2.
 
-We would also like to highlight a required upgrade of mongodb to version 5.0 for the next Server Pro release. Mongodb 4.4 reaches end of life this month, February 2024. We recommend that all customers [upgrade to mongodb 5.0](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version) at their earliest convenience.
+We would also like to highlight a required upgrade of MongoDB to version 5.0 for the next Server Pro release. MongoDB 4.4 reaches end of life this month, February 2024. We recommend that all customers [upgrade to MongoDB 5.0](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version) at their earliest convenience.
 
 # Server Pro 4.2.1
 
