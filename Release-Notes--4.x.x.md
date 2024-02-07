@@ -1,3 +1,17 @@
+# Server Pro 4.2.2
+
+Release date: 2024-02-07
+
+- Server Pro Image ID: `166a56c173a1`
+- Community Edition Image ID: `f33f1873b490`
+- Git Bridge Image ID: `59a17a340612`
+
+This release increases security against brute force attacks on projects with link-sharing enabled.
+
+**If your Server Pro instance is configured with link-sharing enabled**, using `SHARELATEX_ALLOW_PUBLIC_ACCESS=true`, it is particularly important that you upgrade to Server Pro version 4.2.2.
+
+We would also like to highlight a required upgrade of mongodb to version 5.0 for the next Server Pro release. Mongodb 4.4 reaches end of life this month, February 2024. We recommend that all customers [upgrade to mongodb 5.0](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version) at their earliest convenience.
+
 # Server Pro 4.2.1
 
 Release date:  2023-11-23
