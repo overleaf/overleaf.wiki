@@ -1,3 +1,19 @@
+# Server Pro 4.2.3
+
+Release date: 2024-02-16
+
+- Server Pro Image ID: `a251a3f77aaa`
+- Community Edition Image ID: `168968a20483`
+- Git Bridge Image ID: `59a17a340612`
+
+## Security release
+
+**Server Pro 4.2.3 is a security release for the application runtime.**
+
+The Node.js runtime has been upgraded to 18.19.1 as per the [security announcement upstream](https://nodejs.org/en/blog/vulnerability/february-2024-security-releases/). It is worth noting that only CVE-2024-22019, a Denial of Service vulnerability, is applicable to Server Pro.
+
+**If an access point to your Server Pro instance is publicly accessible via the internet**, such as a login page or redirect to it, it is particularly important that you upgrade to Server Pro version 4.2.3.
+
 # Server Pro 4.2.2
 
 Release date: 2024-02-07
