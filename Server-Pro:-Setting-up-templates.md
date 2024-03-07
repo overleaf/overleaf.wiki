@@ -42,6 +42,7 @@ The template should have been removed from the templates list.
 #### Templates on index page
 On the templates index page, `/templates`, templates are nested under folders which the user puts the projects in, e.g. Journals, Reports etc. To see all templates add `/all` to the URL `/templates/all`, which can also be used as the default URL if you do not wish to use the folder for grouping.
 
+You can also add a link to `/templates` adding an entry to `SHARELATEX_HEADER_EXTRAS `, as described in the [Header Navigation Links Documentation](https://github.com/overleaf/overleaf/wiki/Configuring-Headers,-Footers-&-Logo#header-navigation-links). 
 
 #### Template links on project list page
 
