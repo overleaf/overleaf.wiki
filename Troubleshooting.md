@@ -73,3 +73,16 @@ services:
 ```
 
 There is no need to migrate any existing files from the NFS to their new home after the update. The LaTeX compiler can recreate all the files with a full compilation run again.
+
+## Upgrading to Redis 6.2 results in a restart loop
+
+Use the `docker logs redis` command to output a copy of the logs.
+
+### `Fatal: Can't initialize Background Jobs`
+The full output will look something like this:
+```
+1:M 11 Feb 2024 15:19:22.609 # Server initialized
+1:M 11 Feb 2024 15:19:22.609 # Fatal: Can't initialize Background Jobs.
+1:C 11 Feb 2024 15:19:26.055 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+```
+If you see the line `Fatal: Can't initialize Background Jobs`, this may be related to the version of Docker currently in use. Updating to a version >=20.10.10 should resolve this issue.
