@@ -1,6 +1,6 @@
 # Server Pro 5.0.1
 
-Release date: 2024-04-01
+Release date: 2024-04-02
 
 - Server Pro Image ID: `289d05a964ea`
 - Community Edition Image ID: `b064d93737c2`
