@@ -1,6 +1,6 @@
 Overleaf has been translated into multiple languages. 
 
-The language can be set via `SHARELATEX_SITE_LANGUAGE` with one of the following options:
+The language can be set via `OVERLEAF_SITE_LANGUAGE` (or `SHARELATEX_SITE_LANGUAGE` for versions `4.x` and earlier) with one of the following options:
 
 * `en` - English (default)
 * `es` - Spanish
@@ -25,9 +25,9 @@ Some of these are more complete than others, we always endeavour to have all sup
 
 
 ## Multi Language support
-Overleaf can support multiple languages per container. This is done via different domains configured to respond in a set language using the env variable `SHARELATEX_LANG_DOMAIN_MAPPING` with an escaped JSON string.
+Overleaf can support multiple languages per container. This is done via different domains configured to respond in a set language using the env variable `OVERLEAF_LANG_DOMAIN_MAPPING` (or `SHARELATEX_LANG_DOMAIN_MAPPING` for versions `4.x` and earlier) with an escaped JSON string.
 
-    SHARELATEX_LANG_DOMAIN_MAPPING = '
+    OVERLEAF_LANG_DOMAIN_MAPPING = '
         {
           "www": {
             "lngCode": "en",
