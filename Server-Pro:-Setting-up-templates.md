@@ -1,10 +1,14 @@
 ### Setting up the Templates User
 
-A single Overleaf user is responsible for publishing the curated list of templates that are visible on `/templates`. To set this, use the ENV var `SHARELATEX_TEMPLATES_USER_ID`, for instance:
+**IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
+
+If you're using a `4.x` version (or earlier) please make sure the variables are prefix accordingly (e.g. `SHARELATEX_TEMPLATES_USER_ID` instead of `OVERLEAF_TEMPLATES_USER_ID`)
+
+A single Overleaf user is responsible for publishing the curated list of templates that are visible on `/templates`. To set this, use the ENV var `OVERLEAF_TEMPLATES_USER_ID`, for instance:
 
 ```bash
 # toolkit/config/variables.env
-SHARELATEX_TEMPLATES_USER_ID=56a8865231faeb5f07d69959
+OVERLEAF_TEMPLATES_USER_ID=56a8865231faeb5f07d69959
 ```
 
 To obtain the user id of the user you wish to publish public templates, log in as the admin user you created when you set up Server Pro, and then go to `Admin` > `Manage Users`:
@@ -42,16 +46,16 @@ The template should have been removed from the templates list.
 #### Templates on index page
 On the templates index page, `/templates`, templates are nested under folders which the user puts the projects in, e.g. Journals, Reports etc. To see all templates add `/all` to the URL `/templates/all`, which can also be used as the default URL if you do not wish to use the folder for grouping.
 
-You can also add a link to `/templates` adding an entry to `SHARELATEX_HEADER_EXTRAS `, as described in the [Header Navigation Links Documentation](https://github.com/overleaf/overleaf/wiki/Configuring-Headers,-Footers-&-Logo#header-navigation-links). 
+You can also add a link to `/templates` adding an entry to `OVERLEAF_HEADER_EXTRAS `, as described in the [Header Navigation Links Documentation](https://github.com/overleaf/overleaf/wiki/Configuring-Headers,-Footers-&-Logo#header-navigation-links). 
 
 #### Template links on project list page
 
-When a user creates a new project they can be shown as linked to templates. These are set via the  `SHARELATEX_NEW_PROJECT_TEMPLATE_LINKS` variable:
+When a user creates a new project they can be shown as linked to templates. These are set via the  `OVERLEAF_NEW_PROJECT_TEMPLATE_LINKS` variable:
 
-`SHARELATEX_NEW_PROJECT_TEMPLATE_LINKS='[
+`OVERLEAF_NEW_PROJECT_TEMPLATE_LINKS='[
    {"name":"All Templates","url":"/templates/all"},
    {"name":"All Categories","url":"/templates"},
    {"name":"reports","url":"/templates/reports"},  {"name":"External","url":"https://somewhere.com/templates/reports"}
 ]'`
 
-![ShareLaTeX Template Links](https://raw.githubusercontent.com/wiki/overleaf/overleaf/images/new_project_template_links.png)
+![Overleaf Template Links](https://raw.githubusercontent.com/wiki/overleaf/overleaf/images/new_project_template_links.png)
