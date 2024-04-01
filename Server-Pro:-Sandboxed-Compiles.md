@@ -12,7 +12,11 @@ In this example, note the following:
 - `DOCKER_RUNNER` set to "true"
 - `SANDBOXED_COMPILES` set to "true"
 - `SANDBOXED_COMPILES_SIBLING_CONTAINERS` set to "true"
-- `SANDBOXED_COMPILES_HOST_DIR` set to "/data/sharelatex_data/data/compiles", the place on the host where the compile data will be written
+- `SANDBOXED_COMPILES_HOST_DIR` set to "/data/overleaf_data/data/compiles", the place on the host where the compile data will be written
+
+**IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
+
+If you're using a `4.x` version (or earlier) please make sure the variables are prefix accordingly (e.g. `SHARELATEX_MONGO_URL` instead of `OVERLEAF_MONGO_URL`)
 
 ```yaml
 version: '2'
@@ -30,21 +34,22 @@ services:
             - mongo
             - redis
         volumes:
-            - /data/sharelatex_data:/var/lib/sharelatex
+            - /data/overleaf_data:/var/lib/overleaf # (/var/lib/sharelatex for versions 4.x and earlier)
             - /var/run/docker.sock:/var/run/docker.sock    #### IMPORTANT
         environment:
-            SHARELATEX_MONGO_URL: mongodb://mongo/sharelatex
-            SHARELATEX_REDIS_HOST: redis
-            SHARELATEX_APP_NAME: 'My ShareLaTeX'
-            SHARELATEX_SITE_URL: "http://sharelatex.mydomain.com"
-            SHARELATEX_NAV_TITLE: "Our ShareLaTeX Instance"
-            SHARELATEX_ADMIN_EMAIL: "support@example.com"
+            OVERLEAF_MONGO_URL: mongodb://mongo/sharelatex
+            OVERLEAF_REDIS_HOST: redis
+            OVERLEAF_APP_NAME: 'My Overleaf'
+            OVERLEAF_SITE_URL: "http://overleaf.mydomain.com"
+            OVERLEAF_NAV_TITLE: "Our Overleaf Instance"
+            OVERLEAF_ADMIN_EMAIL: "support@example.com"
             ...
             DOCKER_RUNNER: "true"
             SANDBOXED_COMPILES: "true"
             SANDBOXED_COMPILES_SIBLING_CONTAINERS: "true"    #### IMPORTANT
-            SANDBOXED_COMPILES_HOST_DIR: "/data/sharelatex_data/data/compiles"  #### IMPORTANT
-            SYNCTEX_BIN_HOST_PATH: "/data/sharelatex_data/bin"  #### IMPORTANT
+            # Note: (/var/lib/sharelatex for versions 4.x and earlier)
+            SANDBOXED_COMPILES_HOST_DIR: "/data/overleaf_data/data/compiles"  #### IMPORTANT 
+            SYNCTEX_BIN_HOST_PATH: "/data/overleaf_data/bin"  #### IMPORTANT
 ```
 
 ## Changing the TexLive Image
@@ -219,12 +224,12 @@ If you are using the example docker-compose file, there is a commented-out examp
 
 ### Mapping the host compile directory
 
-The Overleaf container writes its data to a directory which is mounted from the host. For this example, let's say that this mount is `/data/sharelatex_data:/var/lib/sharelatex`.
+The Overleaf container writes its data to a directory which is mounted from the host. For this example, let's say that this mount is `/data/overleaf_data:/var/lib/overleaf` (mounted to `/var/lib/sharelatex` for versions `4.x` and earlier).
 
 Within that directory, there will be a `data/compiles` directory. Because the compiler containers will be spawned on the Host (not inside the Overleaf container), we need to specify the full path to that directory on the host:
 
 ```
---env SANDBOXED_COMPILES_HOST_DIR='/data/sharelatex_data/data/compiles'
+--env SANDBOXED_COMPILES_HOST_DIR='/data/overleaf_data/data/compiles'
 ```
 
 ### Mapping the location of `synctex` in the host
@@ -233,10 +238,10 @@ Within that directory, there will be a `data/compiles` directory. Because the co
 
 Overleaf automatically places `synctex` executable in the correct location in the host, so it can be then mounted inside the compiler container. This location must be provided by `SYNCTEX_BIN_HOST_PATH` environment variable, and should point to the `bin/synctex` file inside the directory mounted from the host.
 
-Let's say that the volume mount definition is `/data/sharelatex_data:/var/lib/sharelatex`, then the value of the property should be:
+Let's say that the volume mount definition is `/data/overleaf_data:/var/lib/overleaf`, then the value of the property should be:
 
 ```
---env SYNCTEX_BIN_HOST_PATH='/data/sharelatex_data/bin/synctex'
+--env SYNCTEX_BIN_HOST_PATH='/data/overleaf_data/bin/synctex'
 ```
 
 </details>
