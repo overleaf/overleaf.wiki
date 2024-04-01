@@ -1,9 +1,9 @@
 ## Logs overview
 
-Overleaf is composed of multiple different processes which all write log files to `/var/log/sharelatex/`. It is possible to mount this directory or any file inside this directory outside of the container for easier access.
+Overleaf is composed of multiple different processes which all write log files to `/var/log/overleaf/` (`/var/log/sharelatex/` for versions `4.x` and earlier). It is possible to mount this directory or any file inside this directory outside of the container for easier access.
 
 ## Error logs
-If an error occurs in any of the processes it will be written to the respective log file such as `/var/log/sharelatex/web.log`.
+If an error occurs in any of the processes it will be written to the respective log file such as `/var/log/overleaf/web.log` (`/var/log/sharelatex/web.log` for versions `4.x` and earlier).
 
 
 ## Overleaf Toolkit Users
@@ -23,6 +23,6 @@ $ bin/logs -f filestore docstore web clsi
 ## Tracking project access
 It is possible to see who and when a project is loaded with the following command 
 
-`grep "join project request" /var/log/sharelatex/web.log`
+`grep "join project request" /var/log/overleaf/web.log`
 
 This will give both the `timestamp`, `user_id` and `project_id`.
