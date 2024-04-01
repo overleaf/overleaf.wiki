@@ -2,6 +2,10 @@ Available in Overleaf Server Pro is the ability to use a LDAP server to manage u
 
 Note, versions of Overleaf Server Pro prior to v0.5.1 used a different LDAP configuration format, see [Server Pro: LDAP Config (legacy)](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-LDAP-Config-(legacy)) for more details.
 
+**IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
+
+If you're using a `4.x` version (or earlier) please make sure the variables are prefix accordingly (e.g. `SHARELATEX_LDAP_URL` instead of `OVERLEAF_LDAP_URL`)
+
 ## Overleaf Toolkit Users
 
 The [Overleaf Toolkit](https://github.com/overleaf/toolkit) contains a specific [section for LDAP configuration](https://github.com/overleaf/toolkit/blob/master/doc/ldap.md). 
@@ -16,89 +20,89 @@ The environment variable `EXTERNAL_AUTH=ldap` is required to enable the LDAP aut
 
 ### Environment Variables
 
-- `SHARELATEX_LDAP_URL` **(required)** =
+- `OVERLEAF_LDAP_URL` **(required)** =
     Url of the LDAP server,
     E.g. 'ldaps://ldap.example.com:636'
 
-- `SHARELATEX_LDAP_EMAIL_ATT` =
+- `OVERLEAF_LDAP_EMAIL_ATT` =
   The email attribute the LDAP server will return, defaults to 'mail'
 
-- `SHARELATEX_LDAP_NAME_ATT` =
+- `OVERLEAF_LDAP_NAME_ATT` =
   The property name holding the name of the user which is used in the application
 
-- `SHARELATEX_LDAP_LAST_NAME_ATT` =
-  If your LDAP server has a first and last name then this can be used in conjuction with `SHARELATEX_LDAP_NAME_ATT`
+- `OVERLEAF_LDAP_LAST_NAME_ATT` =
+  If your LDAP server has a first and last name then this can be used in conjuction with `OVERLEAF_LDAP_NAME_ATT`
 
-- `SHARELATEX_LDAP_PLACEHOLDER` =
+- `OVERLEAF_LDAP_PLACEHOLDER` =
   The placeholder for the login form, defaults to 'Username'
 
-- `SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN` =
+- `OVERLEAF_LDAP_UPDATE_USER_DETAILS_ON_LOGIN` =
   If set to 'true', will update the user first_name and last_name field on each login, and turn off the user-details form on /user/settings page.
   Otherwise, details will be fetched only on first login.
 
-- `SHARELATEX_LDAP_BIND_DN` =
+- `OVERLEAF_LDAP_BIND_DN` =
     Optional, e.g. 'uid=myapp,ou=users,o=example.com'.
 
-- `SHARELATEX_LDAP_BIND_CREDENTIALS` =
+- `OVERLEAF_LDAP_BIND_CREDENTIALS` =
     Password for bindDn.
 
-- `SHARELATEX_LDAP_BIND_PROPERTY` =
+- `OVERLEAF_LDAP_BIND_PROPERTY` =
     Optional, default 'dn'. Property of user to bind against client
     e.g. 'name', 'email'
 
-- `SHARELATEX_LDAP_SEARCH_BASE` =
+- `OVERLEAF_LDAP_SEARCH_BASE` =
     The base DN from which to search for users by username.
      E.g. 'ou=users,o=example.com'
 
-- `SHARELATEX_LDAP_SEARCH_FILTER` =
+- `OVERLEAF_LDAP_SEARCH_FILTER` =
     LDAP search filter with which to find a user by username, e.g.
     '(uid={{username}})'. Use the literal '{{username}}' to have the
     given username be interpolated in for the LDAP search. If you are using Active Directory then the search filter '(sAMAccountName={{username}})' may be more appropriate.
 
-- `SHARELATEX_LDAP_SEARCH_SCOPE` =
+- `OVERLEAF_LDAP_SEARCH_SCOPE` =
     Optional, default 'sub'. Scope of the search, one of 'base',
     'one', or 'sub'.
 
-- `SHARELATEX_LDAP_SEARCH_ATTRIBUTES` =
+- `OVERLEAF_LDAP_SEARCH_ATTRIBUTES` =
     Optional, default all. Json array of attributes to fetch from LDAP server.
 
-- `SHARELATEX_LDAP_GROUP_DN_PROPERTY` =
+- `OVERLEAF_LDAP_GROUP_DN_PROPERTY` =
     Optional, default 'dn'. The property of user object to use in
     '{{dn}}' interpolation of groupSearchFilter.
 
-- `SHARELATEX_LDAP_GROUP_SEARCH_BASE` =
+- `OVERLEAF_LDAP_GROUP_SEARCH_BASE` =
     Optional. The base DN from which to search for groups. If defined,
     also groupSearchFilter must be defined for the search to work.
 
-- `SHARELATEX_LDAP_GROUP_SEARCH_SCOPE` =
+- `OVERLEAF_LDAP_GROUP_SEARCH_SCOPE` =
     Optional, default 'sub'.
 
-- `SHARELATEX_LDAP_GROUP_SEARCH_FILTER` =
+- `OVERLEAF_LDAP_GROUP_SEARCH_FILTER` =
     Optional. LDAP search filter for groups. The following literals are
     interpolated from the found user object: '{{dn}}' the property
     configured with groupDnProperty. Optionally you can also assign a function instead,
     which passes a user object, from this a dynamic groupsearchfilter can be retrieved.
 
-- `SHARELATEX_LDAP_GROUP_SEARCH_ATTRIBUTES` =
+- `OVERLEAF_LDAP_GROUP_SEARCH_ATTRIBUTES` =
     Optional, default all. Json array of attributes to fetch from LDAP server.
 
-- `SHARELATEX_LDAP_CACHE` =
+- `OVERLEAF_LDAP_CACHE` =
     Optional, default 'false'. If 'true', then up to 100 credentials at a
     time will be cached for 5 minutes.
 
-- `SHARELATEX_LDAP_TIMEOUT` =
+- `OVERLEAF_LDAP_TIMEOUT` =
     Optional, default Infinity. How long the client should let
     operations live for before timing out.
 
-- `SHARELATEX_LDAP_CONNECT_TIMEOUT` =
+- `OVERLEAF_LDAP_CONNECT_TIMEOUT` =
     Optional, default is up to the OS. How long the client should wait
     before timing out on TCP connections.
 
-- `SHARELATEX_LDAP_TLS_OPTS_CA_PATH` = 
+- `OVERLEAF_LDAP_TLS_OPTS_CA_PATH` = 
   A JSON array of paths to the CA file for TLS, must be accessible to the docker container.
-	E.g. `-env SHARELATEX_LDAP_TLS_OPTS_CA_PATH='["/var/one.pem", "/var/two.pem"]' `
+	E.g. `-env OVERLEAF_LDAP_TLS_OPTS_CA_PATH='["/var/one.pem", "/var/two.pem"]' `
 
-- `SHARELATEX_LDAP_TLS_OPTS_REJECT_UNAUTH` =
+- `OVERLEAF_LDAP_TLS_OPTS_REJECT_UNAUTH` =
    If 'true', the server certificate is verified against the list of supplied CAs.
 
 
@@ -110,38 +114,38 @@ At Overleaf, we test the LDAP integration against a [test openldap server](https
 
 ```
 # passed as docker parameters
---env SHARELATEX_LDAP_URL='ldap://ourldapserver:389'
---env SHARELATEX_LDAP_SEARCH_BASE='ou=people,dc=planetexpress,dc=com'
---env SHARELATEX_LDAP_SEARCH_FILTER='(uid={{username}})'
---env SHARELATEX_LDAP_BIND_DN='cn=admin,dc=planetexpress,dc=com'
---env SHARELATEX_LDAP_BIND_CREDENTIALS='GoodNewsEveryone'
---env SHARELATEX_LDAP_EMAIL_ATT='mail'
---env SHARELATEX_LDAP_NAME_ATT='cn'
---env SHARELATEX_LDAP_LAST_NAME_ATT='sn'
---env SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN='true'
+--env OVERLEAF_LDAP_URL='ldap://ourldapserver:389'
+--env OVERLEAF_LDAP_SEARCH_BASE='ou=people,dc=planetexpress,dc=com'
+--env OVERLEAF_LDAP_SEARCH_FILTER='(uid={{username}})'
+--env OVERLEAF_LDAP_BIND_DN='cn=admin,dc=planetexpress,dc=com'
+--env OVERLEAF_LDAP_BIND_CREDENTIALS='GoodNewsEveryone'
+--env OVERLEAF_LDAP_EMAIL_ATT='mail'
+--env OVERLEAF_LDAP_NAME_ATT='cn'
+--env OVERLEAF_LDAP_LAST_NAME_ATT='sn'
+--env OVERLEAF_LDAP_UPDATE_USER_DETAILS_ON_LOGIN='true'
 
 # as a docker env file, or in Overleaf Toolkit's "variables.env" file
-SHARELATEX_LDAP_URL=ldap://ourldapserver:389
-SHARELATEX_LDAP_SEARCH_BASE=ou=people,dc=planetexpress,dc=com
-SHARELATEX_LDAP_SEARCH_FILTER=(uid={{username}})
-SHARELATEX_LDAP_BIND_DN=cn=admin,dc=planetexpress,dc=com
-SHARELATEX_LDAP_BIND_CREDENTIALS=GoodNewsEveryone
-SHARELATEX_LDAP_EMAIL_ATT=mail
-SHARELATEX_LDAP_NAME_ATT=cn
-SHARELATEX_LDAP_LAST_NAME_ATT=sn
-SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN=true
+OVERLEAF_LDAP_URL=ldap://ourldapserver:389
+OVERLEAF_LDAP_SEARCH_BASE=ou=people,dc=planetexpress,dc=com
+OVERLEAF_LDAP_SEARCH_FILTER=(uid={{username}})
+OVERLEAF_LDAP_BIND_DN=cn=admin,dc=planetexpress,dc=com
+OVERLEAF_LDAP_BIND_CREDENTIALS=GoodNewsEveryone
+OVERLEAF_LDAP_EMAIL_ATT=mail
+OVERLEAF_LDAP_NAME_ATT=cn
+OVERLEAF_LDAP_LAST_NAME_ATT=sn
+OVERLEAF_LDAP_UPDATE_USER_DETAILS_ON_LOGIN=true
 
 ## as part of the "environment" section in a "docker-compose.yml" file
 environment:
-    SHARELATEX_LDAP_URL: 'ldap://ldap:389'
-    SHARELATEX_LDAP_SEARCH_BASE: 'ou=people,dc=planetexpress,dc=com'
-    SHARELATEX_LDAP_SEARCH_FILTER: '(uid={{username}})'
-    SHARELATEX_LDAP_BIND_DN: 'cn=admin,dc=planetexpress,dc=com'
-    SHARELATEX_LDAP_BIND_CREDENTIALS: 'GoodNewsEveryone'
-    SHARELATEX_LDAP_EMAIL_ATT: 'mail'
-    SHARELATEX_LDAP_NAME_ATT: 'cn'
-    SHARELATEX_LDAP_LAST_NAME_ATT: 'sn'
-    SHARELATEX_LDAP_UPDATE_USER_DETAILS_ON_LOGIN: 'true'
+    OVERLEAF_LDAP_URL: 'ldap://ldap:389'
+    OVERLEAF_LDAP_SEARCH_BASE: 'ou=people,dc=planetexpress,dc=com'
+    OVERLEAF_LDAP_SEARCH_FILTER: '(uid={{username}})'
+    OVERLEAF_LDAP_BIND_DN: 'cn=admin,dc=planetexpress,dc=com'
+    OVERLEAF_LDAP_BIND_CREDENTIALS: 'GoodNewsEveryone'
+    OVERLEAF_LDAP_EMAIL_ATT: 'mail'
+    OVERLEAF_LDAP_NAME_ATT: 'cn'
+    OVERLEAF_LDAP_LAST_NAME_ATT: 'sn'
+    OVERLEAF_LDAP_UPDATE_USER_DETAILS_ON_LOGIN: 'true'
 ```
 
 
