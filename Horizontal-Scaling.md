@@ -3,6 +3,10 @@
 Starting with version 3.5.6 Server Pro supports horizontal scaling.
 This document lists the technical requirements and provides guidelines for running Server Pro in more than one node.
 
+**IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
+
+If you're using a `4.x` version (or earlier) please make sure the variables are prefix accordingly (e.g. `SHARELATEX_SITE_URL` instead of `OVERLEAF_SITE_URL`)
+
 Setting up horizontal scaling requires a significant effort.
 We advise considering horizontal scaling only when reaching a certain scale.
 As an example, a Server Pro installation for 1,000 total users has been set up successfully using a single server provisioned with two 4-core processors and 32GB of system memory.
@@ -220,11 +224,11 @@ listen server-pro-ha-https
 
 - **Mongodb**
 
-  Point `SHARELATEX_MONGO_URL` at the central mongodb instance.
+  Point `OVERLEAF_MONGO_URL` (`SHARELATEX_MONGO_URL` for versions `4.x` and earlier) at the central mongodb instance.
 
 - **Redis**
 
-  Point `SHARELATEX_REDIS_HOST` and `REDIS_HOST` at the central redis instance.
+  Point `OVERLEAF_REDIS_HOST` (`SHARELATEX_REDIS_HOST` for versions `4.x` and earlier) and `REDIS_HOST` at the central redis instance.
 
 - **S3 compatible storage** for project and history files
 
@@ -232,7 +236,7 @@ listen server-pro-ha-https
 
 - **Ephemeral files**
 
-  The default bind-mount of a local SSD to `/var/lib/sharelatex` will be
+  The default bind-mount of a local SSD to `/var/lib/overleaf` (`/var/lib/sharelatex` for versions `4.x` and earlier) will be
   sufficient.
   Be sure to point `SANDBOXED_COMPILES_HOST_DIR` at the mount point on the host.
 
@@ -240,7 +244,7 @@ listen server-pro-ha-https
 
 - **Proxy configuration**
 
-  - Set `SHARELATEX_BEHIND_PROXY=true` for accurate client IPs.
+  - Set `OVERLEAF_BEHIND_PROXY=true` (`SHARELATEX_BEHIND_PROXY` for versions `4.x` and earlier) for accurate client IPs.
   - Set `TRUSTED_PROXY_IPS` to the IP of the load balancer
     (Multiple CIDRs can be specified, separated with a comma).
 
@@ -277,7 +281,7 @@ listen server-pro-ha-https
 <summary>Sample docker-compose.yml configuration</summary>
 
 Note: The following configuration is showing a self-contained setup.
-      For the demo to work, you need to provide a valid SSL key/certificate and adjust the `SHARELATEX_SITE_URL`.
+      For the demo to work, you need to provide a valid SSL key/certificate and adjust the `OVERLEAF_SITE_URL` (`SHARELATEX_SITE_URL` for versions `4.x` and earlier).
       For an actual setup, you must replace the dummy secrets with actual secrets as noted inline.
       For an actual setup, you need to move the individual containers onto dedicates nodes and adjust the IP addresses to your local network setup.
 
@@ -383,11 +387,11 @@ services:
             - /var/run/docker.sock:/var/run/docker.sock
         environment: &server-pro-ha-environment
             # Actual horizontal scaling setup: provide your own domain/app name.
-            SHARELATEX_SITE_URL: 'https://overleaf.example.com'
-            SHARELATEX_APP_NAME: Server Pro Horizontal Scaling Demo
+            OVERLEAF_SITE_URL: 'https://overleaf.example.com'
+            OVERLEAF_APP_NAME: Server Pro Horizontal Scaling Demo
 
-            SHARELATEX_MONGO_URL: mongodb://198.18.0.3/sharelatex
-            SHARELATEX_REDIS_HOST: 198.18.0.4
+            OVERLEAF_MONGO_URL: mongodb://198.18.0.3/sharelatex
+            OVERLEAF_REDIS_HOST: 198.18.0.4
             REDIS_HOST: 198.18.0.4
 
             ENABLED_LINKED_FILE_TYPES: 'project_file,project_output_file'
@@ -399,23 +403,23 @@ services:
 
             # S3
             # Actual horizontal scaling setup: pick secure credentials.
-            SHARELATEX_FILESTORE_BACKEND: s3
-            SHARELATEX_FILESTORE_USER_FILES_BUCKET_NAME: overleaf-user-files
-            SHARELATEX_FILESTORE_TEMPLATE_FILES_BUCKET_NAME: overleaf-template-files
-            SHARELATEX_FILESTORE_S3_ACCESS_KEY_ID: SHARELATEX_FILESTORE_S3_ACCESS_KEY_ID
-            SHARELATEX_FILESTORE_S3_SECRET_ACCESS_KEY: SHARELATEX_FILESTORE_S3_SECRET_ACCESS_KEY
-            SHARELATEX_FILESTORE_S3_ENDPOINT: http://198.18.0.5:9000
-            SHARELATEX_FILESTORE_S3_PATH_STYLE: 'true'
-            SHARELATEX_FILESTORE_S3_REGION: ''
+            OVERLEAF_FILESTORE_BACKEND: s3
+            OVERLEAF_FILESTORE_USER_FILES_BUCKET_NAME: overleaf-user-files
+            OVERLEAF_FILESTORE_TEMPLATE_FILES_BUCKET_NAME: overleaf-template-files
+            OVERLEAF_FILESTORE_S3_ACCESS_KEY_ID: OVERLEAF_FILESTORE_S3_ACCESS_KEY_ID
+            OVERLEAF_FILESTORE_S3_SECRET_ACCESS_KEY: OVERLEAF_FILESTORE_S3_SECRET_ACCESS_KEY
+            OVERLEAF_FILESTORE_S3_ENDPOINT: http://198.18.0.5:9000
+            OVERLEAF_FILESTORE_S3_PATH_STYLE: 'true'
+            OVERLEAF_FILESTORE_S3_REGION: ''
 
-            SHARELATEX_HISTORY_BACKEND: "s3"
-            SHARELATEX_HISTORY_PROJECT_BLOBS_BUCKET: "overleaf-project-blobs"
-            SHARELATEX_HISTORY_CHUNKS_BUCKET: "overleaf-chunks"
-            SHARELATEX_HISTORY_S3_ACCESS_KEY_ID: "SHARELATEX_HISTORY_S3_ACCESS_KEY_ID"
-            SHARELATEX_HISTORY_S3_SECRET_ACCESS_KEY: "SHARELATEX_HISTORY_S3_SECRET_ACCESS_KEY"
-            SHARELATEX_HISTORY_S3_ENDPOINT: http://198.18.0.5:9000
-            SHARELATEX_HISTORY_S3_PATH_STYLE: 'true'
-            SHARELATEX_HISTORY_S3_REGION: ''
+            OVERLEAF_HISTORY_BACKEND: "s3"
+            OVERLEAF_HISTORY_PROJECT_BLOBS_BUCKET: "overleaf-project-blobs"
+            OVERLEAF_HISTORY_CHUNKS_BUCKET: "overleaf-chunks"
+            OVERLEAF_HISTORY_S3_ACCESS_KEY_ID: "OVERLEAF_HISTORY_S3_ACCESS_KEY_ID"
+            OVERLEAF_HISTORY_S3_SECRET_ACCESS_KEY: "OVERLEAF_HISTORY_S3_SECRET_ACCESS_KEY"
+            OVERLEAF_HISTORY_S3_ENDPOINT: http://198.18.0.5:9000
+            OVERLEAF_HISTORY_S3_PATH_STYLE: 'true'
+            OVERLEAF_HISTORY_S3_REGION: ''
             # /S3
 
             # git-bridge
@@ -433,7 +437,7 @@ services:
             V1_HISTORY_PASSWORD: V1_HISTORY_PASSWORD
             CRYPTO_RANDOM: CRYPTO_RANDOM
             OT_JWT_AUTH_KEY: OT_JWT_AUTH_KEY
-            SHARELATEX_BEHIND_PROXY: 'true'
+            OVERLEAF_BEHIND_PROXY: 'true'
             # Actual horizontal scaling setup: IPs of load balancers
             TRUSTED_PROXY_IPS: 198.18.0.1,198.18.0.2
             # /Horizontal scaling
@@ -526,14 +530,14 @@ services:
                 mc mb --ignore-existing s3/overleaf-user-files
                 mc mb --ignore-existing s3/overleaf-template-files
                 mc admin user add s3 \
-                  SHARELATEX_FILESTORE_S3_ACCESS_KEY_ID \
-                  SHARELATEX_FILESTORE_S3_SECRET_ACCESS_KEY
+                  OVERLEAF_FILESTORE_S3_ACCESS_KEY_ID \
+                  OVERLEAF_FILESTORE_S3_SECRET_ACCESS_KEY
 
                 mc mb --ignore-existing s3/overleaf-project-blobs
                 mc mb --ignore-existing s3/overleaf-chunks
                 mc admin user add s3 \
-                  SHARELATEX_HISTORY_S3_ACCESS_KEY_ID \
-                  SHARELATEX_HISTORY_S3_SECRET_ACCESS_KEY
+                  OVERLEAF_HISTORY_S3_ACCESS_KEY_ID \
+                  OVERLEAF_HISTORY_S3_SECRET_ACCESS_KEY
 
                 echo '
                   {
@@ -617,11 +621,11 @@ services:
                 # Reminder: Replace the bucket names accordingly.
                 mc admin policy create s3 overleaf-filestore policy-filestore.json
                 mc admin policy attach s3 overleaf-filestore \
-                  --user=SHARELATEX_FILESTORE_S3_ACCESS_KEY_ID || true
+                  --user=OVERLEAF_FILESTORE_S3_ACCESS_KEY_ID || true
 
                 mc admin policy create s3 overleaf-history policy-history.json
                 mc admin policy attach s3 overleaf-history \
-                  --user=SHARELATEX_HISTORY_S3_ACCESS_KEY_ID || true
+                  --user=OVERLEAF_HISTORY_S3_ACCESS_KEY_ID || true
 
     # Actual horizontal scaling setup: run this container on a separate host.
     mongo:
