@@ -15,7 +15,7 @@ server {
     listen 443 ssl;
     server_name    _; # Catch all, see http://nginx.org/en/docs/http/server_names.html
 
-    server_name sharelatextest.com;
+    server_name overleaftest.com;
     ssl_certificate /etc/nginx/ssl/nginx.crt;
     ssl_certificate_key /etc/nginx/ssl/nginx.key;
 
@@ -54,6 +54,8 @@ server {
 
 You should also set the following environment variables if you are running Overleaf behind a proxy with SSL:
 ```
-SHARELATEX_SECURE_COOKIE=true
-SHARELATEX_BEHIND_PROXY=true
+OVERLEAF_SECURE_COOKIE=true
+OVERLEAF_BEHIND_PROXY=true
 ``` 
+
+**Note**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`. If you're using a `4.x` version (or earlier) please use `SHARELATEX_SECURE_COOKIE` and `SHARELATEX_SECURE_COOKIE`.
