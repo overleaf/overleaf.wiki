@@ -1,24 +1,28 @@
+**IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
+
+If you're using a `4.x` version (or earlier) please make sure the variables are prefix accordingly (e.g. `SHARELATEX_NAV_TITLE` instead of `OVERLEAF_NAV_TITLE`)
+
 ## Header
 
 #### Site title
 
-The nav title can be set with `SHARELATEX_NAV_TITLE`, this is used in the top left corner of navigation if a logo is not set.
+The nav title can be set with `OVERLEAF_NAV_TITLE`, this is used in the top left corner of navigation if a logo is not set.
 
 ```bash
 # toolkit/variables.env
-SHARELATEX_NAV_TITLE=My ShareLaTeX Instance
+OVERLEAF_NAV_TITLE=My Overleaf Instance
 
 # `docker` command
---env SHARELATEX_NAV_TITLE='My ShareLaTeX Instance'
+--env OVERLEAF_NAV_TITLE='My Overleaf Instance'
 
 # `docker-compose.yml`
 environment:
-  SHARELATEX_NAV_TITLE:'My ShareLaTeX Instance'
+  OVERLEAF_NAV_TITLE:'My Overleaf Instance'
 ```
 
 #### Header Navigation links
 
-Extra navigation items can be added to the navigation header by setting the `SHARELATEX_HEADER_EXTRAS` option to a JSON array of objects. For example:
+Extra navigation items can be added to the navigation header by setting the `OVERLEAF_HEADER_EXTRAS` option to a JSON array of objects. For example:
 
     [
       {
@@ -44,27 +48,27 @@ Extra navigation items can be added to the navigation header by setting the `SHA
     ]
 
     # toolkit/variables.env
-    SHARELATEX_HEADER_NAV_LINKS=[{"text":"Somelink","url":"http://example.com/somelink","class":"subdued","only_when_logged_out":true},{"text":"Help","class":"subdued""dropdown":[{"text":"Documentation","url":"/learn"},{"text":"ContactAdmin","url":"http://example.com/contact"}]}]
+    OVERLEAF_HEADER_NAV_LINKS=[{"text":"Somelink","url":"http://example.com/somelink","class":"subdued","only_when_logged_out":true},{"text":"Help","class":"subdued""dropdown":[{"text":"Documentation","url":"/learn"},{"text":"ContactAdmin","url":"http://example.com/contact"}]}]
 
 
 #### Logo
-You can set a custom logo rather than using text with the variable `SHARELATEX_HEADER_IMAGE_URL` this points to an externally hosted image
+You can set a custom logo rather than using text with the variable `OVERLEAF_HEADER_IMAGE_URL` this points to an externally hosted image
 
 ```bash
 # toolkit/variables.env
-SHARELATEX_HEADER_IMAGE_URL=https://mysite.somewhere.com/img/logo.png
+OVERLEAF_HEADER_IMAGE_URL=https://mysite.somewhere.com/img/logo.png
 ```
 
 
 ## Footers
 
-It is possible to customise both the left and smaller right footer which is found on pages like `/project` using the environmental variables `SHARELATEX_LEFT_FOOTER` and the smaller `SHARELATEX_RIGHT_FOOTER`
+It is possible to customise both the left and smaller right footer which is found on pages like `/project` using the environmental variables `OVERLEAF_LEFT_FOOTER` and the smaller `OVERLEAF_RIGHT_FOOTER`
 
 Both expect an array of JSON which will be inserted.
 
 	[
 		{
-			"text": "Powered by <a href=\"https://www.sharelatex.com\">ShareLaTeX</a> © 2016"
+			"text": "Powered by <a href=\"https://www.overleaf.com\">Overleaf</a> © 2024"
 		},{
 			"text": "Another page I want to link to can be found <a href=\"here\">here</a>"
 		}
@@ -74,7 +78,7 @@ This data needs to be valid JSON to work, with quotes escaped when passed throug
 
 ```bash
 # toolkit/variables.env
-SHARELATEX_LEFT_FOOTER='[{"text": "Powered by <a href=\"https://www.sharelatex.com\">ShareLaTeX</a> © 2016"},{"text": "Another page I want to link to can be found <a href=\"here\">here</a>"} ]'
+OVERLEAF_LEFT_FOOTER='[{"text": "Powered by <a href=\"https://www.overleaf.com\">Overleaf</a> © 2024"},{"text": "Another page I want to link to can be found <a href=\"here\">here</a>"} ]'
 ```
 
 
