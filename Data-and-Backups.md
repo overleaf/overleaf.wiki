@@ -5,6 +5,7 @@ Overleaf Community Edition and Overleaf Server Pro store their data in 3 separat
 * Mongo Database: user and project data lives here.
 * Redis: used as high-performant cache for in-flight data, it mainly stores data from project edition and collaboration.
 * Filesystem: stores project files (such as images) and it's also used as a temporary disk cache during project compilations.
+  - Note: this might be `~/sharelatex_data` or `~/overleaf_data`, depending on when you're instance was setup.
 
 See [section "Folders in detail" for details](#Folders-in-detail) on the folder layout on disk.
 
@@ -21,7 +22,7 @@ In order to produce a consistent backup it is mandatory to stop users from produ
 We advise setting up a maintenance window during which users are unable to edit their projects.
 
 For Server Pro `3.4.0` and earlier:
-- The admin interface `https://sharelatex.example.com/admin` (`Close Editor` tab) provides buttons for closing the editor and disconnecting users. Closing the editor stops users from opening new editor sessions, but keeps existing sessions open. Disconnecting users is happening with a 10 seconds grace period before the page reloads.
+- The admin interface `https://overleaf.example.com/admin` (`Close Editor` tab) provides buttons for closing the editor and disconnecting users. Closing the editor stops users from opening new editor sessions, but keeps existing sessions open. Disconnecting users is happening with a 10 seconds grace period before the page reloads.
 - You will need to close the editor first, then disconnect all users.
 
 Starting with Server Pro `3.5.0` the shutdown down process automates the closing of the site and user disconnections.
@@ -37,7 +38,7 @@ Backups need to be on a separate server to the one Overleaf running on, ideally 
 mongodb comes with a tool called [mongodump](https://docs.mongodb.com/manual/reference/program/mongodump/) which will export the dataset in a safe backup format. 
 
 ## Filesystem data 
-The path where your files are stored is specified in your settings file. This might be: `/var/lib/sharelatex`, copying this directory recursively is needed. rsync is a good tool for the job. 
+The path where your files are stored is specified in your settings file. This might be: `/var/lib/overleaf` (`/var/lib/overleaf` for versions `4.x` and earlier), copying this directory recursively is needed. rsync is a good tool for the job. 
 
 ## Redis
 Redis stores user sessions and pending document updates before they are flushed to Mongodb. To backup redis you can copy the RDB file to a secure location.
@@ -58,6 +59,7 @@ old-server$ docker stop sharelatex
 old-server$ docker stop mongo redis
 
 # Create the tar-ball
+# Note that ~/sharelatex_data can also be ~/overleaf_data
 old-server$ tar --create --file backup-old-server.tar ~/sharelatex_data ~/mongo_data ~/redis_data
 
 # Copy the backup-old-server.tar file from the old-server to the new-server using any method that fits
@@ -68,6 +70,7 @@ new-server$ docker stop mongo redis
 
 # Move new data, you can delete it too
 new-server$ mkdir backup-new-server
+# Note that ~/sharelatex_data can also be ~/overleaf_data
 new-server$ mv ~/sharelatex_data ~/mongo_data ~/redis_data backup-new-server/
 
 # Populate data dirs again
@@ -112,7 +115,7 @@ new-server$ bin/up
    - mongodb datadir
 2. `~/redis_data` (b)
    - redis db datadir
-3. `~/sharelatex_data`
+3. `~/sharelatex_data` (or `~/overleaf_data`)
    1. bin
       1. synctex (d)
          - unused in latest release, previously a custom synctex binary was used
