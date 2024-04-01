@@ -6,7 +6,7 @@ If you’re using the [Overleaf Toolkit](https://github.com/overleaf/toolkit), t
 
 For users running a custom `docker-compose.yml`, add the following container configuration to your compose file:
 
-```
+```yml
 git-bridge:
     restart: always
     image: quay.io/sharelatex/git-bridge:4.0.0 # tag should match the `sharelatex` container tag
@@ -16,7 +16,7 @@ git-bridge:
     expose:
         - "8000"
     environment:
-        GIT_BRIDGE_API_BASE_URL: "http://sharelatex/api/v0"
+        GIT_BRIDGE_API_BASE_URL: "http://sharelatex:3000/api/v0/" # "http://sharelatex/api/v0/" for version 4.1.6 and earlier
         GIT_BRIDGE_OAUTH2_SERVER: "http://sharelatex"
         GIT_BRIDGE_POSTBACK_BASE_URL: "http://git-bridge:8000"
         GIT_BRIDGE_ROOT_DIR: "/data/git-bridge"
@@ -27,7 +27,7 @@ git-bridge:
 
 You’ll also need to add a link to the `git-bridge` container in the `sharelatex` container, and define new environment variables:   
 
-```
+```yml
 sharelatex:
     links:
         - git-bridge
