@@ -59,7 +59,7 @@ Filesystem changes are automatically handled by the Overleaf Toolkit. Otherwise,
 
 ## Bugfixes
 
-- Fixes an scenario in which the share project modal doesn't display the link-sharing links immediately after turning on the feature
+- Fixes a scenario in which the share project modal doesn't display the link-sharing links immediately after turning on the feature
 
 ## Other changes
 
