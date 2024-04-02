@@ -2,8 +2,8 @@
 
 Release date: 2024-04-02
 
-- Server Pro Image ID: `289d05a964ea`
-- Community Edition Image ID: `b064d93737c2`
+- Server Pro Image ID: `0d28770b4692`
+- Community Edition Image ID: `ee69bf0baddf`
 - Git Bridge Image ID: `455a8c0559a4`
 
 **Note**: An issue was discovered with version `5.0.0`, so it was never made public. This resulted in `5.0.1` being the first release in the `5.0` release line.
