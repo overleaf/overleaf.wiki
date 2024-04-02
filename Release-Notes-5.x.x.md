@@ -63,5 +63,6 @@ Filesystem changes are automatically handled by the Overleaf Toolkit. Otherwise,
 
 ## Other changes
 
+- All services are now using IPv4 in the container
 - Container image upgrade from Ubuntu 20.04 to 22.04 LTS
 - Security updates to the base image and installed packages, along with improvements and bugfixes.
