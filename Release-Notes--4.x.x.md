@@ -1,3 +1,22 @@
+# Server Pro 4.2.4
+
+Release date: 2024-04-17
+
+- Server Pro Image ID: `875dd6e64e96`
+- Community Edition Image ID: `ab1e82612ec9`
+- Git Bridge Image ID: `455a8c0559a4`
+
+## Security release
+
+**Server Pro 4.2.4 is a security release for the application runtime.**
+
+The Node.js runtime has been upgraded to `18.20.2`. Check the release notes ([`18.20.1`](https://nodejs.org/en/blog/release/v18.20.1), [`18.20.2`](https://nodejs.org/en/blog/release/v18.20.2)) for more information.
+
+## Other changes
+
+- All services are now using IPv4 in the container
+- Adds `bin/flush-history-queues` and `bin/force-history-resyncs` utility scripts.
+
 # Server Pro 4.2.3
 
 Release date: 2024-02-16
