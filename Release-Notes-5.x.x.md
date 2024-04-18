@@ -1,6 +1,6 @@
 # ~Server Pro 5.0.1~ Retracted
 
-> :warning: 2024-04-18: We have identified a critical bug in a database migration that causes data loss. Please defer upgrading to release 5.0 until further notice on the mailing list. Please hold on to any backups that were taken prior to upgrading to version 5.0.
+> :warning: 2024-04-18: We have identified a critical bug in a database migration that causes data loss. Please defer upgrading to release 5.0.1 until further notice on the mailing list. Please hold on to any backups that were taken prior to upgrading to version 5.0.1.
 
 Release date: 2024-04-02
 
