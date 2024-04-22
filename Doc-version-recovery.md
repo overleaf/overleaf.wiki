@@ -39,4 +39,4 @@ Steps of the recovery process:
    13. Horizontal scaling: Start the other workers again.
    14. Please keep the instance running that executed the recovery process. It will resync the history for all projects in the background with a concurrency of 1. This will result in slightly elevated base load. (You can restart the instance, but it will need to start over with the resyncs.)
 
-   15. Please let the support team know when you have completed the recovery process.
+   15. Server Pro customers: Please let the support team know when you have completed the recovery process.
