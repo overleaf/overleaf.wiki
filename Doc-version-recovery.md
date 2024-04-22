@@ -1,5 +1,8 @@
 If you never ran Server Pro version 5.0.1 or Community Edition version 5.0.1, or you started a brand new instance with 5.0.1, you do not need to run this recovery process.
 
+> [!NOTE]
+> **Update 1** (2024-04-22 13:40 BST): Added step `Stop new updates from getting into the system and flush all changes to MongoDB`.
+
 The duration of the recovery will depend on the number and size of projects in your instance and the storage backend used by the history store for chunks (as defined in `OVERLEAF_HISTORY_CHUNKS_BUCKET`).
 
 The recovery process will delay the application start inside the Server Pro container. The site will appear offline during that time. We only support running the recovery from a single instance of the Server Pro container, all other horizontal scaling workers need to be offline.
@@ -11,14 +14,49 @@ Based on our performance tests, the recovery process can process approximately 1
 Please read the following recovery steps in full before you start. Server Pro customers are more than welcome to reach out to support@overleaf.com with any questions.
 
 Steps of the recovery process:
-   1. Pull the `5.0.2` release images.
+   1. Pull the `5.0.3` release images.
    2. Identify a few projects by id that are missing history; ideally you have permission to make a change to one of them.
    3. Schedule a maintenance window for the downtime.
    4. Stop all but one worker when using a horizontal scaling setup.
-   5. Close the editor and disconnect all users manually via the admin panel on `https://my-server-pro.example.com/admin#open-close-editor` in the "Open/Close Editor" tab.
-   6. Wait a minute for pending updates to propagate through the system.
+   5. Stop new updates from getting into the system and flush all changes to MongoDB:
+       1. Close the editor and disconnect all users manually via the admin panel on `https://my-server-pro.example.com/admin#open-close-editor` in the "Open/Close Editor" tab.
+       2. Stop the Websocket/real-time service.
+          ```
+          $ docker exec sharelatex sv stop real-time-overleaf
+          ```
+       3. Wait for the real-time service to exit, as indicated by `down:`.
+          ```
+          $ docker exec sharelatex sv status real-time-overleaf
+          run: real-time-sharelatex: (pid 394) 50s, want down, got TERM
+          # wait a little longer...
+
+          $ docker exec sharelatex sv status real-time-overleaf
+          down: real-time-sharelatex: 7s, normally up
+          ```
+       4. Stop the git-bridge container.
+          ```
+          $ docker stop git-bridge
+          ```
+       5. Issue a manual flush for document updates and wait for it to finish with success.
+
+          You can repeat the command on error. In case an error persist, please stop the migration (restore the services via `docker restart git-bridge sharelatex`) and reach out to support.
+          ```
+          $ docker exec sharelatex /etc/my_init.pre_shutdown.d/01_flush_document_updater
+          ```
+       6. Ensure that all changes have been flushed out of redis.
+          ```
+          docker exec redis redis-cli --scan --pattern 'DocVersion:*'
+          echo $?
+          0
+          ```
+       7. Try to flush any pending history changes.
+
+          This will need to be a best effort flush as some projects have broken histories due to the bad database migration. Any failures will be addressed with a re-sync of the history at the end of the recovery process.
+          ```
+          $ docker exec sharelatex /etc/my_init.pre_shutdown.d/02_flush_project_history
+          ```
    7. Consider taking a consistent backup of the instance.
-   8. Upgrade to version `5.0.2`.
+   8. Upgrade to version `5.0.3`.
    9. The recovery process runs on container start automatically.
    10. You can follow the progress of the script by tailing the log file `/var/lib/overleaf/data/history/doc-version-recovery.log`. It will print the total number of projects at the start and a summary after every 1000 projects processed.
        ```
