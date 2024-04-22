@@ -1,31 +1,6 @@
-# Server Pro 5.0.2
-
-Release date: 2024-04-22
-
-- Server Pro Image ID: `06eed5680340`
-- Community Edition Image ID: `9f018f899ba5`
-- Git Bridge Image ID: `455a8c0559a4`
-
-## Security release
-
-**Server Pro 5.0.2 is a security release for the application runtime.**
-
-The Node.js runtime has been upgraded to `18.20.2`. Check their release notes ([`18.20.1`](https://nodejs.org/en/blog/release/v18.20.1), [`18.20.2`](https://nodejs.org/en/blog/release/v18.20.2)) for more information.
-
-## Bugfixes
-
-- Fixes database migration that resulted in the loss of doc versions. These are used by the history system and their loss resulted in the history system skipping over updates effectively resulting in no further changes to the history view and git-integration. This release fixes the database migration and also sports a recovery process for instances that ran release 5.0.1. If you ran version 5.0.1, please take a look at the [dedicated page on the recovery process](https://github.com/overleaf/overleaf/wiki/Doc-version-recovery).
-- Fixes `references` and `templates` services on Docker 26 + ipv6.
-
-## Other changes
-
-- Adds `bin/flush-history-queues` and `bin/force-history-resyncs` utility scripts.
-
 # ~Server Pro 5.0.1~ Retracted
 
 > :warning: 2024-04-18: We have identified a critical bug in a database migration that causes data loss. Please defer upgrading to release 5.0.1 until further notice on the mailing list. ~Please hold on to any backups that were taken prior to upgrading to version 5.0.1.~
-
-> :warning: 2024-04-22: Server Pro 5.0.2 has been released with a fix and recovery process that does not need access to a backup. See details above.
 
 Release date: 2024-04-02
 
