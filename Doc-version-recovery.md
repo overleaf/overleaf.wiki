@@ -3,7 +3,7 @@ If you never ran Server Pro version 5.0.1 or Community Edition version 5.0.1, or
 > [!NOTE]
 > **Update 1** (2024-04-22 13:40 BST): Added step `Stop new updates from getting into the system and flush all changes to MongoDB`.
 >
-> **Update 2** (2024-04-23 09:30 BST): Account for broken document-updater flushes and skip flushes when 5.0.2 was started.
+> **Update 2** (2024-04-23 11:45 BST): Account for broken flushes in 5.0.1 and skip flushes when 5.0.2 was started.
 
 The duration of the recovery will depend on the number and size of projects in your instance and the storage backend used by the history store for chunks (as defined in `OVERLEAF_HISTORY_CHUNKS_BUCKET`).
 
@@ -61,7 +61,7 @@ Steps of the recovery process:
 
           This will need to be a best effort flush as some projects have broken histories due to the bad database migration. Any failures will be addressed with a re-sync of the history at the end of the recovery process.
           ```
-          $ docker exec sharelatex /etc/my_init.pre_shutdown.d/02_flush_project_history
+          $ docker exec sharelatex bash -c 'source /etc/container_environment.sh && source /etc/overleaf/env.sh && cd /overleaf/services/project-history && LOG_LEVEL=info node scripts/flush_all.js' 
           ```
    7. Consider taking a consistent backup of the instance.
    8. Upgrade to version `5.0.3`.
