@@ -2,6 +2,8 @@ If you never ran Server Pro version 5.0.1 or Community Edition version 5.0.1, or
 
 > [!NOTE]
 > **Update 1** (2024-04-22 13:40 BST): Added step `Stop new updates from getting into the system and flush all changes to MongoDB`.
+>
+> **Update 2** (2024-04-23 09:30 BST): Account for broken document-updater flushes and skip flushes when 5.0.2 was started.
 
 The duration of the recovery will depend on the number and size of projects in your instance and the storage backend used by the history store for chunks (as defined in `OVERLEAF_HISTORY_CHUNKS_BUCKET`).
 
@@ -33,20 +35,26 @@ Steps of the recovery process:
           $ docker exec sharelatex sv status real-time-overleaf
           down: real-time-sharelatex: 7s, normally up
           ```
-       4. Stop the git-bridge container.
+       4. Stop the git-bridge container if enabled.
           ```
           $ docker stop git-bridge
           ```
-       5. Issue a manual flush for document updates and wait for it to finish with success.
+       5. If you never ran 5.0.2: Issue a manual flush for document updates and wait for it to finish with success.
 
-          You can repeat the command on error. In case an error persist, please stop the migration (restore the services via `docker restart git-bridge sharelatex`) and reach out to support.
+          You can repeat the command on error. In case you see a non-zero `failureCount` in successive runs, please stop the migration (restore the services via `docker restart git-bridge sharelatex`) and reach out to support.
           ```
-          $ docker exec sharelatex /etc/my_init.pre_shutdown.d/01_flush_document_updater
+          $ docker exec sharelatex bash -c 'source /etc/container_environment.sh && source /etc/overleaf/env.sh && cd services/document-updater && LOG_LEVEL=info node scripts/flush_all.js'
+          ...
+          {"name":"default","hostname":"...","pid":324,"level":30,"successCount":...,"failureCount":0,"msg":"finished flushing all projects","time":"...","v":0}
+          Done flushing all projects
           ```
-       6. Ensure that all changes have been flushed out of redis.
+       6. If you never ran 5.0.2: Ensure that all changes have been flushed out of redis.
+
+          If you get any output from `redis-cli`, please stop the migration (restore the services via `docker restart git-bridge sharelatex`) and reach out to support.
           ```
-          docker exec redis redis-cli --scan --pattern 'DocVersion:*'
-          echo $?
+          $ docker exec redis redis-cli --scan --pattern 'DocVersion:*'
+          # no output from redis-cli indicates success, check exit code of redis-cli next, it should be zero
+          $ echo $?
           0
           ```
        7. Try to flush any pending history changes.
