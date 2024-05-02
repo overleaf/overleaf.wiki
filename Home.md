@@ -27,5 +27,7 @@ Sign up to the [mailing list](https://mailchi.mp/overleaf.com/community-edition-
 
 ### Overleaf Server Pro
 
-Overleaf offers a premium onsite version with extra security and admin features. [Click here to find out more!](https://www.overleaf.com/for/enterprises). This is a drop-in replacement for the community version.
+Does your business or research organization need enhanced security, central administration, collaboration features, and Git integration? Overleaf offers Server Pro, an enterprise solution for teams of 10 or more. [Talk to us](https://www.overleaf.com/for/enterprises). 
+
+Overleaf Server Pro is a drop-in replacement for the community version. 
 
