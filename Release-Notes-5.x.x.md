@@ -1,3 +1,17 @@
+# Server Pro 5.0.4
+
+Release date: 2024-05-24
+
+- Server Pro Image ID: `b0db0405a7ce`
+- Community Edition Image ID: `abcec6efbbf7`
+- Git Bridge Image ID: `455a8c0559a4`
+
+This release provides security updates, bug fixes, and performance enhancements, including:
+
+- Stricter controls to prevent arbitrary JavaScript execution in the browser.
+- Updated libraries to enhance security and performance.
+
+
 # Server Pro 5.0.3
 
 Release date: 2024-04-24
