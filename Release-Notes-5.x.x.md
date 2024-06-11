@@ -1,3 +1,13 @@
+# Server Pro 5.0.5
+
+Release date: 2024-06-11
+
+- Server Pro Image ID: `60da5806f83e`
+- Community Edition Image ID: `46bb44d4215d`
+- Git Bridge Image ID: `455a8c0559a4`
+
+This is a security release. We added stricter controls to prevent arbitrary CSS loading in the project editor.
+
 # Server Pro 5.0.4
 
 Release date: 2024-05-24
