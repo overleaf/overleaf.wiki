@@ -1,3 +1,17 @@
+# Server Pro 4.2.5
+
+Release date: 2024-06-11
+
+- Server Pro Image ID: `cbe8a3d11874`
+- Community Edition Image ID: `8ac3da599b94`
+- Git Bridge Image ID: `59a17a340612`
+
+This release provides security updates, bug fixes, and performance enhancements, including:
+
+- Stricter controls to prevent arbitrary JavaScript execution in the project editor.
+- Stricter controls to prevent arbitrary CSS loading in the project editor.
+- Updated libraries to enhance security and performance.
+
 # Server Pro 4.2.4
 
 Release date: 2024-04-17
