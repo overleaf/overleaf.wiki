@@ -4,8 +4,9 @@ Overleaf Community Edition and Overleaf Server Pro store their data in 3 separat
 
 * Mongo Database: user and project data lives here.
 * Redis: used as high-performant cache for in-flight data, it mainly stores data from project edition and collaboration.
-* Filesystem: stores project files (such as images) and it's also used as a temporary disk cache during project compilations.
-  - Note: this might be `~/sharelatex_data` or `~/overleaf_data`, depending on when you're instance was setup.
+* Filesystem: stores project files (such as images), stores full project history data and it's also used as a temporary disk cache during project compilations.
+  - Note: This might be `~/sharelatex_data` or `~/overleaf_data`, depending on when you're instance was setup.
+  - Note: For project files and full project history data we also support [S3 compatible storage backends](https://github.com/overleaf/overleaf/wiki/S3). 
 
 See [section "Folders in detail" for details](#Folders-in-detail) on the folder layout on disk.
 
