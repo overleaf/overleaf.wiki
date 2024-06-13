@@ -1,8 +1,8 @@
 The `3.5.x` release of Overleaf Community Edition includes the [Full Project History feature](https://www.overleaf.com/learn/latex/Using_the_History_feature) that is already available in our SaaS offering, [overleaf.com](http://overleaf.com/)
 
-After upgrading your instance to Overleaf CE `3.5.11`, all new projects will be using Full Project History by default. Existing projects will continue using the legacy History system, until they’re migrated.
+After upgrading your instance to Overleaf CE `3.5.13`, all new projects will be using Full Project History by default. Existing projects will continue using the legacy History system, until they’re migrated.
 
-**Note:** If you upgrade to `3.5.11` and decide to downgrade to an earlier version, then you should restore from a full system backup. The history of projects created in `3.5.11` is not compatible with earlier versions of Overleaf CE. 
+**Note:** If you upgrade to `3.5.13` and decide to downgrade to an earlier version, then you should restore from a full system backup. The history of projects created in `3.5.13` is not compatible with earlier versions of Overleaf CE. 
 
 The new Full Project History brings several improvements for users:
 - It tracks changes in binary files, which is unsupported in the legacy system.
@@ -14,8 +14,8 @@ Check [Full Project History documentation](https://www.overleaf.com/learn/latex/
 ## Migrating existing projects
 
 1. **Create a full [backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) of your instance with a consistent snapshot of the mongo, redis and sharelatex directories.**
-2. Update the version of `sharelatex/sharelatex` image to `3.5.11` 
-    - [toolkit](https://github.com/overleaf/toolkit) users: Use the `$ bin/upgrade` script for upgrading the toolkit to the latest version and edit `config/version` to `3.5.11`.
+2. Update the version of `sharelatex/sharelatex` image to `3.5.13` 
+    - [toolkit](https://github.com/overleaf/toolkit) users: Use the `$ bin/upgrade` script for upgrading the toolkit to the latest version and edit `config/version` to `3.5.13`.
 3. Start the instance.
     - Ideally, you’d want to prevent users from accessing your instance while the migration takes place, to avoid data loss in case you need to restore your backup. See [Offline migration](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration/#offline-migration) for more information on how to do this.
 4. Wait until all the Overleaf CE services are up and running (see command below)
@@ -107,9 +107,9 @@ bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; node
 The script can be run after all the projects have been migrated. It can also be used to free some space while performing an online migration.
 
 > Note: In Server Pro before version 3.5.11, the script deletes the content of `docHistory` and `docHistoryIndex` collections. Mongo does not release disk space after you delete documents, instead, it will reuse that space for future documents in the same collection. Nothing will write to these collections again after the history migration, so the disk space will remain unused.
-> If you want to make the disk space available again you can upgrade to Server Pro 3.5.11 (when still using the 3.x release) or Server Pro 4.0.6 (when using the 4.x release) and re-run the cleanup script.
+> If you want to make the disk space available again you can upgrade to Server Pro 3.5.13 (when still using the 3.x release) or Server Pro 4.2.5 (when using the 4.x release) and re-run the cleanup script.
 
-> Note: The cleanup script as included in Server Pro `3.5.11`, `4.0.6` and `4.1.0` is dropping the collections as the final step.
+> Note: The cleanup script as included in Server Pro the latest patch releases of `3.5.x` and latest `4.x.x` are dropping the collections as the final step.
 
 > Note: It is safe to re-run the cleanup script.
 
