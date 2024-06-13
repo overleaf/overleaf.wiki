@@ -339,7 +339,7 @@ mongo:
     command: "--replSet overleaf"
 ```
 
-Restart the mongo container then start a mongo shell with `docker-compose exec -it mongo mongo`. In that shell, run the following command to initiate the replica set:
+Restart the mongo container then start a mongo shell with `docker-compose exec mongo mongo`. In that shell, run the following command to initiate the replica set:
 
 ```
 rs.initiate({ _id: "overleaf", members: [ { _id: 0, host: "mongo:27017" } ] })
