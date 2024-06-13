@@ -74,7 +74,7 @@ The full output will look something like this:
 ```
 If you see the line `Fatal: Can't initialize Background Jobs`, this may be related to the version of Docker currently in use. Updating to a version >=20.10.10 should resolve this issue.
 
-For more information, see the upstream issue here: https://github.com/redis/redis/issues/12362
+For more information, see the Redis upstream issue here: https://github.com/redis/redis/issues/12362
 
 ## Incorrect orientation of template gallery preview/thumbnail images
 
