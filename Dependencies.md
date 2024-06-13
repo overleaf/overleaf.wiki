@@ -1,10 +1,10 @@
 Overleaf currently supports the following versions of dependencies:
 
-- **Docker 20.10, 23.0, 24.0**
-- **MongoDB 4.4**
+- **Docker 23.0, 24.0, 25.0, 26**
+- **MongoDB 5.0**
 - **Redis 6**
 
-`docker-compose` is generally installed with Docker.
+`docker-compose` is generally installed with Docker via the `docker-compose-plugin` package.
 
 MongoDB and Redis are automatically pulled by `docker-compose` when running Overleaf CE or Server Pro, unless configured to use a different installation.
 
@@ -13,10 +13,10 @@ Once docker is installed correctly, you should be able to run these commands wit
 ```
 docker --version
 
-# v1
-docker-compose --version
-# v2
+# docker compose plugin (v2)
 docker compose version
+# legacy docker-compose (v1)
+docker-compose --version
 
 docker ps
 ```
