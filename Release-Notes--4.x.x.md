@@ -307,6 +307,8 @@ MongoDB now needs to run as a Replica Set. If you use an external Mongo database
 
 We’ve also updated the version of Redis to `6.2`. This change requires no action other than updating the image version. If you’re using the Overleaf Toolkit, add the environment variable `REDIS_IMAGE=redis:6.2` to config/overleaf.rc (or update the version, if it was already defined). If you’re using a custom `docker-compose.yml`, change the `redis` container image to `redis:6.2`.
 
+**Note:** If upgrading to Redis 6.2 results in a restart loop, see our [troubleshooting guide](https://github.com/overleaf/overleaf/wiki/Troubleshooting#upgrading-to-redis-62-results-in-a-restart-loop) for more information.
+
 ### New Features (Server Pro only)
 
 - [Overleaf Git integration](https://www.overleaf.com/learn/how-to/Using_Git_and_GitHub#The_Overleaf_Git-Bridge) – See the documentation for [instructions](https://github.com/overleaf/overleaf/wiki/Git-Integration) to set up the git-bridge in your Server Pro install. 
