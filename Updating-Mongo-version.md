@@ -47,9 +47,10 @@ Our recommendation is to always upgrade Overleaf CE/SP **to the latest version a
 | >=2.5.0         | 4.0           | 
 | >=3.1.0         | 4.2           | 
 | >=3.2.0         | 4.4           | 
-| >4.2.0 (*)      | 5.0           |
+| >4.2.0          | 5.0           |
+| >5.1.0 (*)      | 6.0           |
 
-_* Mongo 4.4 will hit End-of-life in February 2024, users running 4.2.x can safely update to Mongo 5.0 in preparation for the next CE/Server Pro release._
+_* Mongo 5.0 will hit End-of-life in October 2024. users running 5.0.x can safely update to Mongo 5.0 in preparation for the next CE/Server Pro release._
 
 ### Upgrading Mongo
 
@@ -63,11 +64,12 @@ Mongo requires **step-by-step upgrades**. That means you can't go straight from,
 - [From `4.0` to `4.2`](https://docs.mongodb.com/manual/release-notes/4.2-upgrade-standalone)
 - [From `4.2` to `4.4`](https://docs.mongodb.com/manual/release-notes/4.4-upgrade-standalone)
 - [From `4.4` to `5.0`](https://www.mongodb.com/docs/manual/release-notes/5.0-upgrade-replica-set/)
+- [From `5.0` to `6.0`](https://www.mongodb.com/docs/manual/release-notes/6.0-upgrade-replica-set/)
 
-Note that the instructions for `5.0` point to a replica set install, instead of standalone. Mongo needs to be run as a replica set since [Server Pro 4.0.1](https://github.com/overleaf/overleaf/wiki/Release-Notes--4.x.x#server-pro-401).
+Note that instructions from `5.0` onwards point to a replica set install, instead of standalone. Mongo needs to be run as a replica set since [Server Pro 4.0.1](https://github.com/overleaf/overleaf/wiki/Release-Notes--4.x.x#server-pro-401).
 
 **Docker users**
-- Update the version of the `mongo` image (docker-compose setup: edit `services -> mongo -> image`; Toolkit setup: update `MONGO_IMAGE`, e.g. `MONGO_IMAGE=mongo:5.0`)
+- Update the version of the `mongo` image (docker-compose setup: edit `services -> mongo -> image`; Toolkit setup: update `MONGO_IMAGE`, e.g. `MONGO_IMAGE=mongo:6.0`)
 
 In most cases the update just requires setting up a compatibility setting before actually updating the version. Let's see an example.
 
