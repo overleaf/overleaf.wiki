@@ -1,3 +1,13 @@
+# Server Pro 5.0.6
+
+Release date: 2024-06-20
+
+- Server Pro Image ID: `c9de60b06959`
+- Community Edition Image ID: `46bb44d4215d`
+- Git Bridge Image ID: `455a8c0559a4`
+
+This is a security release. We added stricter controls for creating projects from ZIP URLs.
+
 # Server Pro 5.0.5
 
 Release date: 2024-06-11
