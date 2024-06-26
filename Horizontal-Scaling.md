@@ -263,7 +263,7 @@ listen server-pro-ha-https
   Server Pro container config:
 
   - Set `GIT_BRIDGE_ENABLED` to `'true'`
-  - Set `GIT_BRIDGE_HOST` to `<git-bridge container name>` e.g. `git-bridge`
+  - Set `GIT_BRIDGE_HOST` to `<git-bridge container ip>` e.g. `198.18.0.6`
   - Set `GIT_BRIDGE_PORT` to `8000`
   - Set `V1_HISTORY_URL` to `http://<server-pro sibling container name>:3100/api`.
 
@@ -274,7 +274,7 @@ listen server-pro-ha-https
 
   - Set `GIT_BRIDGE_API_BASE_URL` to `http://<server-pro sibling container name>/api/v0`, e.g. `http://server-pro-ha-1/api/v0`
   - Set `GIT_BRIDGE_OAUTH2_SERVER` to `http://<server-pro sibling container name>`, e.g. `http://server-pro-ha-1`
-  - Set `GIT_BRIDGE_POSTBACK_BASE_URL` to `http://<git-bridge container name>:8000`, e.g. `http://git-bridge:8000`
+  - Set `GIT_BRIDGE_POSTBACK_BASE_URL` to `http://<git-bridge container ip>:8000`, e.g. `http://198.18.0.6:8000`
   - Set `GIT_BRIDGE_ROOT_DIR` to the bind-mounted git-bridge data disk, e.g. `/data/git-bridge`
 
 <details>
@@ -424,7 +424,7 @@ services:
 
             # git-bridge
             GIT_BRIDGE_ENABLED: 'true'
-            GIT_BRIDGE_HOST: git-bridge
+            GIT_BRIDGE_HOST: 198.18.0.6
             GIT_BRIDGE_PORT: 8000
             # Only needed on the sibling instance of git-bridge
             V1_HISTORY_URL: "http://server-pro-ha-1:3100/api"
