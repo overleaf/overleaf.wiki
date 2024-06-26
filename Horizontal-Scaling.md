@@ -351,10 +351,14 @@ services:
         environment:
             GIT_BRIDGE_API_BASE_URL: "http://server-pro-ha-1/api/v0"
             GIT_BRIDGE_OAUTH2_SERVER: "http://server-pro-ha-1"
-            GIT_BRIDGE_POSTBACK_BASE_URL: "http://git-bridge:8000"
+            GIT_BRIDGE_POSTBACK_BASE_URL: "http://198.18.0.6:8000"
             GIT_BRIDGE_ROOT_DIR: "/data/git-bridge"
         user: root
         command: ["/server-pro-start.sh"]
+
+        # Actual horizontal scaling setup: run on host 198.18.0.6 and expose port
+        # ports:
+        #     - "8000:8000"
         networks:
             default:
                 ipv4_address: 198.18.0.6
