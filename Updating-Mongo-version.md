@@ -115,6 +115,6 @@ bye
 ```
 
 
-We'll then stop the Overleaf CE/SP and Mongo instances (`docker-compose down`; Toolkit: `bin/stop`), update [`docker-compose.yml`](https://github.com/overleaf/overleaf/blob/master/docker-compose.yml) to use `image: mongo:3.6` (Toolkit: set `MONGO_IMAGE=3.6` in `config/overleaf.rc`), and then restart mongo (`docker-compose up mongo`; Toolkit: `bin/up mongo`) to verify the update went smoothly.
+We'll then stop the Overleaf CE/SP and Mongo instances (`docker-compose down`; Toolkit: `bin/stop`), update [`docker-compose.yml`](https://github.com/overleaf/overleaf/blob/master/docker-compose.yml) to use `image: mongo:3.6` (Toolkit: set `MONGO_IMAGE=mongo:3.6` in `config/overleaf.rc`), and then restart mongo (`docker-compose up mongo`; Toolkit: `bin/up mongo`) to verify the update went smoothly.
 
 Finally, we'll update Overleaf CE/SP image version to our target version and restart all the services (`docker-compose up`; Toolkit: `bin/up -d`).
