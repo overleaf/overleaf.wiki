@@ -1,3 +1,15 @@
+# Server Pro 5.0.7
+
+Release date: 2024-07-12
+
+- Server Pro Image ID: `a8c301474a4d`
+- Community Edition Image ID: `6f3e55a67fd5`
+- Git Bridge Image ID: `455a8c0559a4 `
+
+This is a security release. We added stricter controls for accessing project invite details and locked down access to files via the LaTeX compilation service.
+
+We strongly recommend turning on the [Sandboxed compiles feature](https://github.com/overleaf/overleaf/wiki/Server-Pro:-Sandboxed-Compiles) in Server Pro.
+
 # Server Pro 5.0.6
 
 Release date: 2024-06-20
