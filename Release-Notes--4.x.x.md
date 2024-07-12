@@ -7,6 +7,7 @@ Release date: 2024-07-12
 - Git Bridge Image ID: `59a17a340612`
 
 This is a security release. We added stricter controls for accessing project invite details and locked down access to files via the LaTeX compilation service.
+
 We strongly recommend turning on the [Sandboxed Compiles feature](https://github.com/overleaf/overleaf/wiki/Server-Pro:-Sandboxed-Compiles) in Server Pro.
 
 # Server Pro 4.2.6
