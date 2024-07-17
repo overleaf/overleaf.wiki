@@ -57,6 +57,7 @@ The environment variable `EXTERNAL_AUTH=saml` is required to enable the SAML aut
 - `OVERLEAF_SAML_CERT`
     * (required since `2.7.0`) Identity Provider's public signing certificate, used to validate incoming SAML messages, in single-line format.
         - Example: `MIICizCCAfQCCQCY8tKaMc0BMjANBgkqh...W==`
+        - An array of certificates can be provided to support certificate rotation. 
         - See [more information about passing keys and certificates](#passing-keys-and-certificates).
         - See [full documentation](https://github.com/node-saml/passport-saml/blob/master/README.md#security-and-signatures) for more information.
 
