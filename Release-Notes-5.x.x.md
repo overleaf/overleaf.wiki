@@ -1,3 +1,62 @@
+# Server Pro  5.1.0
+
+Release date: 2024-07-17
+
+- Server Pro Image ID: `7216db608356`
+- Community Edition Image ID: `41a77f59f69e`
+- Git Bridge Image ID: `4cd4bea6fb01`
+
+### MongoDB upgrade to v5
+
+MongoDB 5 is reaching end of life on [October 2024](https://www.mongodb.com/legal/support-policy/lifecycles). All customers should upgrade to MongoDB 6.0. [Follow the link to the official documentation for instructions](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version).
+
+Toolkit users now need to define split the mongo image between `MONGO_IMAGE` (with just the image name) and `MONGO_VERSION` in their `config/overleaf.rc`.
+
+Example:
+
+```
+# when using a custom image, MONGO_VERSION is required
+MONGO_IMAGE=my.docker.hub/mongo
+MONGO_VERSION=6.0-custom
+```
+
+Please ensure you have a [database backup](https://github.com/overleaf/overleaf/wiki/Data-and-Backups) before upgrading.
+
+### Redis AOF Persistence enabled by default
+
+AOF (Append Only File) persistence is now the recommended configuration for Redis persistence.
+
+Toolkit users have AOF persistence enabled by default for new installs. Existing users are recommended to follow the instructions on the official documentation to switch to AOF:
+
+https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/#how-i-can-switch-to-aof-if-im-currently-using-dumprdb-snapshots
+
+### Deprecation for docker-compose v1
+
+`docker-compose` v1 has reached its End Of Life in July 2023 (https://docs.docker.com/compose/migrate/). Support for `docker-compose` v1 in the Overleaf Toolkit will be dropped with the release of Server Pro 5.2. We recommend upgrading to Docker Compose v2 before then.
+
+### New Features
+
+- SAML: multiple certificates are now supported. You can now set a list of comma-separated certificates in `OVERLEAF_SAML_SIGNING_CERT` and `OVERLEAF_SAML_CERT`
+- CSP (Content Security Policy) is now enabled by default. 
+
+### Bugfixes
+
+- Fixes a bug where projects created before enabling the templates feature couldn't be published as templates.
+- Fixed spacing in project list footer.
+- Fixed post-login redirection when login after clicking the "Log in" button in the header. 
+
+### Other changes
+
+- Removed support for running LaTeX compiles with Docker-In-Docker in Server Pro. Sandboxed compiles using "sibling" containers is not affected by this.
+- TeXLive images, as used for Sandboxed compiles, need to be pulled outside of Server Pro now. The Overleaf Toolkit is pulling all configured images as part of `bin/up`. All customers have been granted read access to quay.io/sharelatex/texlive-full.
+- Stricter and faster graceful shutdown procedure for the Server Pro container
+- The environment variable `SYNCTEX_BIN_HOST_PATH` is no longer used by the application
+- We are sunsetting window properties like `window.project_id`. If you need access to any of these, please reach out to [support@overleaf.com](mailto:support@overleaf.com) to discuss options.
+- Significant reduction in Docker image size for Server Pro and CE
+- Security updates to the base image and installed dependencies.
+- Minor improvements and bugfixes. 
+
+
 # Server Pro 5.0.7
 
 Release date: 2024-07-12
