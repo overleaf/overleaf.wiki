@@ -6,7 +6,7 @@ Release date: 2024-07-17
 - Community Edition Image ID: `41a77f59f69e`
 - Git Bridge Image ID: `4cd4bea6fb01`
 
-### MongoDB upgrade to v5
+### MongoDB upgrade to v6
 
 MongoDB 5 is reaching end of life on [October 2024](https://www.mongodb.com/legal/support-policy/lifecycles). All customers should upgrade to MongoDB 6.0. [Follow the link to the official documentation for instructions](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version).
 
