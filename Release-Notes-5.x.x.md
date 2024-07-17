@@ -10,7 +10,7 @@ Release date: 2024-07-17
 
 MongoDB 5 is reaching end of life on [October 2024](https://www.mongodb.com/legal/support-policy/lifecycles). All customers should upgrade to MongoDB 6.0. [Follow the link to the official documentation for instructions](https://github.com/overleaf/overleaf/wiki/Updating-Mongo-version).
 
-Toolkit users now need to define split the mongo image between `MONGO_IMAGE` (with just the image name) and `MONGO_VERSION` in their `config/overleaf.rc`.
+Toolkit users now need to split the mongo image between `MONGO_IMAGE` (with just the image name) and `MONGO_VERSION` in their `config/overleaf.rc`.
 
 Example:
 
