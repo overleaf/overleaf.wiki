@@ -42,7 +42,15 @@ mongodb comes with a tool called [mongodump](https://docs.mongodb.com/manual/ref
 The path where your files are stored is specified in your settings file. This might be: `/var/lib/overleaf` (`/var/lib/overleaf` for versions `4.x` and earlier), copying this directory recursively is needed. rsync is a good tool for the job. 
 
 ## Redis
-Redis stores user sessions and pending document updates before they are flushed to Mongodb. To backup redis you can copy the RDB file to a secure location.
+Redis stores user sessions and pending document updates before they are flushed to Mongodb. 
+
+AOF (Append Only File) persistence is the recommended configuration for Redis persistence.
+
+[Toolkit](https://github.com/overleaf/toolkit) users have AOF persistence enabled by default for new installs. Existing users are recommended to follow the instructions on the official documentation to switch to AOF:
+
+https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/#how-i-can-switch-to-aof-if-im-currently-using-dumprdb-snapshots
+
+If you decide to continue using RDB snapshots along with AOF persistence you can copy the RDB file to a secure location as a backup.
 
 
 # Migrating data between servers
