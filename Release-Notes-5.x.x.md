@@ -24,11 +24,14 @@ Please ensure you have a [database backup](https://github.com/overleaf/overleaf/
 
 ### Redis AOF Persistence enabled by default
 
-AOF (Append Only File) persistence is now the recommended configuration for Redis persistence.
+AOF (Append Only File) persistence is now the recommended configuration for Redis persistence. 
+
+[Redis documentation in the Overleaf wiki](https://github.com/overleaf/overleaf/wiki/Data-and-Backups/#redis).
 
 Toolkit users have AOF persistence enabled by default for new installs. Existing users are recommended to follow the instructions on the official documentation to switch to AOF:
 
 https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/#how-i-can-switch-to-aof-if-im-currently-using-dumprdb-snapshots
+
 
 ### Deprecation for docker-compose v1
 
