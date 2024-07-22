@@ -50,6 +50,8 @@ AOF (Append Only File) persistence is the recommended configuration for Redis pe
 
 https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/#how-i-can-switch-to-aof-if-im-currently-using-dumprdb-snapshots
 
+After switching to AOF toolkit users should set `REDIS_AOF_PERSISTENCE=true` in their `config/overleaf.rc` so redis starts with the `--appendonly yes` option. 
+
 If you decide to continue using RDB snapshots along with AOF persistence you can copy the RDB file to a secure location as a backup.
 
 
