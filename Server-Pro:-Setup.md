@@ -11,6 +11,8 @@ We encourage new Overleaf users to get started with the Toolkit [Quick Start Gui
 
 The Overleaf Server Pro image is used and configured in the same way as the open-source Overleaf Docker image. Instead, use the image `quay.io/sharelatex/sharelatex-pro` in your [docker-compose.yml](https://github.com/sharelatex/sharelatex/blob/master/docker-compose.yml).
 
+Overleaf Toolkit users: Please see the [Toolkit documentation for switching to Server Pro](https://github.com/overleaf/toolkit/blob/master/doc/getting-server-pro.md#switching-your-installation-to-server-pro).
+
 
 ## Obtaining Server Pro Image
 
