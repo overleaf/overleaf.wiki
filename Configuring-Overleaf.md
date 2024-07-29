@@ -40,6 +40,8 @@ configured correctly!
 
 * `ENABLE_CRON_RESOURCE_DELETION`: Set this environment variable to `true` to enable the automatic cleanup of deleted projects and users after 90 days.
 
+* `OVERLEAF_CSP_ENABLED`: Set to `false` to disable Content Security Policies.
+
 ## SSO (Server Pro Only)
 
 ### SAML
