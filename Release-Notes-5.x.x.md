@@ -40,7 +40,7 @@ https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/#how-i
 ### New Features
 
 - SAML: multiple certificates are now supported. You can now set a list of comma-separated certificates in `OVERLEAF_SAML_SIGNING_CERT` and `OVERLEAF_SAML_CERT`
-- CSP (Content Security Policy) is now enabled by default. 
+- CSP (Content Security Policy) is now enabled by default. It can be disabled adding `OVERLEAF_CSP_ENABLED=false` to `config/variables.env`.
 
 ### Bugfixes
 
