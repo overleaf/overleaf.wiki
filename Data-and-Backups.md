@@ -122,6 +122,15 @@ new-server$ bin/up
 
 ## Folders in detail
 
+This section lists the folders used by Community Edition and Server Pro.
+
+The type of each directory is shown with the following key:
+- (b) include in backups, best when the instance is stopped to ensure consistency
+- (d) can be deleted
+- (e) ephemeral files, can be deleted when the instance is stopped
+
+Directories containing ephemeral files can be mounted on a local disk or `tmpfs` filesystem for better performance.
+
 1. `~/mongo_data` (b)
    - mongodb datadir
 2. `~/redis_data` (b)
@@ -156,8 +165,3 @@ new-server$ bin/up
          - buffering of file uploads (binary file/new-project-from-zip upload)
       2. `projectHistories/` (e)
          - temporary files for full project history migrations
-
-The folders have additional hints:
-- (b) include in backups, best when the instance is stopped to ensure consistency
-- (d) can be deleted
-- (e) ephemeral files, can be deleted when the instance is stopped
