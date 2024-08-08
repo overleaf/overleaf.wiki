@@ -127,34 +127,34 @@ new-server$ bin/up
 2. `~/redis_data` (b)
    - redis db datadir
 3. `~/sharelatex_data` (or `~/overleaf_data`)
-   1. bin
-      1. synctex (d)
+   1. `bin/`
+      1. `synctex` (d)
          - unused in latest release, previously a custom synctex binary was used
            (synctex is used for source mapping between .tex files and the pdf) 
-   2. data
-      1. cache (e)
+   2. `data/`
+      1. `cache/` (e)
          - binary file cache for compiles
-      2. compiles (e)
+      2. `compiles/` (e)
          - latex compilation happens here
-      3. db.sqlite (d)
+      3. `db.sqlite` (d)
          - unused in latest release, previously stored clsi cache details
            (either moved to simple in-memory maps or we scan the disk)
-      4. db.sqlite-wal (d)
+      4. `db.sqlite-wal` (d)
          - unused in latest release, see db.sqlite
-      5. output (e)
+      5. `output/` (e)
          - latex compilation output storage for serving to client
-      6. template_files (b)
+      6. `template_files/` (b)
          - image previews of template system (Server Pro only)
-      7. user_files (b)
+      7. `user_files/` (b)
          - binary files of projects
-      7. history (b)
+      7. `history/` (b)
          - full project history files
-   3. tmp
-      1. dumpFolder (e)
+   3. `tmp/`
+      1. `dumpFolder/` (e)
          - temporary files from handling zip files
-      2. uploads (e)
+      2. `uploads/` (e)
          - buffering of file uploads (binary file/new-project-from-zip upload)
-      2. projectHistories (e)
+      2. `projectHistories/` (e)
          - temporary files for full project history migrations
 
 The folders have additional hints:
