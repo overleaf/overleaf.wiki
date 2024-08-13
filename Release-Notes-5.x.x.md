@@ -1,3 +1,24 @@
+# Server Pro 5.1.1
+
+Release date: 2024-08-13
+
+- Server Pro Image ID: `cb82f2debf6f`
+- Community Edition Image ID: `28f666f253f8`
+- Git Bridge Image ID: `4cd4bea6fb01`
+
+### Bugfixes
+
+- Fixes TexLive version selection after a version of TexLive is removed from `ALL_TEX_LIVE_DOCKER_IMAGES`.
+- Fix for invalid URLs returning `500` instead of `400`.
+- Fix SAML SSO when using POST request to the Identity Provider when CSP are enabled.
+
+
+### Other changes
+
+- Removed Editor Resources check from launchpad, which has been broken for a while and wasn't providing any value.
+- `/metrics` and `/health_check` now return `404`.
+- Security update to prevent remote image loading in Visual Editor.
+
 # Server Pro  5.1.0
 
 Release date: 2024-07-17
