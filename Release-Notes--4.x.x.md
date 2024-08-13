@@ -1,3 +1,22 @@
+# Server Pro 4.2.8
+
+Release date: 2024-08-13
+
+- Server Pro Image ID: `03df62558008`
+- Community Edition Image ID: `b455e431db42`
+- Git Bridge Image ID: `59a17a340612`
+
+### Bugfixes
+
+- Fix for invalid URLs returning `500` instead of `400`.
+
+
+### Other changes
+
+- `/metrics` and `/health_check` now return `404`.
+- Security update to prevent remote image loading in Visual Editor.
+
+
 # Server Pro 4.2.7
 
 Release date: 2024-07-12
