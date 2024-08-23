@@ -72,7 +72,9 @@ https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/#how-i
 ### Other changes
 
 - Removed support for running LaTeX compiles with Docker-In-Docker in Server Pro. Sandboxed compiles using "sibling" containers is not affected by this.
-- TeXLive images, as used for Sandboxed compiles, need to be pulled outside of Server Pro now. The Overleaf Toolkit is pulling all configured images as part of `bin/up`. All customers have been granted read access to quay.io/sharelatex/texlive-full.
+- TeXLive images, as used for Sandboxed compiles, need to be pulled outside of Server Pro now. All customers have been granted read access to `quay.io/sharelatex/texlive-full`.
+
+  The Overleaf Toolkit is pulling all configured images as part of `bin/up`. You can disable the automatic pulling using `SIBLING_CONTAINERS_PULL=false` in your `config/overleaf.rc` file.
 - Stricter and faster graceful shutdown procedure for the Server Pro container
 - The environment variable `SYNCTEX_BIN_HOST_PATH` is no longer used by the application
 - We are sunsetting window properties like `window.project_id`. If you need access to any of these, please reach out to [support@overleaf.com](mailto:support@overleaf.com) to discuss options.
