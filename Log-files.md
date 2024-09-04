@@ -23,6 +23,6 @@ $ bin/logs -f filestore docstore web clsi
 ## Tracking project access
 It is possible to see who and when a project is loaded with the following command 
 
-`grep "join project request" /var/log/overleaf/web.log`
+`grep "join project request" /var/log/overleaf/real-time.log`
 
 This will give both the `timestamp`, `user_id` and `project_id`.
