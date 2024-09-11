@@ -48,7 +48,7 @@ Extra navigation items can be added to the navigation header by setting the `OVE
     ]
 
     # toolkit/variables.env
-    OVERLEAF_HEADER_NAV_LINKS=[{"text":"Somelink","url":"http://example.com/somelink","class":"subdued","only_when_logged_out":true},{"text":"Help","class":"subdued""dropdown":[{"text":"Documentation","url":"/learn"},{"text":"ContactAdmin","url":"http://example.com/contact"}]}]
+    OVERLEAF_HEADER_EXTRAS=[{"text":"Somelink","url":"http://example.com/somelink","class":"subdued","only_when_logged_out":true},{"text":"Help","class":"subdued""dropdown":[{"text":"Documentation","url":"/learn"},{"text":"ContactAdmin","url":"http://example.com/contact"}]}]
 
 
 #### Logo
