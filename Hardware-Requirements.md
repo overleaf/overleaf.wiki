@@ -28,9 +28,11 @@ Customers who are exceeding the limits of a single large server can take a look 
 
 ### Storage
 
-We advise against using NFS/Amazon EFS/Amazon EBS for project/history storage in larger setups and explicitly do not support it for horizontal scaling. The behaviour of these file systems is not providing the necessary performance and reliability that Server Pro needs when running at a high scale. When the file system cannot keep up with the load, the application stalls from too many blocking IO operations. These stalls can lead to overrun redis-based locks, which in turn can result in corrupted project data. We advise on using [S3 compatible object storage](https://github.com/overleaf/overleaf/wiki/S3) instead. Slow S3 performance in turn only affects the upload/download of files, which only leads to an elevated number of open connections to your S3 provider and in turn does not affect the behaviour of the rest of the application. Additionally Server Pro can specify reasonable timeouts on S3 requests, which is not possible for file system/IO operations at the application level.
+We advise against using NFS/Amazon EFS/Amazon EBS for project/history storage in larger setups and explicitly do not support it for horizontal scaling. The behaviour of these file systems is not providing the necessary performance and reliability that Server Pro needs when running at a high scale. When the file system cannot keep up with the load, the application stalls from too many blocking IO operations. These stalls can lead to overrun redis-based locks, which in turn can result in corrupted project data. We advise on using [S3 compatible object storage](https://github.com/overleaf/overleaf/wiki/S3) instead. Slow S3 performance in turn only affects the upload/download of files, which only leads to an elevated number of open connections to your S3 provider and in turn does not affect the behaviour of the rest of the application. Additionally, Server Pro can specify reasonable timeouts on S3 requests, which is not possible for file system/IO operations at the application level.
 
 For reference, GitLab is following a similar stance of [not supporting NFS/Amazon EFS](https://docs.gitlab.com/ee/administration/nfs.html) with their self-managed offering.
+
+To customers running in AWS: Amazon EBS is still a supported option for data persistance of smaller instances. You may need to tune it's performance according to your usage.
 
 ### Nginx specific configuration for large deployments
 
