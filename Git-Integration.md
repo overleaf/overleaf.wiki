@@ -4,7 +4,9 @@ User documentation: https://www.overleaf.com/learn/how-to/Using_Git_and_GitHub#T
 
 If you’re using the [Overleaf Toolkit](https://github.com/overleaf/toolkit), the git-bridge can be enabled by setting `GIT_BRIDGE_ENABLED=true` in your `config/overleaf.rc` file.
 
-For users running a custom `docker-compose.yml`, add the following container configuration to your compose file:
+---
+
+For customers running a legacy `docker-compose.yml` based deployment, add the following container configuration to your compose file:
 
 ```yml
 git-bridge:
