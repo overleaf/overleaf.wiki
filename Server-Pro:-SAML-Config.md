@@ -54,6 +54,9 @@ The environment variable `EXTERNAL_AUTH=saml` is required to enable the SAML aut
 - `OVERLEAF_SAML_ISSUER`
     * The Issuer name
 
+- `OVERLEAF_SAML_AUDIENCE` 
+    * (Introduced in `5.2.0`) Expected saml response Audience, defaults to value of `OVERLEAF_SAML_ISSUER`
+
 - `OVERLEAF_SAML_CERT`
     * (required since `2.7.0`) Identity Provider's public signing certificate, used to validate incoming SAML messages, in single-line format.
         - Example: `MIICizCCAfQCCQCY8tKaMc0BMjANBgkqh...W==`
