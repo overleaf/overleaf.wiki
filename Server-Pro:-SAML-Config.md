@@ -146,6 +146,10 @@ The environment variable `EXTERNAL_AUTH=saml` is required to enable the SAML aut
 - `OVERLEAF_SAML_ADDITIONAL_LOGOUT_PARAMS`
     * JSON dictionary of additional query params to add to 'logout' requests
 
+- `OVERLEAF_SAML_IS_ADMIN_FIELD ` and `OVERLEAF_SAML_IS_ADMIN_FIELD_VALUE` 
+    * (Introduced in `5.2.0`) When both environment variables are set, the login process updates `user.isAdmin = true` when the profile returned by the SAML IdP contains `OVERLEAF_SAML_IS_ADMIN_FIELD`, and its value is either equals to `OVERLEAF_SAML_IS_ADMIN_FIELD_VALUE`, or an array containing `OVERLEAF_SAML_IS_ADMIN_FIELD_VALUE`.
+
+
 ## Using Http Post
 
 Note, if `OVERLEAF_SAML_AUTHN_REQUEST_BINDING` is set to `HTTP-POST`, then `OVERLEAF_SAML_SKIP_REQUEST_COMPRESSION` must also be set to `true`.
