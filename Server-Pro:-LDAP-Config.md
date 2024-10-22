@@ -105,8 +105,8 @@ The environment variable `EXTERNAL_AUTH=ldap` is required to enable the LDAP aut
 - `OVERLEAF_LDAP_TLS_OPTS_REJECT_UNAUTH` =
    If 'true', the server certificate is verified against the list of supplied CAs.
 
-
-
+- `OVERLEAF_LDAP_IS_ADMIN_ATT` and `OVERLEAF_LDAP_IS_ADMIN_ATT_VALUE`
+    * (Introduced in `5.2.0`) When both environment variables are set, the login process updates `user.isAdmin = true` when the profile returned by LDAP contains `OVERLEAF_LDAP_IS_ADMIN_ATT`, and its value is either equals to `OVERLEAF_LDAP_IS_ADMIN_ATT_VALUE`, or an array containing `OVERLEAF_LDAP_IS_ADMIN_ATT_VALUE`.
 
 ## LDAP Config Example
 
