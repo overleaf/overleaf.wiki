@@ -21,4 +21,4 @@ For customers using our managed solution [Overleaf Toolkit](https://github.com/o
   **Note:** The `sharelatex` container runs many [services](https://github.com/overleaf/overleaf/tree/main/services) that communicate with each other via HTTP. However, these ports are **not** accessible from outside the Docker network. 
 
 * Inside the Docker network, Overleaf services, MongoDB, Redis and Git Bridge can talk to each other freely.
-* Inside the compile containers, no network is available.
+* Inside the [Sandboxed Compile](https://github.com/overleaf/toolkit/blob/master/doc/sandboxed-compiles.md) containers, no network is available.
