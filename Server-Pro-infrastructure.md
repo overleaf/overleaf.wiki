@@ -1,7 +1,9 @@
 ## Services ##
 The Server Pro infrastructure comprises four primary services: `sharelatex`, `git-bridge` (optional), `mongo` and `redis`. The `sharelatex` service, which runs the main Server Pro application, depends on the `mongo` and `redis` services for its database and caching/real-time functionalities and the `git-bridge` to handle the [Git integration ](https://github.com/overleaf/overleaf/wiki/Git-Integration) (optional). The only port published on the host machine is port 80, which is by the `sharelatex` container. 
 
-**Note:** If required, MongoDB and Redis can be externalised using environment variables to point to external services. For more information, see [Configuring Overleaf](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf) if you are using Docker Compose and [overleaf.rc](https://github.com/overleaf/toolkit/blob/master/doc/overleaf-rc.md) if using the Toolkit.
+Server Pro also optionally supports [S3 compatible storage](https://github.com/overleaf/overleaf/wiki/S3) for project files and full project history as well as being able to proxy access to the main [Overleaf documentation site](https://www.overleaf.com/learn). For more information, see our guide on [Adding learn pages](https://github.com/overleaf/overleaf/wiki/Server-Pro:-Adding--learn-pages).
+
+**Note:** If required, MongoDB and Redis can be externalised using environment variables to point to external services. For more information, see [Configuring Overleaf](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf) if you are using Docker Compose and [overleaf.rc](https://github.com/overleaf/toolkit/blob/master/doc/overleaf-rc.md) if using the Toolkit. 
 
 ## Compiling ##
 For [Sandboxed Compiles](https://github.com/overleaf/toolkit/blob/master/doc/sandboxed-compiles.md), the `sharelatex` container will orchestrate the creation of new containers to handle project compiles, it does this via the Docker socket on the host machine. You can read more about the editor and end-to-end compile/caching process [here](https://github.com/overleaf/overleaf/wiki/Editor-and-Compile-Process).
