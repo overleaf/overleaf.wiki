@@ -26,6 +26,7 @@
 - [Learn Pages](https://github.com/overleaf/overleaf/wiki/Server-Pro:-Adding--learn-pages)
 - [Git Integration](https://github.com/overleaf/overleaf/wiki/Git-Integration)
 - [Horizontal Scaling](https://github.com/overleaf/overleaf/wiki/Horizontal-Scaling)
+- [Infrastructure](https://github.com/overleaf/overleaf/wiki/Server-Pro-infrastructure)
 
 ## Legacy
 - [Quickstart Guide](https://github.com/sharelatex/sharelatex/wiki/Quick-Start-Guide)
