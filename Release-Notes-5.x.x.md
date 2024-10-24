@@ -1,3 +1,45 @@
+# Server Pro 5.2.1
+
+Release date: 2024-10-24
+
+- Server Pro Image ID: `a1b1852ac7bd`
+- Community Edition Image ID: `e187f0ff616c`
+- Git Bridge Image ID: `f09f6dbba5ee`
+
+**Note**: An issue was discovered with version 5.2.0, so it was never made public. This resulted in 5.0.1 being the first release in the 5.0 release line.
+
+### New Features
+
+####  Admin capabilities can be granted via LDAP/SAML attributes
+
+The following environment variables are now available:
+
+  - LDAP: `OVERLEAF_LDAP_IS_ADMIN_ATT` and `OVERLEAF_LDAP_IS_ADMIN_ATT_VALUE`  
+  - SAML: `OVERLEAF_SAML_IS_ADMIN_FIELD` and `OVERLEAF_SAML_IS_ADMIN_FIELD_VALUE`  
+
+When both environment variables are set, the login process updates `user.isAdmin = true` when the profile returned by the identity provided contains `OVERLEAF_LDAP_IS_ADMIN_ATT`/`OVERLEAF_SAML_IS_ADMIN_FIELD`, and its value is either:
+
+ - Equals to `OVERLEAF_LDAP_IS_ADMIN_ATT_VALUE`/`OVERLEAF_SAML_IS_ADMIN_FIELD_VALUE`
+ - An array containing `OVERLEAF_LDAP_IS_ADMIN_ATT_VALUE`/`OVERLEAF_SAML_IS_ADMIN_FIELD_VALUE`
+
+#### Other new features
+
+- Chat feature can be disabled with `OVERLEAF_DISABLE_CHAT=true`
+- SAML Audience, which defaults to `OVERLEAF_SAML_ISSUER` can now be configured with `OVERLEAF_SAML_AUDIENCE`
+
+
+### Bugfixes
+
+- Fixes anonymous users accessing a project via read-write link not being able to create labels in the history panel.
+- Fixes some scenarios where users are unable to change the TeX Live version in the editor (Server Pro only)
+- Admin: searching users by domain now display admins users.
+
+### Other changes
+
+- Admin: a `num_active_users` metric with the count of active users is now available via `/metrics`.
+- Admin: editor resources checks are no longer part of the Launchpad main screen.
+- Many small improvements and bug fixes.
+
 # Server Pro 5.1.1
 
 Release date: 2024-08-13
