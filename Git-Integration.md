@@ -41,7 +41,7 @@ sharelatex:
 ```
 
 
-When authenticating a git client, users need a Personal Access Token (note that overleaf.com supports username/password, this is not the case for Server Pro). Users can manage the Personal Access Tokens through the application UI (see the [documentation](https://www.overleaf.com/learn/how-to/Git_integration_authentication_tokens?preview=true)).
+When authenticating a git client, users need a Personal Access Token. Users can manage the Personal Access Tokens through the application UI (see the [documentation](https://www.overleaf.com/learn/how-to/Git_integration_authentication_tokens)).
 
 We recommend you monitor your host resources after enabling the git-bridge. The load increase will depend on the number of users accessing the feature and the type of projects hosted in your instance (larger projects will generally be more resource intensive). 
 
