@@ -58,3 +58,6 @@ The Git integration stores a complete git repository on disk for each project th
 - `GIT_BRIDGE_SWAPJOB_LOW_GIB`: low watermark for swapping. The swap job will move projects until disk usage is below this value. (default: 128 GB)
 - `GIT_BRIDGE_SWAPJOB_HIGH_GIB`: high watermark for swapping. The swap job will start swapping when disk usage reaches this value. (default: 256 GB)
 - `GIT_BRIDGE_SWAPJOB_INTERVAL_MILLIS`: amount of time between checking disk usage and running the swap job. (default: 3600000 ms = 1 hour)
+
+> [!IMPORTANT]
+> Toolkit users must use `=` instead of `:` in **.rc** and **.env** configuration files when assigning values to environment variables. For example, `GIT_BRIDGE_SWAPSTORE_TYPE=s3`.
