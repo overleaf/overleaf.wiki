@@ -51,9 +51,8 @@ Release date: 2024-08-13
 ### Bugfixes
 
 - Fixes TexLive version selection after a version of TexLive is removed from `ALL_TEX_LIVE_DOCKER_IMAGES`.
-- Fix for invalid URLs returning `500` instead of `400`.
+- The `/metrics` and `/health_check` endpoints now return 404. However, they are still accessible directly through the web service port inside the container (for example, http://localhost:3000/metrics).
 - Fix SAML SSO when using POST request to the Identity Provider when CSP are enabled.
-
 
 ### Other changes
 
