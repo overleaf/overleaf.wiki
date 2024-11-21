@@ -6,7 +6,7 @@ Release date: 2024-10-24
 - Community Edition Image ID: `e187f0ff616c`
 - Git Bridge Image ID: `f09f6dbba5ee`
 
-**Note**: An issue was discovered with version 5.2.0, so it was never made public. This resulted in 5.0.1 being the first release in the 5.0 release line.
+**Note**: An issue was discovered with version 5.2.0, so it was never made public. This resulted in 5.2.1 being the first release in the 5.2 release line.
 
 ### New Features
 
