@@ -42,6 +42,8 @@ configured correctly!
 
 * `OVERLEAF_CSP_ENABLED`: Set to `false` to disable Content Security Policies.
 
+* `OVERLEAF_DISABLE_CHAT`: Set to `true` to disable chat for all users in the instance.
+
 ## SSO (Server Pro Only)
 
 ### SAML
