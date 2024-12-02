@@ -12,7 +12,7 @@ configured correctly!
 * `OVERLEAF_MONGO_URL`: The URL of the Mongo database to use
 * `OVERLEAF_REDIS_HOST` and `REDIS_HOST`: The host name of the Redis instance to use. Both are required (see [release notes](https://github.com/overleaf/overleaf/wiki/Release-Notes-2.0#changes-to-the-docker-compose-file-format))
 * `OVERLEAF_REDIS_PORT` and `REDIS_PORT`: The port of the Redis instance to use. Both are required (see [release notes](https://github.com/overleaf/overleaf/wiki/Release-Notes-2.0#changes-to-the-docker-compose-file-format))
-* `OVERLEAF_REDIS_PASS`: The password to use when connecting to Redis (if applicable)
+* `OVERLEAF_REDIS_PASS` and `REDIS_PASSWORD`: The password to use when connecting to Redis (if applicable)
 
 
 
