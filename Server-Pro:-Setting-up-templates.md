@@ -25,7 +25,7 @@ For each template you want to upload:
 
 1. Log in as the templates user.
 2. As the templates user, create a project containing the template's source code and make sure it compiles.
-3. In the editor's left-hand menu, choose **Publish as Template**:
+3. In the editor's left-hand menu, choose **Manage Template**:
 
    ![Publish as Template in the editor menu](https://raw.githubusercontent.com/wiki/overleaf/overleaf/publish_as_template.png)
 
@@ -36,7 +36,7 @@ In order to unpublish a template you need to republish the template as described
 
 1. Log in as the templates user.
 2. Open the previously existing project containing the template's source code.
-3. In the editor's left-hand menu, choose **Publish as Template**:.
+3. In the editor's left-hand menu, choose **Manage Template**:.
 4. Once the confirmation popup is displayed, click **Unpublish**.
 
 The template should have been removed from the templates list.
