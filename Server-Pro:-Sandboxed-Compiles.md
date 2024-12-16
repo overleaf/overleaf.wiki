@@ -76,6 +76,7 @@ Before updating to a newer version of TexLive we strongly recommend [backing up 
 ### Available TexLive Images
 
 These are all the TexLive images that can be added to `TEX_LIVE_DOCKER_IMAGE` and `ALL_TEX_LIVE_DOCKER_IMAGES`:
+- `quay.io/sharelatex/texlive-full:2024.1`
 - `quay.io/sharelatex/texlive-full:2023.1`
 - `quay.io/sharelatex/texlive-full:2022.1`
 - `quay.io/sharelatex/texlive-full:2021.1`
