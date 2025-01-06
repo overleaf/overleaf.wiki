@@ -71,8 +71,6 @@ docker exec sharelatex \
 Depending on your preference, you can use the minio mc S3 client or the aws
  cli for uploading the files to your S3 compatible object storage.
 
-#### aws cli
-
 > Note: Here you should replace `overleaf-user-files`,
 >  `overleaf-template-files`, `overleaf-project-blobs` and `overleaf-chunks`
 >  with the names of your S3 buckets.
@@ -81,6 +79,8 @@ Depending on your preference, you can use the minio mc S3 client or the aws
 >  `/var/lib/sharelatex` bind-mount. By default, this is `~/sharelatex_data`
 >  in a docker-compose.yml setup and `<toolkit-checkout>/data/sharelatex`
 >  when using the Overleaf toolkit.
+
+#### aws cli
 
 ```shell
 aws s3 sync /srv/overleaf-s3-migration/user_files s3://overleaf-user-files
