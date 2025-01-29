@@ -6,12 +6,12 @@ Release date: 2025-01-29
 - Community Edition Image ID: `eb2d221f5f5e`
 - Git Bridge Image ID: `8aa85fa0d7df`
 
-**Note**: An issue was discovered with version 5.3.1, so it was never made public. This resulted in 5.3.1 being the first release in the 5.3 release line.
+**Note**: An issue was discovered with version 5.3.0, so it was never made public. This resulted in 5.3.1 being the first release in the 5.3 release line.
 
 ### New Features
 
 - `OVERLEAF_LOGIN_SUPPORT_TEXT` can now be used to display support information underneath the login button. The text will be shown in the login screen and can be used to direct users to internal support or provide guidance related to logging in, creating accounts, etc. 
-- `V1_HISTORY_URL_FOR_GIT_BRIDGE` allows separating the history-v1 endpoint for internal traffic (`web` service → `history-v1` service, both in `sharelatex` container) and external traffic (`git-bridge` → `history-v1`, running in separate containers). [Documentation](TODO)
+- `V1_HISTORY_URL_FOR_GIT_BRIDGE` allows separating the history-v1 endpoint for internal traffic (`web` service → `history-v1` service, both in `sharelatex` container) and external traffic (`git-bridge` → `history-v1`, running in separate containers). 
 
 ### Bugfixes
 
