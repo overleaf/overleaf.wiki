@@ -1,3 +1,87 @@
+# Server Pro 5.3.1
+
+Release date: 2025-01-29
+
+- Server Pro Image ID: `6df5c59837a8`
+- Community Edition Image ID: `eb2d221f5f5e`
+- Git Bridge Image ID: `8aa85fa0d7df`
+
+**Note**: An issue was discovered with version 5.3.1, so it was never made public. This resulted in 5.3.1 being the first release in the 5.3 release line.
+
+### New Features
+
+- `OVERLEAF_LOGIN_SUPPORT_TEXT` can now be used to display support information underneath the login button. The text will be shown in the login screen and can be used to direct users to internal support or provide guidance related to logging in, creating accounts, etc. 
+- `V1_HISTORY_URL_FOR_GIT_BRIDGE` allows separating the history-v1 endpoint for internal traffic (`web` service → `history-v1` service, both in `sharelatex` container) and external traffic (`git-bridge` → `history-v1`, running in separate containers). [Documentation](TODO)
+
+### Bugfixes
+
+- Fixed a bug where account deletion fails in certain situations where email service is not available.
+
+### Other changes
+
+- Improve file upload processing. The disk-IO load of large instances can drop by up-to 50%.
+- Security updates to the base image and installed packages, along with improvements and bugfixes.
+
+There are some changes in the languages supported by the spelling service.
+
+<details>
+<summary>Click to see the languages affected</summary>
+
+These languages have migrated to more specific variants:                                                                          
+  - English -> English (American)                                                                                                 
+  - Norwegian -> Norwegian (Bokmål)                                                                                               
+                                                                                                                                  
+These languages are no longer supported:                                                                                          
+  - Kurdish                                                                                                                       
+  - Ndebele                                                                                                                       
+  - Northern Sotho                                                                                                                
+  - Punjabi                                                                                                                       
+  - Southern Sotho                                                                                                                
+  - Tsonga                                                                                                                        
+  - Tswana                                                                                                                        
+  - Upper Sorbian                                                                                                                 
+  - Welsh                                                                                                                         
+  - Xhosa                                                                                                                         
+                                                                                                                                  
+These languages are newly supported:                                                                                              
+  - English (Australian)                                                                                                          
+  - English (South African)                                                                                                       
+  - Aragonese                                                                                                                     
+  - Belarusian                                                                                                                    
+  - Bengali                                                                                                                       
+  - Bosnian                                                                                                                       
+  - Dzongkha                                                                                                                      
+  - Galician                                                                                                                      
+  - German (Austria)                                                                                                              
+  - German (Switzerland)                                                                                                          
+  - Guarani                                                                                                                       
+  - Gujarati                                                                                                                      
+  - Hebrew                                                                                                                        
+  - Hindi                                                                                                                         
+  - Hungarian                                                                                                                     
+  - Icelandic                                                                                                                     
+  - Korean                                                                                                                        
+  - Kurmanji                                                                                                                      
+  - Laotian                                                                                                                       
+  - Malayalam                                                                                                                     
+  - Mongolian                                                                                                                     
+  - Nepali                                                                                                                        
+  - Norwegian (Nynorsk)                                                                                                           
+  - Occitan                                                                                                                       
+  - Scottish Gaelic                                                                                                               
+  - Serbian                                                                                                                       
+  - Sinhala                                                                                                                       
+  - Swahili                                                                                                                       
+  - Telugu                                                                                                                        
+  - Thai                                                                                                                          
+  - Tibetan                                                                                                                       
+  - Turkish                                                                                                                       
+  - Ukrainian                                                                                                                     
+  - Uzbek                                                                                                                         
+  - Vietnamese                                                                                                                    
+
+</details>
+
 # Server Pro 5.2.1
 
 Release date: 2024-10-24
