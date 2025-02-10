@@ -92,10 +92,10 @@ The environment variable `EXTERNAL_AUTH=ldap` is required to enable the LDAP aut
 
 - `OVERLEAF_LDAP_TIMEOUT` =
     Optional, default Infinity. How long the client should let
-    operations live for before timing out.
+    operations live for in ms before timing out.
 
 - `OVERLEAF_LDAP_CONNECT_TIMEOUT` =
-    Optional, default is up to the OS. How long the client should wait
+    Optional, default is up to the OS. How long the client should wait in ms
     before timing out on TCP connections.
 
 - `OVERLEAF_LDAP_TLS_OPTS_CA_PATH` = 
