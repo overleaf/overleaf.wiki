@@ -1,3 +1,20 @@
+# Server Pro 5.3.2
+
+Release date: 2025-03-11
+
+- Server Pro Image ID: `5ca5081da986`
+- Community Edition Image ID: `eb2d221f5f5e `
+- Git Bridge Image ID: `8aa85fa0d7df `
+
+### Bugfixes
+
+- Fixes access to Overleaf documentation when using a proxy for external requests.
+
+### Other Changes
+
+- Adds rate limiters to LDAP `/login` endpoint 
+
+
 # Server Pro 5.3.1
 
 Release date: 2025-01-29
