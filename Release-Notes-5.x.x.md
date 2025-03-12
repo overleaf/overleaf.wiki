@@ -2,7 +2,7 @@
 
 Release date: 2025-03-11
 
-- Server Pro Image ID: `5ca5081da986`
+- Server Pro Image ID: `72f7039d52c6`
 - Community Edition Image ID: `eb2d221f5f5e `
 - Git Bridge Image ID: `8aa85fa0d7df `
 
