@@ -1,3 +1,13 @@
+# Server Pro 5.3.3
+
+Release date: 2025-03-21
+
+- Server Pro Image ID: `2a15214c521f`
+- Community Edition Image ID: `eb2d221f5f5e`
+- Git Bridge Image ID: `8aa85fa0d7df` 
+
+This is a security release, we updated internal dependencies used by SAML integration.
+
 # Server Pro 5.3.2
 
 Release date: 2025-03-11
