@@ -1,3 +1,14 @@
+# Server Pro 4.2.9
+
+Release date: 2025-03-21
+
+- Server Pro Image ID: `dcfa08126e52`
+- Community Edition Image ID: `8fda0e836de1`
+- Git Bridge Image ID: `59a17a340612` 
+
+This is a security release, we updated internal dependencies used by SAML integration.
+
+
 # Server Pro 4.2.8
 
 Release date: 2024-08-13
