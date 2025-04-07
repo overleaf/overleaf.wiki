@@ -165,3 +165,27 @@ Directories containing ephemeral files can be mounted on a local disk or `tmpfs`
          - buffering of file uploads (binary file/new-project-from-zip upload)
       2. `projectHistories/` (e)
          - temporary files for full project history migrations
+
+
+## Exporting users' projects
+
+A `export-user-projects.mjs` script was added in Overleaf CE and Server Pro `5.4.0`:
+
+```
+# Overleaf Toolkit users:
+$ bin/docker-compose exec sharelatex /bin/bash -ce "cd /overleaf/services/web && node modules/server-ce-scripts/scripts/export-user-projects.mjs --help"
+
+# legacy docker-compose.yml users:
+$ docker exec sharelatex /bin/bash -ce "cd /overleaf/services/web && node modules/server-ce-scripts/scripts/export-user-projects.mjs --help"
+
+  --help, -h          Show help
+  --user-id           The user ID (required unless using --export-all or --project-id)
+  --project-id        Export a single project (cannot be used with --user-id or --export-all)
+  --list              List user's projects (cannot be used with --output)
+  --output            Output zip file (for single export operations)
+  --export-all        Export all users' projects (requires --output-dir)
+  --output-dir        Directory for storing all users' export files
+```
+
+
+
