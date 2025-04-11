@@ -1,3 +1,28 @@
+# Server Pro 5.4.0
+
+Release date: 2025-04-11
+
+- Server Pro Image ID: `def5d40bc8a4`
+- Community Edition Image ID: `637631dedf09`
+- Git Bridge Image ID: `15a29bbb6524`
+
+
+### New Features
+
+- New `export-user-projects.mjs` script to export all user's projects. [See documentation](https://github.com/overleaf/overleaf/wiki/Data-and-Backups#exporting-users-projects).
+- TexLive 2025 is the new default image when using Sandboxed Compiles in Server Pro.
+
+
+### Bugfixes
+
+- Fixes documentation access when running the instance behind a proxy.
+
+### Other changes
+
+- Added rate limiter to LDAP `/login` endpoint.
+- Mitigate risk of data loss when shutting down the instance. A new `MAX_RECONNECT_GRACEFULLY_INTERVAL_MS` environment variable allows a finer configuration of the delay between editor graceful reconnection and data flushing, and container shutdown.
+
+
 # Server Pro 5.3.3
 
 Release date: 2025-03-21
