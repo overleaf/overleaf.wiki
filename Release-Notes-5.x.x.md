@@ -10,7 +10,7 @@ Release date: 2025-04-11
 ### New Features
 
 - New `export-user-projects.mjs` script to export all user's projects. [See documentation](https://github.com/overleaf/overleaf/wiki/Data-and-Backups#exporting-users-projects).
-- TexLive 2025 is the new default image when using Sandboxed Compiles in Server Pro.
+- TexLive 2025 is the new default image when not using Sandboxed Compiles in Server Pro.
 
 
 ### Bugfixes
