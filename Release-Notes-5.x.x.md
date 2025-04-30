@@ -1,3 +1,18 @@
+# Server Pro 5.4.1
+
+Release date: 2025-04-30
+
+- Server Pro Image ID: `24f0a095a3bc`
+- Community Edition Image ID: `a5b8db34908e`
+- Git Bridge Image ID: `15a29bbb6524`
+
+This is a security release containing updates to the base image and installed packages.
+
+### Bugfixes
+
+-  Fixes connection errors when attempting to use Redis via TLS.
+
+
 # Server Pro 5.4.0
 
 Release date: 2025-04-11
