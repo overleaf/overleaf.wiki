@@ -29,6 +29,8 @@ $ bin/docker-compose exec sharelatex /bin/bash -ce "cd /overleaf/services/web &&
 $ docker exec sharelatex /bin/bash -ce "cd /overleaf/services/web && node modules/server-ce-scripts/scripts/delete-user.mjs --email=joe@example.com"
 ```
 
+Since version `5.5.0`, the option `--skip-email` can be used to prevent sending an informative email to the deleted user.
+
 ## Creating normal users
 
 Once you are logged in as an admin user, you can visit `/admin/register` on your Overleaf instance and create a new users. If you have an email backend configured in your settings file, the new users will be sent an email with a URL to set their password. If not, you will have to distribute the password reset URLs manually. These are shown when you create a user.
