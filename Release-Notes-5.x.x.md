@@ -1,3 +1,32 @@
+# Server Pro 5.5.0
+
+Release date: 2025-05-29
+
+- Server Pro Image ID: `f778900dbcb5`
+- Community Edition Image ID: `d56f85856198`
+- Git Bridge Image ID: `24939e88f5aa`
+
+
+### New Features
+
+- Add `--skip-email` option to [`delete-user.js` script](https://github.com/overleaf/overleaf/wiki/Creating-and-managing-users#deleting-users).
+- New improved UI for the review panel.
+
+### Bugfixes
+
+- Fixes `Configuration property backupStore is not defined` error being logged.
+- Fixes email delivery when mail server uses self-signed certificates.
+- Fixes Redis TLS configuration in `references` service.
+
+### Other changes
+
+- Bump minimum `mongo` version  to `6.0`
+- Podman based deployments: the Sandboxed compiles configuration has been merged and it is no longer possible to disable seccomp. Please download a copy of the [seccomp profile](https://raw.githubusercontent.com/overleaf/overleaf/refs/heads/main/services/clsi/seccomp/clsi-profile.json) and store it on the Docker host, then point Server Pro at it using the environment variable `SECCOMP_PROFILE="/docker/host/path/of/seccomp/clsi-profile.json"`. WARNING: podman deployments are not officially supported.
+- Added a new daily cron job that flushes projects with pending changes.
+- Update base image to `noble-1.0.2` and `node@22`
+- Many small improvements and bug fixes.
+
+
 # Server Pro 5.4.1
 
 Release date: 2025-04-30
