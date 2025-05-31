@@ -6,6 +6,26 @@ Release date: 2025-05-29
 - Community Edition Image ID: `d56f85856198`
 - Git Bridge Image ID: `24939e88f5aa`
 
+This release bumps the minimum `mongo` version  to `6.0`. If you've previously updated your mongo version following the instructions in the [`5.1.0` release](https://github.com/overleaf/overleaf/wiki/Release-Notes-5.x.x#server-pro--510) you might need to set the [`featureCompatibilityVersion` setting](https://www.mongodb.com/docs/v6.0/reference/command/setfeaturecompatibilityversion/) to `6.0`:
+
+``` shell
+$ bin/mongo
+> db.adminCommand( { getParameter: 1, featureCompatibilityVersion: 1 } )
+ ... 
+ {
+    featureCompatibilityVersion: { version: '5.0' },
+...
+> db.adminCommand( { setFeatureCompatibilityVersion: "6.0" } ) 
+```
+
+When `featureCompatibilityVersion` is set to a value lower than `6.0` you would be seeing a `Expression not supported in partial index` error like:
+
+```
+MongoServerError: Error during migrate "20250411200550_active_chunk_index_update": Error in specification { name: "projectId_1_startVersion_1_v2", unique: true, partialFilterExpression: { state: { $in: [ "active", "closed" ] } }, background: true, key: { projectId: 1, startVersion: 1 }, v: 2 } :: caused by :: Expression not supported in partial index: state $in [ "active" "closed" ]
+```
+
+
+
 
 ### New Features
 
@@ -20,7 +40,6 @@ Release date: 2025-05-29
 
 ### Other changes
 
-- Bump minimum `mongo` version  to `6.0`
 - Podman based deployments: the Sandboxed compiles configuration has been merged and it is no longer possible to disable seccomp. Please download a copy of the [seccomp profile](https://raw.githubusercontent.com/overleaf/overleaf/refs/heads/main/services/clsi/seccomp/clsi-profile.json) and store it on the Docker host, then point Server Pro at it using the environment variable `SECCOMP_PROFILE="/docker/host/path/of/seccomp/clsi-profile.json"`. WARNING: podman deployments are not officially supported.
 - Added a new daily cron job that flushes projects with pending changes.
 - Update base image to `noble-1.0.2` and `node@22`
