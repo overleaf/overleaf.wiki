@@ -6,7 +6,9 @@ Release date: 2025-05-29
 - Community Edition Image ID: `d56f85856198`
 - Git Bridge Image ID: `24939e88f5aa`
 
-This release bumps the minimum `mongo` version  to `6.0`. If you've previously updated your mongo version to `6.0` following the instructions in the [`5.1.0` release](https://github.com/overleaf/overleaf/wiki/Release-Notes-5.x.x#server-pro--510) you might need to set the [`featureCompatibilityVersion` setting](https://www.mongodb.com/docs/v6.0/reference/command/setfeaturecompatibilityversion/) to `6.0`:
+This release bumps the minimum `mongo` version  to `6.0`.
+
+Before upgrading, if you've previously updated your mongo version to `6.0` following the instructions in the [`5.1.0` release](https://github.com/overleaf/overleaf/wiki/Release-Notes-5.x.x#server-pro--510) you should set the [`featureCompatibilityVersion` setting](https://www.mongodb.com/docs/v6.0/reference/command/setfeaturecompatibilityversion/) to `6.0`:
 
 ``` shell
 $ bin/mongo
