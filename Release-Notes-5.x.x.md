@@ -1,3 +1,21 @@
+# Server Pro 5.5.1 
+
+Release date: 2025-05-09
+
+- Server Pro Image ID: `ccf59bc84efb`
+- Community Edition Image ID: `7fb7924f9e3d`
+- Git Bridge Image ID: `24939e88f5aa`
+
+### Bugfixes
+
+- Fixes License Usage tab in the admin panel.
+- Fixes Redis TLS configuration in `history-v1` service.
+- Fixes `create-user` script when used with `mjs` extension.
+
+### Other changes
+
+- Improved error message when using an invalid Feature Compatibility Version in MongoDB.
+
 # Server Pro 5.5.0
 
 Release date: 2025-05-29
