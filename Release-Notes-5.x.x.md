@@ -16,6 +16,9 @@ Release date: 2025-05-09
 
 - Improved error message when using an invalid Feature Compatibility Version in MongoDB.
 
+> [!NOTE]
+> If you're using an externalized or a self-hosted MongoDB database with authentication (such as username/password), you may see "MongoServerError: not authorized on admin to execute command" in the sharelatex container logs and the container stuck in a reboot loop. If so, please see [here](https://docs.overleaf.com/on-premises/maintenance/updating-mongodb#creating-a-custom-role) for creating a custom `clusterParameterReader` role to address this.
+
 # Server Pro 5.5.0
 
 Release date: 2025-05-29
