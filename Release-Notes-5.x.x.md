@@ -1,3 +1,25 @@
+# Server Pro 5.5.2
+
+Release date: 2025-07-09
+
+- Server Pro Image ID: `4f55e24737e4`
+- Community Edition Image ID: `a9b671a7f751`
+- Git Bridge Image ID: `24939e88f5aa`
+
+This is a bug-fix release.
+
+### Bugfixes
+
+- Fixes bug which prevented anonymous editors from making tracked changes
+- Fixes bug which caused a missing header image when using `OVERLEAF_HEADER_IMAGE_URL` 
+- Fixes bug which prevented the "Stop compile" button working when not using sandboxed compiles
+
+Other changes
+
+- Mongo admin privileges are now optional (requires setting `ALLOW_MONGO_ADMIN_CHECK_FAILURES=1`)
+- Applied security updates to base image
+
+
 # Server Pro 5.5.1 
 
 Release date: 2025-05-09
