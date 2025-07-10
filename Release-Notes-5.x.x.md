@@ -16,7 +16,7 @@ This is a bug-fix release.
 
 Other changes
 
-- Mongo admin privileges are now optional (requires setting `ALLOW_MONGO_ADMIN_CHECK_FAILURES=true`)
+- You can now optionally configure your deployment to start even if the initial MongoDB startup checks fail by setting `ALLOW_MONGO_ADMIN_CHECK_FAILURES=true`
 - Applied security updates to base image
 
 
