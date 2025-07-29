@@ -10,7 +10,7 @@ This is a security release, we have updated internal dependencies used by the SA
 This release also contains updates to the base image and installed packages.
 Customers using SAML authentication are advised to upgrade.
 
-Added script for bulk transfer of projects.
+Added script for bulk transfer of projects ([documentation](https://docs.overleaf.com/on-premises/user-and-project-management/project-management/bulk-transfer-of-project-ownership)).
 
 # Server Pro 5.5.2
 
