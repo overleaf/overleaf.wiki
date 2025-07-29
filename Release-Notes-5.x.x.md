@@ -1,3 +1,17 @@
+# Server Pro 5.5.3
+
+Release date: 2025-07-29
+
+- Server Pro Image ID: `2bf634002f11`
+- Community Edition Image ID: `62812cf70518`
+- Git Bridge Image ID: `45770796de58`
+
+This is a security release, we have updated internal dependencies used by the SAML integration.
+This release also contains updates to the base image and installed packages.
+Customers using SAML authentication are advised to upgrade.
+
+Added script for bulk transfer of projects.
+
 # Server Pro 5.5.2
 
 Release date: 2025-07-09
