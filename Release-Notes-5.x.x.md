@@ -1,3 +1,13 @@
+# Server Pro 5.5.4
+
+Release date: 2025-07-31
+
+- Server Pro Image ID: `dd3d1c61f194`
+- Community Edition Image ID: `7b216673bd81`
+- Git Bridge Image ID: `45770796de58`
+
+This release includes bug fixes for an upcoming binary file migration.
+
 # Server Pro 5.5.3
 
 Release date: 2025-07-29
