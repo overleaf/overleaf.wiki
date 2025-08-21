@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-3.x.x/full-project-history-migration) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 The `3.5.x` release of Overleaf Community Edition includes the [Full Project History feature](https://www.overleaf.com/learn/latex/Using_the_History_feature) that is already available in our SaaS offering, [overleaf.com](http://overleaf.com/)
 
 After upgrading your instance to Overleaf CE `3.5.13`, all new projects will be using Full Project History by default. Existing projects will continue using the legacy History system, until they’re migrated.
@@ -168,5 +179,4 @@ If there is a project which has been migrated to full project history but you wa
 $ bin/docker-compose exec sharelatex /bin/bash -c "cd /overleaf/services/web; PROJECT_ID=YOURPROJECTID node scripts/history/downgrade_project.js"
 ```
 
-
-
+</details>
