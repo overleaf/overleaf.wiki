@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-2.x.x) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 # Server Pro 2.7.1
 
 Release date: 2021-09-16
@@ -342,3 +353,5 @@ migrations.
 
 If anything seems out of place, or you run into any problems while upgrading, please
 get in touch with us via email at `support@overleaf.com`
+
+</details>
