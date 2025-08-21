@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-1.x.x) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 # Server Pro 1.2.1
 
 (Community Edition Image ID: `8e1bae81acac`)
@@ -30,3 +41,5 @@
 - Fixed an issue with creating templates
 - Enable SES email configuration via [Instance Roles](https://github.com/sharelatex/sharelatex/wiki/Configuring-SMTP-Email#aws-ses-with-instance-roles)
 - Various bug-fixes and improvements
+
+</details>
