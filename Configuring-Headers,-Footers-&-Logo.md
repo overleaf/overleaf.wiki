@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/branding) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 **IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
 
 If you're using a `4.x` version (or earlier) please make sure the variables are prefix accordingly (e.g. `SHARELATEX_NAV_TITLE` instead of `OVERLEAF_NAV_TITLE`)
@@ -81,6 +92,6 @@ This data needs to be valid JSON to work, with quotes escaped when passed throug
 OVERLEAF_LEFT_FOOTER='[{"text": "Powered by <a href=\"https://www.overleaf.com\">Overleaf</a> © 2024"},{"text": "Another page I want to link to can be found <a href=\"here\">here</a>"} ]'
 ```
 
-
+</details>
 
 
