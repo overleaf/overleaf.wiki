@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/localization) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 Overleaf has been translated into multiple languages. 
 
 The language can be set via `OVERLEAF_SITE_LANGUAGE` (or `SHARELATEX_SITE_LANGUAGE` for versions `4.x` and earlier) with one of the following options:
@@ -54,3 +65,5 @@ Overleaf can support multiple languages per container. This is done via differen
             "url": "http:\/\/es.mysite.com"
           }
         }'
+
+</details>
