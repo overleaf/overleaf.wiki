@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/getting-started/requirements/hardware-requirements) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 When provisioning hardware to run Overleaf, the main factor to consider is how many concurrent users will be running compiles.
 
 For example, if you have a license for 100 total users, but only expect ~5 to be working at the same time, the minimal install will be sufficient. If you expect a higher proportion to be working (and compiling) simultaneously, you should consider provisioning a higher-specced server.
@@ -54,3 +65,5 @@ Server Pro exposes environment variables for adjusting these nginx settings:
 ## CPU speed
 
 LaTeX is a single threaded program, meaning it can only utilize one CPU core at a time. The CPU is also the main limitation when compiling a document. Therefore the faster the single core performance of your CPU the faster you will be able to compile a document. More cores will only help if you are trying to compile more documents than you have free CPU cores.
+
+</details>
