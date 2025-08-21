@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/maintenance/horizontal-scaling) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content</summary>
+
 # Horizontal Scaling
 
 Starting with version 3.5.6 Server Pro supports horizontal scaling.
@@ -706,3 +717,5 @@ The upgrade procedure looks like this:
 4. Start a single instance of Server Pro with the new version
 5. Validate that the new instance is working as expected
 6. Bring up the other instances with the new version
+
+</details>
