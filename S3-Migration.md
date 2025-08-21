@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/maintenance/s3-migration) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 ## S3 Migration
 
 This guide will walk you through the migration from on-disk storage to an
@@ -165,3 +176,5 @@ tar --create --directory /srv/overleaf-s3-migration/template_files . \
 Note: The first transform removes the top level folder. The 2nd transform
  changes the directory layout to a flat one. The wildcards ensure that only
  files are extracted, not their parent (project) folders.
+
+</details>
