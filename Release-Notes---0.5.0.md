@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x#release-notes-0.5.x) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 # Release Notes 0.5.0
 
 - Code Check mode, shows tex errors in the editor
@@ -47,3 +58,5 @@
 
 - Sandboxed Compiles with [Sibling Containers](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-sandboxed-compiles#sibling-containers)
 - Various bugfixes
+
+</details>
