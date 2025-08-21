@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-4.x.x) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 # Server Pro 4.2.9
 
 Release date: 2025-03-21
@@ -396,3 +407,4 @@ Restart the mongo container then start a mongo shell with `docker-compose exec m
 ```
 rs.initiate({ _id: "overleaf", members: [ { _id: 0, host: "mongo:27017" } ] })
 ```
+</details>
