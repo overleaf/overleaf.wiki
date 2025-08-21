@@ -1,4 +1,6 @@
-> [!IMPORTANT] This page has been moved.
+> [!IMPORTANT] 
+> This page has been moved.
+>
 > You will be redirected automatically in a few seconds.
 >
 > If you are not redirected, please click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x).
