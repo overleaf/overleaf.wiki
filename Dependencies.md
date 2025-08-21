@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/getting-started/requirements/software-requirements) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 Overleaf currently supports the following versions of dependencies:
 
 - **Docker 23.0, 24.0, 25.0, 26**
@@ -22,3 +33,5 @@ docker ps
 ```
 
 The [Overleaf Toolkit](https://github.com/overleaf/toolkit) includes a handy [`bin/doctor`](https://github.com/overleaf/toolkit/blob/master/doc/the-doctor.md) script that produces a report pointing to any unfulfilled dependency.
+
+</details>
