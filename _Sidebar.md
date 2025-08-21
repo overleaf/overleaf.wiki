@@ -1,20 +1,20 @@
 ## Setup & Managing Overleaf
 - [Quickstart Guide (Overleaf Toolkit)](https://github.com/overleaf/toolkit/blob/master/doc/quick-start-guide.md)
-- [Hardware Requirements](https://github.com/sharelatex/sharelatex/wiki/Hardware-Requirements)
-- [Database & Dependencies](https://github.com/sharelatex/sharelatex/wiki/Dependencies)
+- [Hardware Requirements](https://docs.overleaf.com/on-premises/getting-started/requirements/hardware-requirements)
+- [Database & Dependencies](https://docs.overleaf.com/on-premises/getting-started/requirements/software-requirements)
 - [Creating and managing users](https://github.com/sharelatex/sharelatex/wiki/Creating-and-managing-users)
 - [General configuration](https://github.com/overleaf/overleaf/wiki/Configuring-Overleaf)
 - [Configuring Email](https://github.com/sharelatex/sharelatex/wiki/Configuring-SMTP-Email)
 - [SSL & Nginx reverse proxy](https://github.com/sharelatex/sharelatex/wiki/HTTPS-reverse-proxy-using-Nginx)
 - [Data and Backups](https://github.com/overleaf/overleaf/wiki/Data-and-Backups)
-- [Configuring Headers, Footers & Logo](https://github.com/sharelatex/sharelatex/wiki/Configuring-Headers,-Footers-&-Logo)
+- [Configuring Headers, Footers & Logo](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/branding)
 - [Password Restrictions](https://github.com/sharelatex/sharelatex/wiki/Password-restrictions)
-- [i18n Languages](https://github.com/sharelatex/sharelatex/wiki/i18n-Languages)
-- [Logging](https://github.com/sharelatex/sharelatex/wiki/Log-files)
+- [i18n Languages](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/localization)
+- [Logging](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/logging)
 - [Common Config Options](https://github.com/sharelatex/sharelatex/wiki/Configuring-Overleaf)
 - [F.A.Q](https://github.com/sharelatex/sharelatex/wiki/FAQ)
-- [Troubleshooting](https://github.com/overleaf/overleaf/wiki/Troubleshooting)
-- [Full Project History Migration](https://github.com/overleaf/overleaf/wiki/Full-Project-History-Migration)
+- [Troubleshooting](https://docs.overleaf.com/on-premises/support/troubleshooting)
+- [Full Project History Migration](https://docs.overleaf.com/on-premises/release-notes/release-notes-3.x.x/full-project-history-migration)
 
 ## Server Pro
 - [Getting Server Pro](https://github.com/sharelatex/sharelatex/wiki/Getting-Server-Pro)
@@ -25,7 +25,7 @@
 - [Templates System](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-Setting-up-templates)
 - [Learn Pages](https://github.com/overleaf/overleaf/wiki/Server-Pro:-Adding--learn-pages)
 - [Git Integration](https://github.com/overleaf/overleaf/wiki/Git-Integration)
-- [Horizontal Scaling](https://github.com/overleaf/overleaf/wiki/Horizontal-Scaling)
+- [Horizontal Scaling](https://docs.overleaf.com/on-premises/maintenance/horizontal-scaling)
 - [Infrastructure](https://github.com/overleaf/overleaf/wiki/Server-Pro-infrastructure)
 
 ## Legacy
