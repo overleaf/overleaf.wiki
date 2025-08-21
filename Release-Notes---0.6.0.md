@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x#release-notes-0.6.x) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 # Server Pro 0.6.3
 
 - Fix bug in Sibling Containers feature
@@ -24,3 +35,5 @@
 
 - New [Track Changes](https://www.sharelatex.com/blog/2017/03/09/track-changes-and-comments-in-latex.html) feature
 - Various bug fixes
+
+</details>
