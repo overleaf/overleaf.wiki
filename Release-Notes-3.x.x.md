@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-3.x.x) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 # Server Pro 3.5.13
 
 Release date: 2023-10-06
@@ -337,3 +348,5 @@ where the ObjectId value should be taken from the list of duplicates.  When the 
 You might see a `cert is required` error when upgrading from Server Pro `2.6.2` or earlier if `SHARELATEX_SAML_CERT` [is not provided](https://github.com/overleaf/overleaf/wiki/Server-Pro:-SAML-Config#passing-keys-and-certificates).
 
 If you come across the issue, please add the `SHARELATEX_SAML_CERT` value, and update your instance to `2.7.1` before attempting to upgrade to `3.x.x`.
+
+</details>
