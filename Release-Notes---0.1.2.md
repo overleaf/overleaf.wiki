@@ -1,11 +1,8 @@
 > [!IMPORTANT] 
-> This page has been moved.
+> 
+> This page has been moved. Please update your bookmarks.
 >
-> You will be redirected automatically in a few seconds.
->
-> If you are not redirected, please click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x).
-
-<meta http-equiv="refresh" content="3; url=https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x" />
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x) to be redirected to our new on-premises documentation.
 
 ---
 
