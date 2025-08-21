@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/getting-started/microservices#editor-and-compile-process) to be redirected to our new on-premises documentation.
+
+---
+
+<details closed>
+<summary>View outdated content </summary>
+
 This document provides a broad overview for the handling of documents and the compile process.
 
 _Note: This document described the compile process with sandboxed compiles as available in Server Pro only. In Server CE, the compile process uses simple sub-processes -- replace the items referencing a "container" with a single item "run compile in sub-process"._
@@ -106,3 +117,5 @@ _Note: This document described the compile process with sandboxed compiles as av
 ### Compile - switching between modes
 - editor: observes a compile failure, next compile is a "full" compile
 - editor: observes a compile success, next compile is an "incremental" compile
+
+</details>
