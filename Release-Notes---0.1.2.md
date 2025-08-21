@@ -2,7 +2,7 @@
 > 
 > This page has been moved. Please update your bookmarks.
 >
-> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x) to be redirected to our new on-premises documentation.
+> Click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x#release-notes-0.1.2) to be redirected to our new on-premises documentation.
 
 ---
 <details closed>
