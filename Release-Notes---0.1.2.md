@@ -1,3 +1,12 @@
+> [!IMPORTANT] This page has been moved.
+> You will be redirected automatically in a few seconds.
+>
+> If you are not redirected, please click [here](https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x).
+
+<meta http-equiv="refresh" content="3; url=https://docs.overleaf.com/on-premises/release-notes/release-notes-0.x.x" />
+
+---
+
 The most significant change in this update is the inclusion of a new [real-time](https://github.com/sharelatex/real-time-sharelatex) service which handles the editor websocket connections. These were previously handled by the web service. If you are upgrading from a previous version of ShareLaTeX, there are some things you may need to update to get it all working:
 
 ### Installing the real-time service
