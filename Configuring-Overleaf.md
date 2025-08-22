@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/environment-variables) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 **IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
 
 If you're using a `4.x` version (or earlier) please make sure the variables are prefix accordingly (e.g. `SHARELATEX_SITE_URL` instead of `OVERLEAF_SITE_URL`)
@@ -53,3 +63,5 @@ Please see [Server Pro: SAML Config](https://github.com/overleaf/overleaf/wiki/S
 ### LDAP
 
 Please see [Server Pro: LDAP Config](https://github.com/overleaf/overleaf/wiki/Server-Pro:-LDAP-Config) for details.
+
+</details>
