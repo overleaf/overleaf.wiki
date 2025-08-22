@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/git-integration) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 The Git integration is available since Server Pro 4.0.
 
 User documentation: https://www.overleaf.com/learn/how-to/Using_Git_and_GitHub#The_Overleaf_Git-Bridge 
@@ -61,3 +71,5 @@ The Git integration stores a complete git repository on disk for each project th
 
 > [!IMPORTANT]
 > Toolkit users must use `=` instead of `:` in **.rc** and **.env** configuration files when assigning values to environment variables. For example, `GIT_BRIDGE_SWAPSTORE_TYPE=s3`.
+
+</details>
