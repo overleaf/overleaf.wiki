@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/getting-started/server-pro-infrastructure) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 ## Services ##
 The Server Pro infrastructure comprises four primary services: `sharelatex`, `git-bridge` (optional), `mongo` and `redis`. The `sharelatex` service, which runs the main Server Pro application, depends on the `mongo` and `redis` services for its database and caching/real-time functionalities and the `git-bridge` to handle the [Git integration ](https://github.com/overleaf/overleaf/wiki/Git-Integration) (optional). The only port published on the host machine is port 80, which is by the `sharelatex` container. 
 
@@ -22,3 +32,5 @@ For customers using our managed solution [Overleaf Toolkit](https://github.com/o
 
 * Inside the Docker network, Overleaf services, MongoDB, Redis and Git Bridge can talk to each other freely.
 * Inside [Sandboxed Compiles](https://github.com/overleaf/toolkit/blob/master/doc/sandboxed-compiles.md) containers, no network is available.
+
+</details>
