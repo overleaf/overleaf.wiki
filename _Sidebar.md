@@ -17,16 +17,16 @@
 - [Full Project History Migration](https://docs.overleaf.com/on-premises/release-notes/release-notes-3.x.x/full-project-history-migration)
 
 ## Server Pro
-- [Getting Server Pro](https://github.com/sharelatex/sharelatex/wiki/Getting-Server-Pro)
+- [Getting Server Pro](https://docs.overleaf.com/on-premises/welcome/server-pro-vs.-community-edition)
 - [Setup and Update](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-setup)
-- [Sandboxed Compiles](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-sandboxed-compiles)
-- [LDAP](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-LDAP-Config)
-- [SAML](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-SAML-Config)
-- [Templates System](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-Setting-up-templates)
-- [Learn Pages](https://github.com/overleaf/overleaf/wiki/Server-Pro:-Adding--learn-pages)
-- [Git Integration](https://github.com/overleaf/overleaf/wiki/Git-Integration)
+- [Sandboxed Compiles](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/sandboxed-compiles)
+- [LDAP](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/ldap)
+- [SAML](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/saml-2.0)
+- [Templates System](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/templates)
+- [Learn Pages](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/adding-latex-user-help)
+- [Git Integration](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/git-integration)
 - [Horizontal Scaling](https://docs.overleaf.com/on-premises/maintenance/horizontal-scaling)
-- [Infrastructure](https://github.com/overleaf/overleaf/wiki/Server-Pro-infrastructure)
+- [Infrastructure](https://docs.overleaf.com/on-premises/getting-started/server-pro-infrastructure)
 
 ## Legacy
 - [Quickstart Guide](https://github.com/sharelatex/sharelatex/wiki/Quick-Start-Guide)
