@@ -6,7 +6,7 @@
 - [General configuration](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/toolkit-settings)
 - [Configuring Email](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/email-delivery)
 - [SSL & Nginx reverse proxy](https://github.com/sharelatex/sharelatex/wiki/HTTPS-reverse-proxy-using-Nginx)
-- [Data and Backups](https://github.com/overleaf/overleaf/wiki/Data-and-Backups)
+- [Data and Backups](https://docs.overleaf.com/on-premises/maintenance/data-and-backups)
 - [Configuring Headers, Footers & Logo](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/branding)
 - [Password Restrictions](https://github.com/sharelatex/sharelatex/wiki/Password-restrictions)
 - [i18n Languages](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/localization)
