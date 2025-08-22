@@ -2,7 +2,7 @@
 - [Quickstart Guide (Overleaf Toolkit)](https://github.com/overleaf/toolkit/blob/master/doc/quick-start-guide.md)
 - [Hardware Requirements](https://docs.overleaf.com/on-premises/getting-started/requirements/hardware-requirements)
 - [Database & Dependencies](https://docs.overleaf.com/on-premises/getting-started/requirements/software-requirements)
-- [Creating and managing users](https://github.com/sharelatex/sharelatex/wiki/Creating-and-managing-users)
+- [Creating and managing users](https://docs.overleaf.com/on-premises/user-and-project-management/user-management)
 - [General configuration](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/toolkit-settings)
 - [Configuring Email](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/email-delivery)
 - [SSL & Nginx reverse proxy](https://github.com/sharelatex/sharelatex/wiki/HTTPS-reverse-proxy-using-Nginx)
