@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/maintenance/data-and-backups) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 ## Data Storage
 
 Overleaf Community Edition and Overleaf Server Pro store their data in 3 separate places:
@@ -187,5 +197,6 @@ $ docker exec sharelatex /bin/bash -ce "cd /overleaf/services/web && node module
   --output-dir        Directory for storing all users' export files
 ```
 
+</details>
 
 
