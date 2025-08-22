@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/templates) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 ### Setting up the Templates User
 
 **IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
@@ -59,3 +69,5 @@ When a user creates a new project they can be shown as linked to templates. Thes
 ]'`
 
 ![Overleaf Template Links](https://raw.githubusercontent.com/wiki/overleaf/overleaf/images/new_project_template_links.png)
+
+</details>
