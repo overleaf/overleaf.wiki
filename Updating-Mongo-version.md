@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/maintenance/updating-mongodb) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
+
 From version `2.0.0` until `2.4.2` we haven't been too specific about which version of Mongo should be used with Overleaf Community Edition and Overleaf Server Pro, with the exception for the minimum supported version specified in [supported dependencies list](https://github.com/overleaf/overleaf/wiki/Dependencies). 
 
 Starting on `2.5.0`, any new release will indicate any change on the supported version of Mongo in its [release notes](https://github.com/overleaf/overleaf/wiki#release-notes).
@@ -118,3 +129,5 @@ bye
 We'll then stop the Overleaf CE/SP and Mongo instances (`docker-compose down`; Toolkit: `bin/stop`), update [`docker-compose.yml`](https://github.com/overleaf/overleaf/blob/master/docker-compose.yml) to use `image: mongo:3.6` (Toolkit: set `MONGO_IMAGE=mongo:3.6` in `config/overleaf.rc`), and then restart mongo (`docker-compose up mongo`; Toolkit: `bin/up mongo`) to verify the update went smoothly.
 
 Finally, we'll update Overleaf CE/SP image version to our target version and restart all the services (`docker-compose up`; Toolkit: `bin/up -d`).
+
+</details>
