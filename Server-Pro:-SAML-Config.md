@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/saml-2.0) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 Available in Overleaf Server Pro is the ability to use a SAML server to manage users.
 
 **IMPORTANT**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`.
@@ -308,3 +318,4 @@ Here is an example of appropriate Service Provider metadata, note the `Assertion
 </EntityDescriptor>
 ```
 
+</details>
