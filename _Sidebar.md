@@ -4,7 +4,7 @@
 - [Database & Dependencies](https://docs.overleaf.com/on-premises/getting-started/requirements/software-requirements)
 - [Creating and managing users](https://github.com/sharelatex/sharelatex/wiki/Creating-and-managing-users)
 - [General configuration](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/toolkit-settings)
-- [Configuring Email](https://github.com/sharelatex/sharelatex/wiki/Configuring-SMTP-Email)
+- [Configuring Email](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/email-delivery)
 - [SSL & Nginx reverse proxy](https://github.com/sharelatex/sharelatex/wiki/HTTPS-reverse-proxy-using-Nginx)
 - [Data and Backups](https://github.com/overleaf/overleaf/wiki/Data-and-Backups)
 - [Configuring Headers, Footers & Logo](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/branding)
