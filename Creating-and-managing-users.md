@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/user-and-project-management/user-management) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 ## Creating the first admin user
 
 Once the Overleaf instance is running, visit the `/launchpad` page to set up your first admin user.
@@ -34,3 +44,5 @@ Since version `5.5.0`, the option `--skip-email` can be used to prevent sending 
 ## Creating normal users
 
 Once you are logged in as an admin user, you can visit `/admin/register` on your Overleaf instance and create a new users. If you have an email backend configured in your settings file, the new users will be sent an email with a URL to set their password. If not, you will have to distribute the password reset URLs manually. These are shown when you create a user.
+
+</details>
