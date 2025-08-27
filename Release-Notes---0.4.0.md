@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/release-notes) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 #### This has not been released yet
 
 - Auto complete of share project popup
@@ -11,3 +21,5 @@
 - New texlive 2016 image for sandboxed compiles
 - User management scripts have been moved to user:create-admin rather than the old create-admin-user
 - Improved sandboxing of processes
+
+</details>
