@@ -1,3 +1,15 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/tls-proxy) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
+----
+
 To run a Overleaf Docker image on HTTPS a reverse proxy will need to be added in front. We Recommend [Nginx](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/). [HAproxy](http://www.haproxy.org/) 1.5+ would also work. Apache seems to struggle with websockets so we don't recommend it.
 
 ## TLS Proxy for Overleaf Toolkit environment
@@ -59,3 +71,5 @@ OVERLEAF_BEHIND_PROXY=true
 ``` 
 
 **Note**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`. If you're using a `4.x` version (or earlier) please use `SHARELATEX_SECURE_COOKIE` and `SHARELATEX_SECURE_COOKIE`.
+
+</details>
