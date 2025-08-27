@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/user-and-project-management/user-management/migrating-to-ldap-or-saml) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
+
 # Server Pro: Migrating to LDAP or SAML
 
 This document describes a process for migrating an existing ShareLaTeX Server Pro
@@ -113,3 +124,5 @@ the "Forgot your password?" link below the Login form. The user should fill in t
 The user should then receive an email with a link with which they can set a new password.
 
 The user can then log in using their email address and this new password.
+
+</details>
