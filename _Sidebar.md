@@ -1,5 +1,5 @@
 ## Setup & Managing Overleaf
-- [Quickstart Guide (Overleaf Toolkit)](https://github.com/overleaf/toolkit/blob/master/doc/quick-start-guide.md)
+- [Quickstart Guide (Overleaf Toolkit)](https://docs.overleaf.com/on-premises/installation/using-the-toolkit)
 - [Hardware Requirements](https://docs.overleaf.com/on-premises/getting-started/requirements/hardware-requirements)
 - [Database & Dependencies](https://docs.overleaf.com/on-premises/getting-started/requirements/software-requirements)
 - [Creating and managing users](https://docs.overleaf.com/on-premises/user-and-project-management/user-management)
@@ -18,7 +18,7 @@
 
 ## Server Pro
 - [Getting Server Pro](https://docs.overleaf.com/on-premises/welcome/server-pro-vs.-community-edition)
-- [Setup and Update](https://github.com/sharelatex/sharelatex/wiki/Server-Pro:-setup)
+- [Setup and Update](https://docs.overleaf.com/on-premises/installation/using-the-toolkit)
 - [Sandboxed Compiles](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/sandboxed-compiles)
 - [LDAP](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/ldap)
 - [SAML](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/server-pro-only-configuration/saml-2.0)
@@ -29,5 +29,5 @@
 - [Infrastructure](https://docs.overleaf.com/on-premises/getting-started/server-pro-infrastructure)
 
 ## Legacy
-- [Quickstart Guide](https://github.com/sharelatex/sharelatex/wiki/Quick-Start-Guide)
-- [Upgrading Containers](https://github.com/sharelatex/sharelatex/wiki/Upgrading-Containers)
+- [Quickstart Guide](https://docs.overleaf.com/on-premises/installation/using-the-toolkit)
+- [Upgrading Containers](https://docs.overleaf.com/on-premises/maintenance/upgrading-your-deployment)
