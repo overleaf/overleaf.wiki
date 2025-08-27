@@ -1,3 +1,13 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/maintenance/upgrading-your-deployment) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
 ----
 
 ## ! Announcing the Overleaf Toolkit !
@@ -61,3 +71,5 @@ Restart the container, that will be using the updated version of Overleaf:
 ```
 $ docker-compose up -d sharelatex
 ```
+
+</details>
