@@ -2,7 +2,7 @@
 > 
 > This page has been moved. Please update your bookmarks.
 >
-> Click [here](https://docs.overleaf.com/on-premises) to be redirected to our new on-premises documentation.
+> Click [here](https://docs.overleaf.com/on-premises/installation/using-the-toolkit) to be redirected to our new on-premises documentation.
 
 ---
 <details closed>
