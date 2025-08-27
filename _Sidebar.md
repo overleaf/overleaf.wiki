@@ -5,7 +5,7 @@
 - [Creating and managing users](https://docs.overleaf.com/on-premises/user-and-project-management/user-management)
 - [General configuration](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/toolkit-settings)
 - [Configuring Email](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/email-delivery)
-- [SSL & Nginx reverse proxy](https://github.com/sharelatex/sharelatex/wiki/HTTPS-reverse-proxy-using-Nginx)
+- [SSL & Nginx reverse proxy](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/tls-proxy)
 - [Data and Backups](https://docs.overleaf.com/on-premises/maintenance/data-and-backups)
 - [Configuring Headers, Footers & Logo](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/branding)
 - [Password Restrictions](https://github.com/sharelatex/sharelatex/wiki/Password-restrictions)
