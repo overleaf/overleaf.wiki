@@ -1,3 +1,14 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
+
 ----
 
 ## ! Announcing the Overleaf Toolkit !
@@ -103,4 +114,4 @@ Our [Support Policy](https://www.overleaf.com/learn/how-to/User_Support_Policy#S
 
 Server Pro administrators can contact us at `support@overleaf.com`.
 
-
+</details>
