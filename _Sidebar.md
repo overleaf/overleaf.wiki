@@ -12,7 +12,7 @@
 - [i18n Languages](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/localization)
 - [Logging](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/logging)
 - [Common Config Options](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/environment-variables)
-- [F.A.Q](https://github.com/sharelatex/sharelatex/wiki/FAQ)
+- [F.A.Q](https://docs.overleaf.com/on-premises)
 - [Troubleshooting](https://docs.overleaf.com/on-premises/support/troubleshooting)
 - [Full Project History Migration](https://docs.overleaf.com/on-premises/release-notes/release-notes-3.x.x/full-project-history-migration)
 
