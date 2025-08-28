@@ -1,3 +1,15 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises/configuration/overleaf-toolkit/password-restrictions) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
+----
+
 It is possible to enforce password restrictions on users when using the Overleaf login system, not a SSO option such as LDAP.
 
 * `OVERLEAF_PASSWORD_VALIDATION_MIN_LENGTH`: The minimum length required
@@ -13,3 +25,5 @@ It is possible to enforce password restrictions on users when using the Overleaf
 
 
 **Note**: starting with Overleaf CE/Server Pro `5.0.1` environment variables have been rebranded from `SHARELATEX_*` to `OVERLEAF_*`. If you're using a `4.x` version (or earlier) please use `SHARELATEX_PASSWORD_VALIDATION_MIN_LENGTH`, `SHARELATEX_PASSWORD_VALIDATION_MAX_LENGTH`  and `SHARELATEX_PASSWORD_VALIDATION_PATTERN`.
+
+</details>
