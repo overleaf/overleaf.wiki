@@ -1,3 +1,15 @@
+> [!IMPORTANT] 
+> 
+> This page has been moved. Please update your bookmarks.
+>
+> Click [here](https://docs.overleaf.com/on-premises) to be redirected to our new on-premises documentation.
+
+---
+<details closed>
+<summary>View outdated content </summary>
+
+----
+
 ## Data Security
 No data is sent to 3rd parties, including overleaf.com.
 
@@ -50,3 +62,5 @@ A public project is a project which has had all authentication removed from it s
 
 ## Is reference search and Mendeley available?
 The advanced reference features in Overleaf are not currently available. We do have plans to add them into server pro in the future but they require increased hosting requirements and complexity so have held back from including them to date.
+
+</details>
