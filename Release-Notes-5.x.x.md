@@ -1,3 +1,13 @@
+# Server Pro 5.5.6
+
+Release date: 2025-10-29
+
+- Server Pro Image ID: `a7fabd92df1d`
+- Community Edition Image ID: `670af1d40458`
+- Git Bridge Image ID: `346ef9a195f1`
+
+This is a security release containing updates to the base image and installed packages.
+
 # Server Pro 5.5.5
 
 Release date: 2025-10-23
