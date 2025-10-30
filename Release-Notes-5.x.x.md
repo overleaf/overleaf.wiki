@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> You **must** upgrade to the latest `5.5.x` **before** attempting the upgrade to `6.0`. [See full migration instructions](https://docs.overleaf.com/on-premises/release-notes/release-notes-5.x.x/binary-files-migration).
+
 # Server Pro 5.5.6
 
 Release date: 2025-10-29
@@ -17,8 +20,6 @@ Release date: 2025-10-23
 - Git Bridge Image ID: `24939e88f5aa`
 
 This release contains internal tools and checks designed to prepare a Server Pro instance for the upcoming `6.0` upgrade.
-
-You **must upgrade** to `5.5.5` before attempting the upgrade to `6.0`. [See full migration instructions](https://docs.overleaf.com/on-premises/release-notes/release-notes-5.x.x/binary-files-migration).
 
 # Server Pro 5.5.4
 
