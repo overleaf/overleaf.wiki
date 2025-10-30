@@ -10,6 +10,7 @@ The [Overleaf Toolkit](https://github.com/overleaf/toolkit) is the recommended w
 Sign up to the [mailing list](https://mailchi.mp/overleaf.com/community-edition-and-server-pro) to get updates on Overleaf Releases and development
 
 ### Release Notes
+* [Release Notes - 6.x.x](https://docs.overleaf.com/on-premises/release-notes/release-notes-6.x.x)
 * [Release Notes - 5.x.x](https://docs.overleaf.com/on-premises/release-notes/release-notes-5.x.x)
 * [Release Notes - 4.x.x](https://docs.overleaf.com/on-premises/release-notes/release-notes-4.x.x)
 * [Release Notes - 3.x.x](https://docs.overleaf.com/on-premises/release-notes/release-notes-3.x.x)
