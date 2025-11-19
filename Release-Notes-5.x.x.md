@@ -1,6 +1,16 @@
 > [!IMPORTANT]  
 > You **must** upgrade to the latest `5.5.x` **before** attempting the upgrade to `6.0`. [See full migration instructions](https://docs.overleaf.com/on-premises/release-notes/release-notes-5.x.x/binary-files-migration).
 
+# Server Pro 5.5.7
+
+Release date: 2025-11-17
+
+- Server Pro Image ID: `d6695be28887`
+- Community Edition Image ID: `15b96730c84a`
+- Git Bridge Image ID: `346ef9a195f1`
+
+This release fixes several compile issues emerging after the latest `runc` updates.
+
 # Server Pro 5.5.6
 
 Release date: 2025-10-29
